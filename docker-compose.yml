@@ -1,0 +1,20 @@
+# Lance MongoDB et Neo4j pour le projet FraudGraph.
+#   docker compose up -d
+# Neo4j Browser : http://localhost:7474  (neo4j / fraudpass123)
+services:
+  mongo:
+    image: mongo:7
+    container_name: fraud_mongo
+    ports: ["27017:27017"]
+    volumes: ["mongo_data:/data/db"]
+  neo4j:
+    image: neo4j:5-community
+    container_name: fraud_neo4j
+    ports: ["7474:7474", "7687:7687"]
+    environment:
+      NEO4J_AUTH: neo4j/fraudpass123
+      NEO4J_server_memory_heap_max__size: 1G
+    volumes: ["neo4j_data:/data"]
+volumes:
+  mongo_data:
+  neo4j_data:

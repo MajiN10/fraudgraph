@@ -1,0 +1,16 @@
+{
+ "nodes": {
+  "Customer": 186,
+  "Account": 251,
+  "Device": 181,
+  "IPAddress": 169,
+  "Address": 180
+ },
+ "relationships": {
+  "OWNS": 251,
+  "LIVES_AT": 186,
+  "USES_DEVICE": 264,
+  "USED_IP": 255,
+  "TRANSFER": 1461
+ }
+}

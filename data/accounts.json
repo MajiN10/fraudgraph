@@ -1,0 +1,5856 @@
+[
+ {
+  "account_id": "ACC00001",
+  "iban": "MA64000000000000000000000001",
+  "customer_id": "C0001",
+  "type": "pro",
+  "opened_at": "2022-10-16T03:29:12Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 20270.75,
+  "devices": [
+   {
+    "device_id": "DEV001",
+    "os": "macOS",
+    "first_seen": "2022-10-18T03:29:12Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.65.251.174",
+    "first_seen": "2022-10-19T03:29:12Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00002",
+  "iban": "MA64000000000000000000000002",
+  "customer_id": "C0001",
+  "type": "courant",
+  "opened_at": "2025-05-15T15:51:47Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 57904.34,
+  "devices": [
+   {
+    "device_id": "DEV001",
+    "os": "macOS",
+    "first_seen": "2025-05-15T15:51:47Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.65.251.174",
+    "first_seen": "2025-05-19T15:51:47Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00003",
+  "iban": "MA64000000000000000000000003",
+  "customer_id": "C0002",
+  "type": "pro",
+  "opened_at": "2025-03-06T13:54:12Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 73357.02,
+  "devices": [
+   {
+    "device_id": "DEV002",
+    "os": "macOS",
+    "first_seen": "2025-03-08T13:54:12Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.175.59.109",
+    "first_seen": "2025-03-09T13:54:12Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00004",
+  "iban": "MA64000000000000000000000004",
+  "customer_id": "C0002",
+  "type": "pro",
+  "opened_at": "2025-10-19T06:53:50Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 41133.36,
+  "devices": [
+   {
+    "device_id": "DEV002",
+    "os": "macOS",
+    "first_seen": "2025-10-19T06:53:50Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.175.59.109",
+    "first_seen": "2025-10-23T06:53:50Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00005",
+  "iban": "MA64000000000000000000000005",
+  "customer_id": "C0003",
+  "type": "epargne",
+  "opened_at": "2023-07-04T14:07:37Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 940.3,
+  "devices": [
+   {
+    "device_id": "DEV003",
+    "os": "macOS",
+    "first_seen": "2023-07-05T14:07:37Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.167.205.111",
+    "first_seen": "2023-07-09T14:07:37Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00006",
+  "iban": "MA64000000000000000000000006",
+  "customer_id": "C0004",
+  "type": "courant",
+  "opened_at": "2025-01-28T15:44:01Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 51954.15,
+  "devices": [
+   {
+    "device_id": "DEV004",
+    "os": "Windows",
+    "first_seen": "2025-01-31T15:44:01Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.121.93.248",
+    "first_seen": "2025-01-30T15:44:01Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00007",
+  "iban": "MA64000000000000000000000007",
+  "customer_id": "C0004",
+  "type": "courant",
+  "opened_at": "2021-10-28T07:40:55Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 59854.6,
+  "devices": [
+   {
+    "device_id": "DEV004",
+    "os": "Windows",
+    "first_seen": "2021-10-31T07:40:55Z"
+   },
+   {
+    "device_id": "DEV102",
+    "os": "Android",
+    "first_seen": "2021-10-28T07:40:55Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.121.93.248",
+    "first_seen": "2021-10-29T07:40:55Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00008",
+  "iban": "MA64000000000000000000000008",
+  "customer_id": "C0005",
+  "type": "courant",
+  "opened_at": "2025-08-23T18:04:01Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 37944.09,
+  "devices": [
+   {
+    "device_id": "DEV005",
+    "os": "Windows",
+    "first_seen": "2025-08-24T18:04:01Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.149.251.177",
+    "first_seen": "2025-08-27T18:04:01Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00009",
+  "iban": "MA64000000000000000000000009",
+  "customer_id": "C0006",
+  "type": "courant",
+  "opened_at": "2021-03-22T03:03:34Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 40928.95,
+  "devices": [
+   {
+    "device_id": "DEV006",
+    "os": "Android",
+    "first_seen": "2021-03-24T03:03:34Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.170.177.166",
+    "first_seen": "2021-03-27T03:03:34Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00010",
+  "iban": "MA64000000000000000000000010",
+  "customer_id": "C0006",
+  "type": "pro",
+  "opened_at": "2023-08-02T11:24:16Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 26218.21,
+  "devices": [
+   {
+    "device_id": "DEV006",
+    "os": "Android",
+    "first_seen": "2023-08-02T11:24:16Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.170.177.166",
+    "first_seen": "2023-08-05T11:24:16Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00011",
+  "iban": "MA64000000000000000000000011",
+  "customer_id": "C0007",
+  "type": "pro",
+  "opened_at": "2021-05-30T17:07:03Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 69474.0,
+  "devices": [
+   {
+    "device_id": "DEV007",
+    "os": "iOS",
+    "first_seen": "2021-06-04T17:07:03Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.146.88.12",
+    "first_seen": "2021-05-31T17:07:03Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00012",
+  "iban": "MA64000000000000000000000012",
+  "customer_id": "C0007",
+  "type": "courant",
+  "opened_at": "2025-02-12T05:47:01Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 10505.35,
+  "devices": [
+   {
+    "device_id": "DEV007",
+    "os": "iOS",
+    "first_seen": "2025-02-16T05:47:01Z"
+   },
+   {
+    "device_id": "DEV111",
+    "os": "macOS",
+    "first_seen": "2025-02-12T05:47:01Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.146.88.12",
+    "first_seen": "2025-02-13T05:47:01Z"
+   },
+   {
+    "ip": "105.89.19.9",
+    "first_seen": "2025-02-12T05:47:01Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00013",
+  "iban": "MA64000000000000000000000013",
+  "customer_id": "C0008",
+  "type": "epargne",
+  "opened_at": "2022-07-04T19:15:50Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 41642.94,
+  "devices": [
+   {
+    "device_id": "DEV008",
+    "os": "macOS",
+    "first_seen": "2022-07-07T19:15:50Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.163.212.74",
+    "first_seen": "2022-07-04T19:15:50Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00014",
+  "iban": "MA64000000000000000000000014",
+  "customer_id": "C0008",
+  "type": "epargne",
+  "opened_at": "2025-06-27T02:44:50Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 65328.96,
+  "devices": [
+   {
+    "device_id": "DEV008",
+    "os": "macOS",
+    "first_seen": "2025-06-28T02:44:50Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.163.212.74",
+    "first_seen": "2025-06-28T02:44:50Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00015",
+  "iban": "MA64000000000000000000000015",
+  "customer_id": "C0009",
+  "type": "courant",
+  "opened_at": "2022-02-17T00:43:37Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 62566.91,
+  "devices": [
+   {
+    "device_id": "DEV016",
+    "os": "Android",
+    "first_seen": "2023-02-12T23:47:01Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.171.191.17",
+    "first_seen": "2023-02-13T23:47:01Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00016",
+  "iban": "MA64000000000000000000000016",
+  "customer_id": "C0009",
+  "type": "courant",
+  "opened_at": "2022-06-17T03:11:46Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 54826.87,
+  "devices": [
+   {
+    "device_id": "DEV009",
+    "os": "Windows",
+    "first_seen": "2022-06-19T03:11:46Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.136.137.172",
+    "first_seen": "2022-06-22T03:11:46Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00017",
+  "iban": "MA64000000000000000000000017",
+  "customer_id": "C0010",
+  "type": "courant",
+  "opened_at": "2023-08-21T21:12:40Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 7690.84,
+  "devices": [
+   {
+    "device_id": "DEV010",
+    "os": "Android",
+    "first_seen": "2023-08-25T21:12:40Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.71.49.61",
+    "first_seen": "2023-08-25T21:12:40Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00018",
+  "iban": "MA64000000000000000000000018",
+  "customer_id": "C0011",
+  "type": "pro",
+  "opened_at": "2021-06-29T01:15:26Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 70297.71,
+  "devices": [
+   {
+    "device_id": "DEV011",
+    "os": "Windows",
+    "first_seen": "2021-07-01T01:15:26Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.113.149.243",
+    "first_seen": "2021-07-04T01:15:26Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00019",
+  "iban": "MA64000000000000000000000019",
+  "customer_id": "C0011",
+  "type": "epargne",
+  "opened_at": "2023-10-24T23:26:56Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 58224.71,
+  "devices": [
+   {
+    "device_id": "DEV011",
+    "os": "Windows",
+    "first_seen": "2023-10-24T23:26:56Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.113.149.243",
+    "first_seen": "2023-10-26T23:26:56Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00020",
+  "iban": "MA64000000000000000000000020",
+  "customer_id": "C0012",
+  "type": "pro",
+  "opened_at": "2024-04-08T09:00:47Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 19296.62,
+  "devices": [
+   {
+    "device_id": "DEV012",
+    "os": "Android",
+    "first_seen": "2024-04-11T09:00:47Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.118.64.92",
+    "first_seen": "2024-04-13T09:00:47Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00021",
+  "iban": "MA64000000000000000000000021",
+  "customer_id": "C0012",
+  "type": "courant",
+  "opened_at": "2022-11-14T03:58:28Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 14840.68,
+  "devices": [
+   {
+    "device_id": "DEV012",
+    "os": "Android",
+    "first_seen": "2022-11-14T03:58:28Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.118.64.92",
+    "first_seen": "2022-11-19T03:58:28Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00022",
+  "iban": "MA64000000000000000000000022",
+  "customer_id": "C0013",
+  "type": "courant",
+  "opened_at": "2023-09-14T10:21:45Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 52697.84,
+  "devices": [
+   {
+    "device_id": "DEV013",
+    "os": "Android",
+    "first_seen": "2023-09-14T10:21:45Z"
+   },
+   {
+    "device_id": "DEV107",
+    "os": "iOS",
+    "first_seen": "2023-09-14T10:21:45Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.147.135.88",
+    "first_seen": "2023-09-19T10:21:45Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00023",
+  "iban": "MA64000000000000000000000023",
+  "customer_id": "C0013",
+  "type": "pro",
+  "opened_at": "2023-01-25T08:57:54Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 4852.09,
+  "devices": [
+   {
+    "device_id": "DEV013",
+    "os": "Android",
+    "first_seen": "2023-01-26T08:57:54Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.147.135.88",
+    "first_seen": "2023-01-30T08:57:54Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00024",
+  "iban": "MA64000000000000000000000024",
+  "customer_id": "C0014",
+  "type": "pro",
+  "opened_at": "2022-04-23T18:38:27Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 71525.06,
+  "devices": [
+   {
+    "device_id": "DEV014",
+    "os": "Windows",
+    "first_seen": "2022-04-25T18:38:27Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.88.81.161",
+    "first_seen": "2022-04-27T18:38:27Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00025",
+  "iban": "MA64000000000000000000000025",
+  "customer_id": "C0014",
+  "type": "courant",
+  "opened_at": "2024-06-22T15:03:33Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 51201.48,
+  "devices": [
+   {
+    "device_id": "DEV014",
+    "os": "Windows",
+    "first_seen": "2024-06-22T15:03:33Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.88.81.161",
+    "first_seen": "2024-06-24T15:03:33Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00026",
+  "iban": "MA64000000000000000000000026",
+  "customer_id": "C0015",
+  "type": "epargne",
+  "opened_at": "2023-11-03T11:45:37Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 24971.5,
+  "devices": [
+   {
+    "device_id": "DEV015",
+    "os": "Android",
+    "first_seen": "2023-11-08T11:45:37Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.74.72.188",
+    "first_seen": "2023-11-07T11:45:37Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00027",
+  "iban": "MA64000000000000000000000027",
+  "customer_id": "C0015",
+  "type": "courant",
+  "opened_at": "2022-08-13T14:46:51Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 71933.19,
+  "devices": [
+   {
+    "device_id": "DEV015",
+    "os": "Android",
+    "first_seen": "2022-08-15T14:46:51Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.74.72.188",
+    "first_seen": "2022-08-17T14:46:51Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00028",
+  "iban": "MA64000000000000000000000028",
+  "customer_id": "C0016",
+  "type": "courant",
+  "opened_at": "2023-07-30T07:07:44Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 42664.14,
+  "devices": [
+   {
+    "device_id": "DEV016",
+    "os": "Android",
+    "first_seen": "2023-08-03T07:07:44Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.171.191.17",
+    "first_seen": "2023-08-03T07:07:44Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00029",
+  "iban": "MA64000000000000000000000029",
+  "customer_id": "C0016",
+  "type": "courant",
+  "opened_at": "2023-02-10T23:47:01Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 8680.27,
+  "devices": [
+   {
+    "device_id": "DEV016",
+    "os": "Android",
+    "first_seen": "2023-02-12T23:47:01Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.171.191.17",
+    "first_seen": "2023-02-13T23:47:01Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00030",
+  "iban": "MA64000000000000000000000030",
+  "customer_id": "C0017",
+  "type": "epargne",
+  "opened_at": "2023-08-28T10:21:42Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 60312.72,
+  "devices": [
+   {
+    "device_id": "DEV017",
+    "os": "Android",
+    "first_seen": "2023-08-29T10:21:42Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.72.44.207",
+    "first_seen": "2023-08-29T10:21:42Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00031",
+  "iban": "MA64000000000000000000000031",
+  "customer_id": "C0017",
+  "type": "pro",
+  "opened_at": "2023-10-07T17:54:26Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 40600.51,
+  "devices": [
+   {
+    "device_id": "DEV017",
+    "os": "Android",
+    "first_seen": "2023-10-09T17:54:26Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.72.44.207",
+    "first_seen": "2023-10-09T17:54:26Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00032",
+  "iban": "MA64000000000000000000000032",
+  "customer_id": "C0018",
+  "type": "epargne",
+  "opened_at": "2023-09-22T07:30:22Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 67326.17,
+  "devices": [
+   {
+    "device_id": "DEV018",
+    "os": "macOS",
+    "first_seen": "2023-09-25T07:30:22Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.98.168.214",
+    "first_seen": "2023-09-24T07:30:22Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00033",
+  "iban": "MA64000000000000000000000033",
+  "customer_id": "C0019",
+  "type": "courant",
+  "opened_at": "2025-05-25T07:13:30Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 34070.02,
+  "devices": [
+   {
+    "device_id": "DEV019",
+    "os": "Windows",
+    "first_seen": "2025-05-30T07:13:30Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.76.253.233",
+    "first_seen": "2025-05-27T07:13:30Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00034",
+  "iban": "MA64000000000000000000000034",
+  "customer_id": "C0019",
+  "type": "pro",
+  "opened_at": "2021-07-06T12:15:52Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 58010.0,
+  "devices": [
+   {
+    "device_id": "DEV019",
+    "os": "Windows",
+    "first_seen": "2021-07-06T12:15:52Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.76.253.233",
+    "first_seen": "2021-07-08T12:15:52Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00035",
+  "iban": "MA64000000000000000000000035",
+  "customer_id": "C0020",
+  "type": "courant",
+  "opened_at": "2021-09-03T09:46:08Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 43209.11,
+  "devices": [
+   {
+    "device_id": "DEV020",
+    "os": "macOS",
+    "first_seen": "2021-09-03T09:46:08Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.129.141.160",
+    "first_seen": "2021-09-03T09:46:08Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00036",
+  "iban": "MA64000000000000000000000036",
+  "customer_id": "C0020",
+  "type": "epargne",
+  "opened_at": "2022-04-30T03:18:19Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 77790.59,
+  "devices": [
+   {
+    "device_id": "DEV020",
+    "os": "macOS",
+    "first_seen": "2022-05-03T03:18:19Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.129.141.160",
+    "first_seen": "2022-05-01T03:18:19Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00037",
+  "iban": "MA64000000000000000000000037",
+  "customer_id": "C0021",
+  "type": "pro",
+  "opened_at": "2023-09-15T10:14:58Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 20576.9,
+  "devices": [
+   {
+    "device_id": "DEV021",
+    "os": "macOS",
+    "first_seen": "2023-09-17T10:14:58Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.148.174.88",
+    "first_seen": "2023-09-17T10:14:58Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00038",
+  "iban": "MA64000000000000000000000038",
+  "customer_id": "C0021",
+  "type": "pro",
+  "opened_at": "2021-04-25T01:42:11Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 10832.1,
+  "devices": [
+   {
+    "device_id": "DEV021",
+    "os": "macOS",
+    "first_seen": "2021-04-28T01:42:11Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.148.174.88",
+    "first_seen": "2021-04-27T01:42:11Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00039",
+  "iban": "MA64000000000000000000000039",
+  "customer_id": "C0022",
+  "type": "courant",
+  "opened_at": "2024-01-24T17:27:30Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 6429.82,
+  "devices": [
+   {
+    "device_id": "DEV022",
+    "os": "Windows",
+    "first_seen": "2024-01-28T17:27:30Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.126.162.170",
+    "first_seen": "2024-01-25T17:27:30Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00040",
+  "iban": "MA64000000000000000000000040",
+  "customer_id": "C0022",
+  "type": "pro",
+  "opened_at": "2023-03-11T23:51:21Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 50517.2,
+  "devices": [
+   {
+    "device_id": "DEV022",
+    "os": "Windows",
+    "first_seen": "2023-03-15T23:51:21Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.126.162.170",
+    "first_seen": "2023-03-12T23:51:21Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00041",
+  "iban": "MA64000000000000000000000041",
+  "customer_id": "C0023",
+  "type": "courant",
+  "opened_at": "2022-02-12T19:12:27Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 64187.87,
+  "devices": [
+   {
+    "device_id": "DEV023",
+    "os": "iOS",
+    "first_seen": "2022-02-12T19:12:27Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.83.78.187",
+    "first_seen": "2022-02-14T19:12:27Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00042",
+  "iban": "MA64000000000000000000000042",
+  "customer_id": "C0024",
+  "type": "pro",
+  "opened_at": "2021-10-13T19:12:14Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 54495.46,
+  "devices": [
+   {
+    "device_id": "DEV024",
+    "os": "iOS",
+    "first_seen": "2021-10-16T19:12:14Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.129.186.228",
+    "first_seen": "2021-10-14T19:12:14Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00043",
+  "iban": "MA64000000000000000000000043",
+  "customer_id": "C0024",
+  "type": "courant",
+  "opened_at": "2023-10-06T04:43:24Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 57242.4,
+  "devices": [
+   {
+    "device_id": "DEV024",
+    "os": "iOS",
+    "first_seen": "2023-10-06T04:43:24Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.129.186.228",
+    "first_seen": "2023-10-09T04:43:24Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00044",
+  "iban": "MA64000000000000000000000044",
+  "customer_id": "C0025",
+  "type": "courant",
+  "opened_at": "2025-03-17T12:54:05Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 29913.51,
+  "devices": [
+   {
+    "device_id": "DEV025",
+    "os": "iOS",
+    "first_seen": "2025-03-21T12:54:05Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.170.87.62",
+    "first_seen": "2025-03-20T12:54:05Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00045",
+  "iban": "MA64000000000000000000000045",
+  "customer_id": "C0026",
+  "type": "pro",
+  "opened_at": "2022-08-12T03:10:32Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 2634.05,
+  "devices": [
+   {
+    "device_id": "DEV026",
+    "os": "iOS",
+    "first_seen": "2022-08-13T03:10:32Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.78.88.53",
+    "first_seen": "2022-08-17T03:10:32Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00046",
+  "iban": "MA64000000000000000000000046",
+  "customer_id": "C0026",
+  "type": "epargne",
+  "opened_at": "2023-04-15T22:04:10Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 59182.79,
+  "devices": [
+   {
+    "device_id": "DEV026",
+    "os": "iOS",
+    "first_seen": "2023-04-18T22:04:10Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.78.88.53",
+    "first_seen": "2023-04-15T22:04:10Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00047",
+  "iban": "MA64000000000000000000000047",
+  "customer_id": "C0027",
+  "type": "courant",
+  "opened_at": "2025-06-21T08:27:27Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 65124.03,
+  "devices": [
+   {
+    "device_id": "DEV027",
+    "os": "Android",
+    "first_seen": "2025-06-23T08:27:27Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.123.239.89",
+    "first_seen": "2025-06-21T08:27:27Z"
+   },
+   {
+    "ip": "105.89.19.9",
+    "first_seen": "2025-06-21T08:27:27Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00048",
+  "iban": "MA64000000000000000000000048",
+  "customer_id": "C0027",
+  "type": "courant",
+  "opened_at": "2021-09-08T05:41:10Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 5805.97,
+  "devices": [
+   {
+    "device_id": "DEV027",
+    "os": "Android",
+    "first_seen": "2021-09-11T05:41:10Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.123.239.89",
+    "first_seen": "2021-09-12T05:41:10Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00049",
+  "iban": "MA64000000000000000000000049",
+  "customer_id": "C0028",
+  "type": "pro",
+  "opened_at": "2023-08-12T22:01:01Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 19512.22,
+  "devices": [
+   {
+    "device_id": "DEV028",
+    "os": "Android",
+    "first_seen": "2023-08-17T22:01:01Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.157.171.184",
+    "first_seen": "2023-08-15T22:01:01Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00050",
+  "iban": "MA64000000000000000000000050",
+  "customer_id": "C0029",
+  "type": "pro",
+  "opened_at": "2025-07-04T05:09:49Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 62811.25,
+  "devices": [
+   {
+    "device_id": "DEV029",
+    "os": "Android",
+    "first_seen": "2025-07-06T05:09:49Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.127.111.99",
+    "first_seen": "2025-07-05T05:09:49Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00051",
+  "iban": "MA64000000000000000000000051",
+  "customer_id": "C0030",
+  "type": "pro",
+  "opened_at": "2024-07-16T04:58:33Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 78119.03,
+  "devices": [
+   {
+    "device_id": "DEV030",
+    "os": "macOS",
+    "first_seen": "2024-07-17T04:58:33Z"
+   },
+   {
+    "device_id": "DEV113",
+    "os": "Android",
+    "first_seen": "2024-07-16T04:58:33Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.167.56.206",
+    "first_seen": "2024-07-17T04:58:33Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00052",
+  "iban": "MA64000000000000000000000052",
+  "customer_id": "C0031",
+  "type": "epargne",
+  "opened_at": "2021-05-27T01:38:41Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 7468.95,
+  "devices": [
+   {
+    "device_id": "DEV031",
+    "os": "Android",
+    "first_seen": "2021-06-01T01:38:41Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.186.97.167",
+    "first_seen": "2021-05-27T01:38:41Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00053",
+  "iban": "MA64000000000000000000000053",
+  "customer_id": "C0031",
+  "type": "courant",
+  "opened_at": "2023-05-18T04:53:28Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 782.77,
+  "devices": [
+   {
+    "device_id": "DEV031",
+    "os": "Android",
+    "first_seen": "2023-05-22T04:53:28Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.186.97.167",
+    "first_seen": "2023-05-23T04:53:28Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00054",
+  "iban": "MA64000000000000000000000054",
+  "customer_id": "C0032",
+  "type": "pro",
+  "opened_at": "2021-02-17T00:13:42Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 30989.81,
+  "devices": [
+   {
+    "device_id": "DEV032",
+    "os": "macOS",
+    "first_seen": "2021-02-17T00:13:42Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.123.44.63",
+    "first_seen": "2021-02-20T00:13:42Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00055",
+  "iban": "MA64000000000000000000000055",
+  "customer_id": "C0033",
+  "type": "courant",
+  "opened_at": "2023-09-29T15:25:26Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 39699.23,
+  "devices": [
+   {
+    "device_id": "DEV033",
+    "os": "iOS",
+    "first_seen": "2023-09-29T15:25:26Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.169.242.223",
+    "first_seen": "2023-09-30T15:25:26Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00056",
+  "iban": "MA64000000000000000000000056",
+  "customer_id": "C0034",
+  "type": "courant",
+  "opened_at": "2023-12-01T06:26:33Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 57212.21,
+  "devices": [
+   {
+    "device_id": "DEV034",
+    "os": "iOS",
+    "first_seen": "2023-12-05T06:26:33Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.103.5.249",
+    "first_seen": "2023-12-01T06:26:33Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00057",
+  "iban": "MA64000000000000000000000057",
+  "customer_id": "C0035",
+  "type": "courant",
+  "opened_at": "2024-10-11T16:55:01Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 7879.42,
+  "devices": [
+   {
+    "device_id": "DEV035",
+    "os": "Windows",
+    "first_seen": "2024-10-13T16:55:01Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.185.77.98",
+    "first_seen": "2024-10-14T16:55:01Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00058",
+  "iban": "MA64000000000000000000000058",
+  "customer_id": "C0036",
+  "type": "epargne",
+  "opened_at": "2022-11-30T13:56:03Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 13437.01,
+  "devices": [
+   {
+    "device_id": "DEV036",
+    "os": "iOS",
+    "first_seen": "2022-11-30T13:56:03Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.91.150.183",
+    "first_seen": "2022-12-01T13:56:03Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00059",
+  "iban": "MA64000000000000000000000059",
+  "customer_id": "C0036",
+  "type": "courant",
+  "opened_at": "2024-04-11T15:46:14Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 48203.86,
+  "devices": [
+   {
+    "device_id": "DEV036",
+    "os": "iOS",
+    "first_seen": "2024-04-16T15:46:14Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.91.150.183",
+    "first_seen": "2024-04-15T15:46:14Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00060",
+  "iban": "MA64000000000000000000000060",
+  "customer_id": "C0037",
+  "type": "pro",
+  "opened_at": "2022-01-24T11:21:03Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 78941.5,
+  "devices": [
+   {
+    "device_id": "DEV037",
+    "os": "Windows",
+    "first_seen": "2022-01-29T11:21:03Z"
+   },
+   {
+    "device_id": "DEV105",
+    "os": "Android",
+    "first_seen": "2022-01-24T11:21:03Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.85.220.172",
+    "first_seen": "2022-01-27T11:21:03Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00061",
+  "iban": "MA64000000000000000000000061",
+  "customer_id": "C0037",
+  "type": "epargne",
+  "opened_at": "2021-07-03T20:20:51Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 59084.34,
+  "devices": [
+   {
+    "device_id": "DEV037",
+    "os": "Windows",
+    "first_seen": "2021-07-07T20:20:51Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.85.220.172",
+    "first_seen": "2021-07-07T20:20:51Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00062",
+  "iban": "MA64000000000000000000000062",
+  "customer_id": "C0038",
+  "type": "courant",
+  "opened_at": "2024-02-06T13:10:38Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 44825.24,
+  "devices": [
+   {
+    "device_id": "DEV038",
+    "os": "macOS",
+    "first_seen": "2024-02-09T13:10:38Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.131.219.100",
+    "first_seen": "2024-02-08T13:10:38Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00063",
+  "iban": "MA64000000000000000000000063",
+  "customer_id": "C0038",
+  "type": "courant",
+  "opened_at": "2021-04-01T12:38:52Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 19042.77,
+  "devices": [
+   {
+    "device_id": "DEV038",
+    "os": "macOS",
+    "first_seen": "2021-04-02T12:38:52Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.131.219.100",
+    "first_seen": "2021-04-04T12:38:52Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00064",
+  "iban": "MA64000000000000000000000064",
+  "customer_id": "C0039",
+  "type": "courant",
+  "opened_at": "2021-01-11T16:26:54Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 71262.86,
+  "devices": [
+   {
+    "device_id": "DEV039",
+    "os": "Android",
+    "first_seen": "2021-01-13T16:26:54Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.117.120.83",
+    "first_seen": "2021-01-16T16:26:54Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00065",
+  "iban": "MA64000000000000000000000065",
+  "customer_id": "C0039",
+  "type": "pro",
+  "opened_at": "2022-04-14T03:34:23Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 50261.71,
+  "devices": [
+   {
+    "device_id": "DEV039",
+    "os": "Android",
+    "first_seen": "2022-04-14T03:34:23Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.117.120.83",
+    "first_seen": "2022-04-19T03:34:23Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00066",
+  "iban": "MA64000000000000000000000066",
+  "customer_id": "C0040",
+  "type": "pro",
+  "opened_at": "2024-10-04T14:25:54Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 5095.09,
+  "devices": [
+   {
+    "device_id": "DEV040",
+    "os": "Android",
+    "first_seen": "2024-10-07T14:25:54Z"
+   },
+   {
+    "device_id": "DEV104",
+    "os": "iOS",
+    "first_seen": "2024-10-04T14:25:54Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.151.237.109",
+    "first_seen": "2024-10-06T14:25:54Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00067",
+  "iban": "MA64000000000000000000000067",
+  "customer_id": "C0041",
+  "type": "epargne",
+  "opened_at": "2022-12-05T11:52:27Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 74627.91,
+  "devices": [
+   {
+    "device_id": "DEV041",
+    "os": "Windows",
+    "first_seen": "2022-12-05T11:52:27Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.97.222.202",
+    "first_seen": "2022-12-08T11:52:27Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00068",
+  "iban": "MA64000000000000000000000068",
+  "customer_id": "C0042",
+  "type": "courant",
+  "opened_at": "2023-03-21T15:48:51Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 56676.76,
+  "devices": [
+   {
+    "device_id": "DEV042",
+    "os": "Windows",
+    "first_seen": "2023-03-26T15:48:51Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.131.235.75",
+    "first_seen": "2023-03-25T15:48:51Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00069",
+  "iban": "MA64000000000000000000000069",
+  "customer_id": "C0042",
+  "type": "courant",
+  "opened_at": "2024-10-04T12:48:10Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 28754.19,
+  "devices": [
+   {
+    "device_id": "DEV042",
+    "os": "Windows",
+    "first_seen": "2024-10-08T12:48:10Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.131.235.75",
+    "first_seen": "2024-10-06T12:48:10Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00070",
+  "iban": "MA64000000000000000000000070",
+  "customer_id": "C0043",
+  "type": "pro",
+  "opened_at": "2024-03-03T17:13:12Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 60502.64,
+  "devices": [
+   {
+    "device_id": "DEV043",
+    "os": "macOS",
+    "first_seen": "2024-03-06T17:13:12Z"
+   },
+   {
+    "device_id": "DEV112",
+    "os": "iOS",
+    "first_seen": "2024-03-03T17:13:12Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.141.192.173",
+    "first_seen": "2024-03-07T17:13:12Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00071",
+  "iban": "MA64000000000000000000000071",
+  "customer_id": "C0044",
+  "type": "epargne",
+  "opened_at": "2024-04-07T20:01:11Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 73176.02,
+  "devices": [
+   {
+    "device_id": "DEV044",
+    "os": "Android",
+    "first_seen": "2024-04-12T20:01:11Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.78.169.111",
+    "first_seen": "2024-04-09T20:01:11Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00072",
+  "iban": "MA64000000000000000000000072",
+  "customer_id": "C0044",
+  "type": "courant",
+  "opened_at": "2021-01-07T22:21:07Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 17619.0,
+  "devices": [
+   {
+    "device_id": "DEV044",
+    "os": "Android",
+    "first_seen": "2021-01-07T22:21:07Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.78.169.111",
+    "first_seen": "2021-01-08T22:21:07Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00073",
+  "iban": "MA64000000000000000000000073",
+  "customer_id": "C0045",
+  "type": "epargne",
+  "opened_at": "2021-03-16T11:48:17Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 32834.51,
+  "devices": [
+   {
+    "device_id": "DEV027",
+    "os": "Android",
+    "first_seen": "2021-09-11T05:41:10Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.123.239.89",
+    "first_seen": "2021-09-12T05:41:10Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00074",
+  "iban": "MA64000000000000000000000074",
+  "customer_id": "C0045",
+  "type": "courant",
+  "opened_at": "2024-10-02T17:18:35Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 74477.14,
+  "devices": [
+   {
+    "device_id": "DEV045",
+    "os": "macOS",
+    "first_seen": "2024-10-05T17:18:35Z"
+   },
+   {
+    "device_id": "DEV114",
+    "os": "Android",
+    "first_seen": "2024-10-02T17:18:35Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.68.70.113",
+    "first_seen": "2024-10-04T17:18:35Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00075",
+  "iban": "MA64000000000000000000000075",
+  "customer_id": "C0046",
+  "type": "courant",
+  "opened_at": "2022-04-14T08:18:54Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 25845.41,
+  "devices": [
+   {
+    "device_id": "DEV046",
+    "os": "iOS",
+    "first_seen": "2022-04-19T08:18:54Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.98.236.135",
+    "first_seen": "2022-04-16T08:18:54Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00076",
+  "iban": "MA64000000000000000000000076",
+  "customer_id": "C0046",
+  "type": "courant",
+  "opened_at": "2021-04-07T10:24:36Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 15627.16,
+  "devices": [
+   {
+    "device_id": "DEV046",
+    "os": "iOS",
+    "first_seen": "2021-04-10T10:24:36Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.98.236.135",
+    "first_seen": "2021-04-07T10:24:36Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00077",
+  "iban": "MA64000000000000000000000077",
+  "customer_id": "C0047",
+  "type": "epargne",
+  "opened_at": "2024-12-12T13:05:39Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 62965.76,
+  "devices": [
+   {
+    "device_id": "DEV047",
+    "os": "Android",
+    "first_seen": "2024-12-13T13:05:39Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.169.37.177",
+    "first_seen": "2024-12-13T13:05:39Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00078",
+  "iban": "MA64000000000000000000000078",
+  "customer_id": "C0048",
+  "type": "epargne",
+  "opened_at": "2021-06-02T21:49:36Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 67830.76,
+  "devices": [
+   {
+    "device_id": "DEV048",
+    "os": "iOS",
+    "first_seen": "2021-06-03T21:49:36Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.143.146.205",
+    "first_seen": "2021-06-07T21:49:36Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00079",
+  "iban": "MA64000000000000000000000079",
+  "customer_id": "C0048",
+  "type": "pro",
+  "opened_at": "2023-05-08T15:57:32Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 50884.34,
+  "devices": [
+   {
+    "device_id": "DEV048",
+    "os": "iOS",
+    "first_seen": "2023-05-08T15:57:32Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.143.146.205",
+    "first_seen": "2023-05-10T15:57:32Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00080",
+  "iban": "MA64000000000000000000000080",
+  "customer_id": "C0049",
+  "type": "courant",
+  "opened_at": "2022-09-22T08:39:17Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 2598.15,
+  "devices": [
+   {
+    "device_id": "DEV049",
+    "os": "Android",
+    "first_seen": "2022-09-24T08:39:17Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.101.222.24",
+    "first_seen": "2022-09-23T08:39:17Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00081",
+  "iban": "MA64000000000000000000000081",
+  "customer_id": "C0050",
+  "type": "epargne",
+  "opened_at": "2022-09-20T03:12:09Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 44476.05,
+  "devices": [
+   {
+    "device_id": "DEV050",
+    "os": "macOS",
+    "first_seen": "2022-09-24T03:12:09Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.71.175.224",
+    "first_seen": "2022-09-22T03:12:09Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00082",
+  "iban": "MA64000000000000000000000082",
+  "customer_id": "C0050",
+  "type": "courant",
+  "opened_at": "2024-06-04T14:48:37Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 50990.6,
+  "devices": [
+   {
+    "device_id": "DEV050",
+    "os": "macOS",
+    "first_seen": "2024-06-04T14:48:37Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.71.175.224",
+    "first_seen": "2024-06-07T14:48:37Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00083",
+  "iban": "MA64000000000000000000000083",
+  "customer_id": "C0051",
+  "type": "courant",
+  "opened_at": "2024-11-30T16:02:53Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 9876.4,
+  "devices": [
+   {
+    "device_id": "DEV051",
+    "os": "iOS",
+    "first_seen": "2024-12-05T16:02:53Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.146.106.72",
+    "first_seen": "2024-12-04T16:02:53Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00084",
+  "iban": "MA64000000000000000000000084",
+  "customer_id": "C0052",
+  "type": "pro",
+  "opened_at": "2022-10-31T09:27:39Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 21091.01,
+  "devices": [
+   {
+    "device_id": "DEV037",
+    "os": "Windows",
+    "first_seen": "2021-07-07T20:20:51Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.85.220.172",
+    "first_seen": "2021-07-07T20:20:51Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00085",
+  "iban": "MA64000000000000000000000085",
+  "customer_id": "C0052",
+  "type": "epargne",
+  "opened_at": "2023-01-12T20:30:46Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 44083.23,
+  "devices": [
+   {
+    "device_id": "DEV052",
+    "os": "iOS",
+    "first_seen": "2023-01-13T20:30:46Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.75.203.97",
+    "first_seen": "2023-01-17T20:30:46Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00086",
+  "iban": "MA64000000000000000000000086",
+  "customer_id": "C0053",
+  "type": "pro",
+  "opened_at": "2024-04-19T04:32:58Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 59630.33,
+  "devices": [
+   {
+    "device_id": "DEV053",
+    "os": "Windows",
+    "first_seen": "2024-04-22T04:32:58Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.170.237.87",
+    "first_seen": "2024-04-19T04:32:58Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00087",
+  "iban": "MA64000000000000000000000087",
+  "customer_id": "C0054",
+  "type": "courant",
+  "opened_at": "2025-05-28T16:56:26Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 61389.31,
+  "devices": [
+   {
+    "device_id": "DEV054",
+    "os": "Windows",
+    "first_seen": "2025-05-29T16:56:26Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.163.246.72",
+    "first_seen": "2025-05-30T16:56:26Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00088",
+  "iban": "MA64000000000000000000000088",
+  "customer_id": "C0054",
+  "type": "pro",
+  "opened_at": "2023-04-08T15:43:54Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 830.5,
+  "devices": [
+   {
+    "device_id": "DEV054",
+    "os": "Windows",
+    "first_seen": "2023-04-11T15:43:54Z"
+   },
+   {
+    "device_id": "DEV101",
+    "os": "iOS",
+    "first_seen": "2023-04-08T15:43:54Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.163.246.72",
+    "first_seen": "2023-04-08T15:43:54Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00089",
+  "iban": "MA64000000000000000000000089",
+  "customer_id": "C0055",
+  "type": "pro",
+  "opened_at": "2022-04-30T05:19:03Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 16225.37,
+  "devices": [
+   {
+    "device_id": "DEV055",
+    "os": "Android",
+    "first_seen": "2022-05-01T05:19:03Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.120.26.51",
+    "first_seen": "2022-04-30T05:19:03Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00090",
+  "iban": "MA64000000000000000000000090",
+  "customer_id": "C0055",
+  "type": "pro",
+  "opened_at": "2024-03-06T00:18:05Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 2823.79,
+  "devices": [
+   {
+    "device_id": "DEV055",
+    "os": "Android",
+    "first_seen": "2024-03-06T00:18:05Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.120.26.51",
+    "first_seen": "2024-03-08T00:18:05Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00091",
+  "iban": "MA64000000000000000000000091",
+  "customer_id": "C0056",
+  "type": "courant",
+  "opened_at": "2023-01-17T12:40:51Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 4172.77,
+  "devices": [
+   {
+    "device_id": "DEV056",
+    "os": "Android",
+    "first_seen": "2023-01-19T12:40:51Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.87.14.63",
+    "first_seen": "2023-01-17T12:40:51Z"
+   },
+   {
+    "ip": "105.89.19.9",
+    "first_seen": "2023-01-17T12:40:51Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00092",
+  "iban": "MA64000000000000000000000092",
+  "customer_id": "C0056",
+  "type": "courant",
+  "opened_at": "2022-10-03T13:03:11Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 75993.15,
+  "devices": [
+   {
+    "device_id": "DEV056",
+    "os": "Android",
+    "first_seen": "2022-10-05T13:03:11Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.87.14.63",
+    "first_seen": "2022-10-04T13:03:11Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00093",
+  "iban": "MA64000000000000000000000093",
+  "customer_id": "C0057",
+  "type": "pro",
+  "opened_at": "2023-11-20T19:24:40Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 48363.39,
+  "devices": [
+   {
+    "device_id": "DEV057",
+    "os": "iOS",
+    "first_seen": "2023-11-21T19:24:40Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.163.230.122",
+    "first_seen": "2023-11-24T19:24:40Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00094",
+  "iban": "MA64000000000000000000000094",
+  "customer_id": "C0058",
+  "type": "courant",
+  "opened_at": "2025-02-28T03:06:10Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 53282.52,
+  "devices": [
+   {
+    "device_id": "DEV071",
+    "os": "macOS",
+    "first_seen": "2024-12-18T06:12:15Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.184.80.251",
+    "first_seen": "2024-12-17T06:12:15Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00095",
+  "iban": "MA64000000000000000000000095",
+  "customer_id": "C0058",
+  "type": "epargne",
+  "opened_at": "2023-09-03T15:37:31Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 43682.38,
+  "devices": [
+   {
+    "device_id": "DEV058",
+    "os": "Android",
+    "first_seen": "2023-09-05T15:37:31Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.81.54.235",
+    "first_seen": "2023-09-03T15:37:31Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00096",
+  "iban": "MA64000000000000000000000096",
+  "customer_id": "C0059",
+  "type": "epargne",
+  "opened_at": "2024-03-14T09:02:58Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 18089.99,
+  "devices": [
+   {
+    "device_id": "DEV059",
+    "os": "Windows",
+    "first_seen": "2024-03-19T09:02:58Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.79.233.229",
+    "first_seen": "2024-03-17T09:02:58Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00097",
+  "iban": "MA64000000000000000000000097",
+  "customer_id": "C0060",
+  "type": "epargne",
+  "opened_at": "2021-03-20T10:25:24Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 3725.41,
+  "devices": [
+   {
+    "device_id": "DEV060",
+    "os": "macOS",
+    "first_seen": "2021-03-20T10:25:24Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.84.114.242",
+    "first_seen": "2021-03-25T10:25:24Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00098",
+  "iban": "MA64000000000000000000000098",
+  "customer_id": "C0060",
+  "type": "pro",
+  "opened_at": "2022-01-09T02:14:08Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 1076.48,
+  "devices": [
+   {
+    "device_id": "DEV060",
+    "os": "macOS",
+    "first_seen": "2022-01-09T02:14:08Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.84.114.242",
+    "first_seen": "2022-01-11T02:14:08Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00099",
+  "iban": "MA64000000000000000000000099",
+  "customer_id": "C0061",
+  "type": "courant",
+  "opened_at": "2025-05-08T17:39:53Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 7821.46,
+  "devices": [
+   {
+    "device_id": "DEV061",
+    "os": "iOS",
+    "first_seen": "2025-05-12T17:39:53Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.181.239.102",
+    "first_seen": "2025-05-11T17:39:53Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00100",
+  "iban": "MA64000000000000000000000100",
+  "customer_id": "C0062",
+  "type": "epargne",
+  "opened_at": "2024-05-13T13:27:37Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 68812.47,
+  "devices": [
+   {
+    "device_id": "DEV062",
+    "os": "Windows",
+    "first_seen": "2024-05-13T13:27:37Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.92.64.126",
+    "first_seen": "2024-05-13T13:27:37Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00101",
+  "iban": "MA64000000000000000000000101",
+  "customer_id": "C0062",
+  "type": "epargne",
+  "opened_at": "2022-09-18T15:11:02Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 9710.46,
+  "devices": [
+   {
+    "device_id": "DEV062",
+    "os": "Windows",
+    "first_seen": "2022-09-23T15:11:02Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.92.64.126",
+    "first_seen": "2022-09-23T15:11:02Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00102",
+  "iban": "MA64000000000000000000000102",
+  "customer_id": "C0063",
+  "type": "pro",
+  "opened_at": "2025-09-24T23:48:22Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 78462.89,
+  "devices": [
+   {
+    "device_id": "DEV063",
+    "os": "Windows",
+    "first_seen": "2025-09-24T23:48:22Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.134.187.10",
+    "first_seen": "2025-09-24T23:48:22Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00103",
+  "iban": "MA64000000000000000000000103",
+  "customer_id": "C0063",
+  "type": "epargne",
+  "opened_at": "2023-10-07T01:21:26Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 17574.24,
+  "devices": [
+   {
+    "device_id": "DEV063",
+    "os": "Windows",
+    "first_seen": "2023-10-10T01:21:26Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.134.187.10",
+    "first_seen": "2023-10-07T01:21:26Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00104",
+  "iban": "MA64000000000000000000000104",
+  "customer_id": "C0064",
+  "type": "epargne",
+  "opened_at": "2022-10-19T08:14:16Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 9456.31,
+  "devices": [
+   {
+    "device_id": "DEV064",
+    "os": "Windows",
+    "first_seen": "2022-10-19T08:14:16Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.169.59.207",
+    "first_seen": "2022-10-23T08:14:16Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00105",
+  "iban": "MA64000000000000000000000105",
+  "customer_id": "C0064",
+  "type": "courant",
+  "opened_at": "2022-02-19T00:15:15Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 79287.93,
+  "devices": [
+   {
+    "device_id": "DEV064",
+    "os": "Windows",
+    "first_seen": "2022-02-22T00:15:15Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.169.59.207",
+    "first_seen": "2022-02-24T00:15:15Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00106",
+  "iban": "MA64000000000000000000000106",
+  "customer_id": "C0065",
+  "type": "epargne",
+  "opened_at": "2024-01-23T04:36:53Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 72753.15,
+  "devices": [
+   {
+    "device_id": "DEV065",
+    "os": "macOS",
+    "first_seen": "2024-01-25T04:36:53Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.69.148.183",
+    "first_seen": "2024-01-26T04:36:53Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00107",
+  "iban": "MA64000000000000000000000107",
+  "customer_id": "C0066",
+  "type": "courant",
+  "opened_at": "2021-10-02T00:46:16Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 49131.72,
+  "devices": [
+   {
+    "device_id": "DEV066",
+    "os": "macOS",
+    "first_seen": "2021-10-05T00:46:16Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.115.20.71",
+    "first_seen": "2021-10-07T00:46:16Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00108",
+  "iban": "MA64000000000000000000000108",
+  "customer_id": "C0066",
+  "type": "epargne",
+  "opened_at": "2021-06-09T19:12:56Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 27374.44,
+  "devices": [
+   {
+    "device_id": "DEV066",
+    "os": "macOS",
+    "first_seen": "2021-06-11T19:12:56Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.115.20.71",
+    "first_seen": "2021-06-13T19:12:56Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00109",
+  "iban": "MA64000000000000000000000109",
+  "customer_id": "C0067",
+  "type": "epargne",
+  "opened_at": "2024-05-31T17:31:08Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 20518.69,
+  "devices": [
+   {
+    "device_id": "DEV067",
+    "os": "macOS",
+    "first_seen": "2024-06-03T17:31:08Z"
+   },
+   {
+    "device_id": "DEV110",
+    "os": "Android",
+    "first_seen": "2024-05-31T17:31:08Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.77.5.160",
+    "first_seen": "2024-06-04T17:31:08Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00110",
+  "iban": "MA64000000000000000000000110",
+  "customer_id": "C0067",
+  "type": "courant",
+  "opened_at": "2023-08-07T01:55:17Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 70232.37,
+  "devices": [
+   {
+    "device_id": "DEV067",
+    "os": "macOS",
+    "first_seen": "2023-08-10T01:55:17Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.77.5.160",
+    "first_seen": "2023-08-08T01:55:17Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00111",
+  "iban": "MA64000000000000000000000111",
+  "customer_id": "C0068",
+  "type": "pro",
+  "opened_at": "2025-11-15T03:35:02Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 13839.65,
+  "devices": [
+   {
+    "device_id": "DEV068",
+    "os": "Android",
+    "first_seen": "2025-11-16T03:35:02Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.127.89.12",
+    "first_seen": "2025-11-15T03:35:02Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00112",
+  "iban": "MA64000000000000000000000112",
+  "customer_id": "C0069",
+  "type": "courant",
+  "opened_at": "2021-02-22T11:17:06Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 50351.29,
+  "devices": [
+   {
+    "device_id": "DEV069",
+    "os": "iOS",
+    "first_seen": "2021-02-25T11:17:06Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.85.6.219",
+    "first_seen": "2021-02-26T11:17:06Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00113",
+  "iban": "MA64000000000000000000000113",
+  "customer_id": "C0069",
+  "type": "epargne",
+  "opened_at": "2022-03-26T19:36:32Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 25136.47,
+  "devices": [
+   {
+    "device_id": "DEV069",
+    "os": "iOS",
+    "first_seen": "2022-03-29T19:36:32Z"
+   },
+   {
+    "device_id": "DEV109",
+    "os": "macOS",
+    "first_seen": "2022-03-26T19:36:32Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.85.6.219",
+    "first_seen": "2022-03-30T19:36:32Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00114",
+  "iban": "MA64000000000000000000000114",
+  "customer_id": "C0070",
+  "type": "pro",
+  "opened_at": "2024-09-27T08:14:08Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 47773.68,
+  "devices": [
+   {
+    "device_id": "DEV070",
+    "os": "iOS",
+    "first_seen": "2024-09-27T08:14:08Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.78.221.179",
+    "first_seen": "2024-09-29T08:14:08Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00115",
+  "iban": "MA64000000000000000000000115",
+  "customer_id": "C0070",
+  "type": "epargne",
+  "opened_at": "2021-10-12T22:33:36Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 66782.28,
+  "devices": [
+   {
+    "device_id": "DEV070",
+    "os": "iOS",
+    "first_seen": "2021-10-13T22:33:36Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.78.221.179",
+    "first_seen": "2021-10-14T22:33:36Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00116",
+  "iban": "MA64000000000000000000000116",
+  "customer_id": "C0071",
+  "type": "courant",
+  "opened_at": "2024-12-17T06:12:15Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 17758.52,
+  "devices": [
+   {
+    "device_id": "DEV071",
+    "os": "macOS",
+    "first_seen": "2024-12-18T06:12:15Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.184.80.251",
+    "first_seen": "2024-12-17T06:12:15Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00117",
+  "iban": "MA64000000000000000000000117",
+  "customer_id": "C0072",
+  "type": "courant",
+  "opened_at": "2025-03-21T14:34:59Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 37669.96,
+  "devices": [
+   {
+    "device_id": "DEV072",
+    "os": "iOS",
+    "first_seen": "2025-03-24T14:34:59Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.107.197.246",
+    "first_seen": "2025-03-26T14:34:59Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00118",
+  "iban": "MA64000000000000000000000118",
+  "customer_id": "C0072",
+  "type": "courant",
+  "opened_at": "2024-06-09T19:10:39Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 23878.64,
+  "devices": [
+   {
+    "device_id": "DEV072",
+    "os": "iOS",
+    "first_seen": "2024-06-10T19:10:39Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.107.197.246",
+    "first_seen": "2024-06-12T19:10:39Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00119",
+  "iban": "MA64000000000000000000000119",
+  "customer_id": "C0073",
+  "type": "courant",
+  "opened_at": "2023-10-02T22:19:46Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 72420.35,
+  "devices": [
+   {
+    "device_id": "DEV073",
+    "os": "macOS",
+    "first_seen": "2023-10-06T22:19:46Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.144.137.183",
+    "first_seen": "2023-10-02T22:19:46Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00120",
+  "iban": "MA64000000000000000000000120",
+  "customer_id": "C0073",
+  "type": "courant",
+  "opened_at": "2021-01-03T08:12:12Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 16722.53,
+  "devices": [
+   {
+    "device_id": "DEV073",
+    "os": "macOS",
+    "first_seen": "2021-01-04T08:12:12Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.144.137.183",
+    "first_seen": "2021-01-03T08:12:12Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00121",
+  "iban": "MA64000000000000000000000121",
+  "customer_id": "C0074",
+  "type": "epargne",
+  "opened_at": "2023-03-29T02:17:41Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 30431.9,
+  "devices": [
+   {
+    "device_id": "DEV074",
+    "os": "Android",
+    "first_seen": "2023-03-31T02:17:41Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.137.172.183",
+    "first_seen": "2023-03-29T02:17:41Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00122",
+  "iban": "MA64000000000000000000000122",
+  "customer_id": "C0074",
+  "type": "pro",
+  "opened_at": "2024-01-08T08:16:13Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 28011.46,
+  "devices": [
+   {
+    "device_id": "DEV074",
+    "os": "Android",
+    "first_seen": "2024-01-13T08:16:13Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.137.172.183",
+    "first_seen": "2024-01-09T08:16:13Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00123",
+  "iban": "MA64000000000000000000000123",
+  "customer_id": "C0075",
+  "type": "courant",
+  "opened_at": "2022-07-10T21:28:05Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 38956.46,
+  "devices": [
+   {
+    "device_id": "DEV075",
+    "os": "Windows",
+    "first_seen": "2022-07-11T21:28:05Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.95.38.203",
+    "first_seen": "2022-07-11T21:28:05Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00124",
+  "iban": "MA64000000000000000000000124",
+  "customer_id": "C0075",
+  "type": "pro",
+  "opened_at": "2024-04-03T04:51:43Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 45383.25,
+  "devices": [
+   {
+    "device_id": "DEV075",
+    "os": "Windows",
+    "first_seen": "2024-04-03T04:51:43Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.95.38.203",
+    "first_seen": "2024-04-06T04:51:43Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00125",
+  "iban": "MA64000000000000000000000125",
+  "customer_id": "C0076",
+  "type": "courant",
+  "opened_at": "2023-10-17T00:40:36Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 42751.45,
+  "devices": [
+   {
+    "device_id": "DEV076",
+    "os": "Windows",
+    "first_seen": "2023-10-19T00:40:36Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.181.223.192",
+    "first_seen": "2023-10-20T00:40:36Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00126",
+  "iban": "MA64000000000000000000000126",
+  "customer_id": "C0077",
+  "type": "courant",
+  "opened_at": "2025-08-08T01:51:32Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 51794.38,
+  "devices": [
+   {
+    "device_id": "DEV077",
+    "os": "iOS",
+    "first_seen": "2025-08-13T01:51:32Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.117.197.166",
+    "first_seen": "2025-08-09T01:51:32Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00127",
+  "iban": "MA64000000000000000000000127",
+  "customer_id": "C0077",
+  "type": "courant",
+  "opened_at": "2023-02-04T18:13:30Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 37405.08,
+  "devices": [
+   {
+    "device_id": "DEV077",
+    "os": "iOS",
+    "first_seen": "2023-02-04T18:13:30Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.117.197.166",
+    "first_seen": "2023-02-06T18:13:30Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00128",
+  "iban": "MA64000000000000000000000128",
+  "customer_id": "C0078",
+  "type": "epargne",
+  "opened_at": "2022-12-18T05:07:06Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 3861.55,
+  "devices": [
+   {
+    "device_id": "DEV078",
+    "os": "Android",
+    "first_seen": "2022-12-21T05:07:06Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.130.220.212",
+    "first_seen": "2022-12-22T05:07:06Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00129",
+  "iban": "MA64000000000000000000000129",
+  "customer_id": "C0079",
+  "type": "epargne",
+  "opened_at": "2022-03-28T18:05:52Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 55845.87,
+  "devices": [
+   {
+    "device_id": "DEV079",
+    "os": "macOS",
+    "first_seen": "2022-03-31T18:05:52Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.132.57.236",
+    "first_seen": "2022-03-30T18:05:52Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00130",
+  "iban": "MA64000000000000000000000130",
+  "customer_id": "C0079",
+  "type": "courant",
+  "opened_at": "2021-08-30T09:20:24Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 69357.29,
+  "devices": [
+   {
+    "device_id": "DEV041",
+    "os": "Windows",
+    "first_seen": "2022-12-05T11:52:27Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.97.222.202",
+    "first_seen": "2022-12-08T11:52:27Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00131",
+  "iban": "MA64000000000000000000000131",
+  "customer_id": "C0080",
+  "type": "courant",
+  "opened_at": "2024-06-04T20:25:32Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 39298.56,
+  "devices": [
+   {
+    "device_id": "DEV080",
+    "os": "macOS",
+    "first_seen": "2024-06-07T20:25:32Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.129.129.147",
+    "first_seen": "2024-06-08T20:25:32Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00132",
+  "iban": "MA64000000000000000000000132",
+  "customer_id": "C0080",
+  "type": "epargne",
+  "opened_at": "2023-12-08T20:24:37Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 39323.26,
+  "devices": [
+   {
+    "device_id": "DEV075",
+    "os": "Windows",
+    "first_seen": "2022-07-11T21:28:05Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.95.38.203",
+    "first_seen": "2022-07-11T21:28:05Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00133",
+  "iban": "MA64000000000000000000000133",
+  "customer_id": "C0081",
+  "type": "courant",
+  "opened_at": "2024-11-15T18:57:30Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 39231.67,
+  "devices": [
+   {
+    "device_id": "DEV081",
+    "os": "iOS",
+    "first_seen": "2024-11-17T18:57:30Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.97.155.226",
+    "first_seen": "2024-11-19T18:57:30Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00134",
+  "iban": "MA64000000000000000000000134",
+  "customer_id": "C0081",
+  "type": "pro",
+  "opened_at": "2022-09-12T02:34:45Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 50743.77,
+  "devices": [
+   {
+    "device_id": "DEV081",
+    "os": "iOS",
+    "first_seen": "2022-09-12T02:34:45Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.97.155.226",
+    "first_seen": "2022-09-13T02:34:45Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00135",
+  "iban": "MA64000000000000000000000135",
+  "customer_id": "C0082",
+  "type": "pro",
+  "opened_at": "2024-01-01T15:06:50Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 47026.74,
+  "devices": [
+   {
+    "device_id": "DEV082",
+    "os": "macOS",
+    "first_seen": "2024-01-01T15:06:50Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.123.172.178",
+    "first_seen": "2024-01-01T15:06:50Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00136",
+  "iban": "MA64000000000000000000000136",
+  "customer_id": "C0082",
+  "type": "courant",
+  "opened_at": "2024-04-11T15:28:40Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 73578.24,
+  "devices": [
+   {
+    "device_id": "DEV082",
+    "os": "macOS",
+    "first_seen": "2024-04-12T15:28:40Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.123.172.178",
+    "first_seen": "2024-04-16T15:28:40Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00137",
+  "iban": "MA64000000000000000000000137",
+  "customer_id": "C0083",
+  "type": "pro",
+  "opened_at": "2023-08-09T22:26:37Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 6236.7,
+  "devices": [
+   {
+    "device_id": "DEV083",
+    "os": "macOS",
+    "first_seen": "2023-08-12T22:26:37Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.88.206.104",
+    "first_seen": "2023-08-10T22:26:37Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00138",
+  "iban": "MA64000000000000000000000138",
+  "customer_id": "C0083",
+  "type": "courant",
+  "opened_at": "2022-03-06T10:00:45Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 7476.48,
+  "devices": [
+   {
+    "device_id": "DEV083",
+    "os": "macOS",
+    "first_seen": "2022-03-08T10:00:45Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.88.206.104",
+    "first_seen": "2022-03-08T10:00:45Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00139",
+  "iban": "MA64000000000000000000000139",
+  "customer_id": "C0084",
+  "type": "epargne",
+  "opened_at": "2022-01-15T07:12:00Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 66405.21,
+  "devices": [
+   {
+    "device_id": "DEV084",
+    "os": "iOS",
+    "first_seen": "2022-01-16T07:12:00Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.130.81.80",
+    "first_seen": "2022-01-17T07:12:00Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00140",
+  "iban": "MA64000000000000000000000140",
+  "customer_id": "C0085",
+  "type": "epargne",
+  "opened_at": "2021-03-15T21:11:33Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 50881.53,
+  "devices": [
+   {
+    "device_id": "DEV085",
+    "os": "Android",
+    "first_seen": "2021-03-18T21:11:33Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.189.69.94",
+    "first_seen": "2021-03-17T21:11:33Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00141",
+  "iban": "MA64000000000000000000000141",
+  "customer_id": "C0086",
+  "type": "epargne",
+  "opened_at": "2023-10-03T00:32:26Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 7646.99,
+  "devices": [
+   {
+    "device_id": "DEV086",
+    "os": "macOS",
+    "first_seen": "2023-10-08T00:32:26Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.109.156.110",
+    "first_seen": "2023-10-07T00:32:26Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00142",
+  "iban": "MA64000000000000000000000142",
+  "customer_id": "C0087",
+  "type": "epargne",
+  "opened_at": "2023-12-02T16:07:04Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 49134.53,
+  "devices": [
+   {
+    "device_id": "DEV087",
+    "os": "iOS",
+    "first_seen": "2023-12-02T16:07:04Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.70.87.39",
+    "first_seen": "2023-12-06T16:07:04Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00143",
+  "iban": "MA64000000000000000000000143",
+  "customer_id": "C0087",
+  "type": "courant",
+  "opened_at": "2025-06-11T05:45:00Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 17746.31,
+  "devices": [
+   {
+    "device_id": "DEV087",
+    "os": "iOS",
+    "first_seen": "2025-06-15T05:45:00Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.70.87.39",
+    "first_seen": "2025-06-13T05:45:00Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00144",
+  "iban": "MA64000000000000000000000144",
+  "customer_id": "C0088",
+  "type": "pro",
+  "opened_at": "2023-05-31T10:43:42Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 21652.37,
+  "devices": [
+   {
+    "device_id": "DEV088",
+    "os": "Windows",
+    "first_seen": "2023-06-05T10:43:42Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.103.122.204",
+    "first_seen": "2023-06-02T10:43:42Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00145",
+  "iban": "MA64000000000000000000000145",
+  "customer_id": "C0088",
+  "type": "epargne",
+  "opened_at": "2021-09-05T19:14:11Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 72032.75,
+  "devices": [
+   {
+    "device_id": "DEV088",
+    "os": "Windows",
+    "first_seen": "2021-09-10T19:14:11Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.103.122.204",
+    "first_seen": "2021-09-07T19:14:11Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00146",
+  "iban": "MA64000000000000000000000146",
+  "customer_id": "C0089",
+  "type": "courant",
+  "opened_at": "2025-05-06T03:08:31Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 25409.64,
+  "devices": [
+   {
+    "device_id": "DEV089",
+    "os": "macOS",
+    "first_seen": "2025-05-10T03:08:31Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.110.73.221",
+    "first_seen": "2025-05-09T03:08:31Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00147",
+  "iban": "MA64000000000000000000000147",
+  "customer_id": "C0089",
+  "type": "epargne",
+  "opened_at": "2021-06-12T15:32:30Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 58775.94,
+  "devices": [
+   {
+    "device_id": "DEV089",
+    "os": "macOS",
+    "first_seen": "2021-06-12T15:32:30Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.110.73.221",
+    "first_seen": "2021-06-17T15:32:30Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00148",
+  "iban": "MA64000000000000000000000148",
+  "customer_id": "C0090",
+  "type": "courant",
+  "opened_at": "2025-11-04T03:54:34Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 43113.45,
+  "devices": [
+   {
+    "device_id": "DEV090",
+    "os": "macOS",
+    "first_seen": "2025-11-05T03:54:34Z"
+   },
+   {
+    "device_id": "DEV108",
+    "os": "Windows",
+    "first_seen": "2025-11-04T03:54:34Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.88.13.129",
+    "first_seen": "2025-11-07T03:54:34Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00149",
+  "iban": "MA64000000000000000000000149",
+  "customer_id": "C0091",
+  "type": "courant",
+  "opened_at": "2024-06-13T05:08:56Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 22189.9,
+  "devices": [
+   {
+    "device_id": "DEV091",
+    "os": "Windows",
+    "first_seen": "2024-06-18T05:08:56Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.152.52.126",
+    "first_seen": "2024-06-14T05:08:56Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00150",
+  "iban": "MA64000000000000000000000150",
+  "customer_id": "C0092",
+  "type": "pro",
+  "opened_at": "2021-04-01T20:16:53Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 38157.44,
+  "devices": [
+   {
+    "device_id": "DEV092",
+    "os": "iOS",
+    "first_seen": "2021-04-05T20:16:53Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.130.112.210",
+    "first_seen": "2021-04-01T20:16:53Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00151",
+  "iban": "MA64000000000000000000000151",
+  "customer_id": "C0093",
+  "type": "pro",
+  "opened_at": "2022-01-05T11:30:51Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 58945.78,
+  "devices": [
+   {
+    "device_id": "DEV093",
+    "os": "iOS",
+    "first_seen": "2022-01-10T11:30:51Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.127.220.130",
+    "first_seen": "2022-01-08T11:30:51Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00152",
+  "iban": "MA64000000000000000000000152",
+  "customer_id": "C0093",
+  "type": "courant",
+  "opened_at": "2021-07-14T02:09:19Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 72670.28,
+  "devices": [
+   {
+    "device_id": "DEV093",
+    "os": "iOS",
+    "first_seen": "2021-07-15T02:09:19Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.127.220.130",
+    "first_seen": "2021-07-15T02:09:19Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00153",
+  "iban": "MA64000000000000000000000153",
+  "customer_id": "C0094",
+  "type": "courant",
+  "opened_at": "2022-08-06T23:27:06Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 50698.84,
+  "devices": [
+   {
+    "device_id": "DEV094",
+    "os": "Windows",
+    "first_seen": "2022-08-09T23:27:06Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.190.144.127",
+    "first_seen": "2022-08-08T23:27:06Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00154",
+  "iban": "MA64000000000000000000000154",
+  "customer_id": "C0094",
+  "type": "pro",
+  "opened_at": "2022-12-26T08:22:29Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 76351.15,
+  "devices": [
+   {
+    "device_id": "DEV094",
+    "os": "Windows",
+    "first_seen": "2022-12-29T08:22:29Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.190.144.127",
+    "first_seen": "2022-12-31T08:22:29Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00155",
+  "iban": "MA64000000000000000000000155",
+  "customer_id": "C0095",
+  "type": "courant",
+  "opened_at": "2025-11-25T17:54:53Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 29925.22,
+  "devices": [
+   {
+    "device_id": "DEV095",
+    "os": "Windows",
+    "first_seen": "2025-11-26T17:54:53Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.103.3.171",
+    "first_seen": "2025-11-25T17:54:53Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00156",
+  "iban": "MA64000000000000000000000156",
+  "customer_id": "C0095",
+  "type": "pro",
+  "opened_at": "2024-07-13T15:47:39Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 1911.96,
+  "devices": [
+   {
+    "device_id": "DEV095",
+    "os": "Windows",
+    "first_seen": "2024-07-17T15:47:39Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.103.3.171",
+    "first_seen": "2024-07-18T15:47:39Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00157",
+  "iban": "MA64000000000000000000000157",
+  "customer_id": "C0096",
+  "type": "courant",
+  "opened_at": "2025-03-29T13:30:03Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 58330.06,
+  "devices": [
+   {
+    "device_id": "DEV096",
+    "os": "macOS",
+    "first_seen": "2025-03-29T13:30:03Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.105.57.113",
+    "first_seen": "2025-03-29T13:30:03Z"
+   },
+   {
+    "ip": "105.89.19.9",
+    "first_seen": "2025-03-29T13:30:03Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00158",
+  "iban": "MA64000000000000000000000158",
+  "customer_id": "C0096",
+  "type": "courant",
+  "opened_at": "2021-09-22T11:27:40Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 4919.33,
+  "devices": [
+   {
+    "device_id": "DEV096",
+    "os": "macOS",
+    "first_seen": "2021-09-23T11:27:40Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.105.57.113",
+    "first_seen": "2021-09-25T11:27:40Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00159",
+  "iban": "MA64000000000000000000000159",
+  "customer_id": "C0097",
+  "type": "courant",
+  "opened_at": "2025-10-30T10:24:43Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 45459.86,
+  "devices": [
+   {
+    "device_id": "DEV097",
+    "os": "iOS",
+    "first_seen": "2025-11-04T10:24:43Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.73.219.70",
+    "first_seen": "2025-11-01T10:24:43Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00160",
+  "iban": "MA64000000000000000000000160",
+  "customer_id": "C0097",
+  "type": "courant",
+  "opened_at": "2021-04-08T00:05:32Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 64854.98,
+  "devices": [
+   {
+    "device_id": "DEV097",
+    "os": "iOS",
+    "first_seen": "2021-04-11T00:05:32Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.73.219.70",
+    "first_seen": "2021-04-12T00:05:32Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00161",
+  "iban": "MA64000000000000000000000161",
+  "customer_id": "C0098",
+  "type": "epargne",
+  "opened_at": "2023-12-10T07:24:02Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 77584.41,
+  "devices": [
+   {
+    "device_id": "DEV098",
+    "os": "Android",
+    "first_seen": "2023-12-12T07:24:02Z"
+   },
+   {
+    "device_id": "DEV103",
+    "os": "macOS",
+    "first_seen": "2023-12-10T07:24:02Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.127.82.106",
+    "first_seen": "2023-12-11T07:24:02Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00162",
+  "iban": "MA64000000000000000000000162",
+  "customer_id": "C0098",
+  "type": "epargne",
+  "opened_at": "2025-03-20T07:49:05Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 23919.92,
+  "devices": [
+   {
+    "device_id": "DEV098",
+    "os": "Android",
+    "first_seen": "2025-03-21T07:49:05Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.127.82.106",
+    "first_seen": "2025-03-22T07:49:05Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00163",
+  "iban": "MA64000000000000000000000163",
+  "customer_id": "C0099",
+  "type": "epargne",
+  "opened_at": "2025-02-02T18:04:38Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 3736.02,
+  "devices": [
+   {
+    "device_id": "DEV099",
+    "os": "macOS",
+    "first_seen": "2025-02-06T18:04:38Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.169.44.186",
+    "first_seen": "2025-02-07T18:04:38Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00164",
+  "iban": "MA64000000000000000000000164",
+  "customer_id": "C0100",
+  "type": "courant",
+  "opened_at": "2025-11-16T05:49:19Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 43841.05,
+  "devices": [
+   {
+    "device_id": "DEV100",
+    "os": "macOS",
+    "first_seen": "2025-11-21T05:49:19Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.102.173.190",
+    "first_seen": "2025-11-21T05:49:19Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00165",
+  "iban": "MA64000000000000000000000165",
+  "customer_id": "C0100",
+  "type": "epargne",
+  "opened_at": "2023-03-26T07:57:06Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 10385.51,
+  "devices": [
+   {
+    "device_id": "DEV100",
+    "os": "macOS",
+    "first_seen": "2023-03-27T07:57:06Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.102.173.190",
+    "first_seen": "2023-03-31T07:57:06Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00166",
+  "iban": "MA64000000000000000000000166",
+  "customer_id": "C0101",
+  "type": "pro",
+  "opened_at": "2026-09-09T23:49:35Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 70013.72,
+  "devices": [
+   {
+    "device_id": "DEV115",
+    "os": "iOS",
+    "first_seen": "2026-09-12T23:49:35Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.71.220.96",
+    "first_seen": "2026-09-09T23:49:35Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00167",
+  "iban": "MA64000000000000000000000167",
+  "customer_id": "C0102",
+  "type": "courant",
+  "opened_at": "2026-09-14T07:29:44Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 15271.49,
+  "devices": [
+   {
+    "device_id": "DEV116",
+    "os": "Android",
+    "first_seen": "2026-09-17T07:29:44Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.131.48.68",
+    "first_seen": "2026-09-14T07:29:44Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00168",
+  "iban": "MA64000000000000000000000168",
+  "customer_id": "C0103",
+  "type": "courant",
+  "opened_at": "2026-10-19T06:41:19Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 7343.38,
+  "devices": [
+   {
+    "device_id": "DEV117",
+    "os": "Windows",
+    "first_seen": "2026-10-22T06:41:19Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.190.10.127",
+    "first_seen": "2026-10-21T06:41:19Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00169",
+  "iban": "MA64000000000000000000000169",
+  "customer_id": "C0104",
+  "type": "courant",
+  "opened_at": "2026-09-16T18:27:19Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 51664.45,
+  "devices": [
+   {
+    "device_id": "DEV118",
+    "os": "Android",
+    "first_seen": "2026-09-19T18:27:19Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.90.86.203",
+    "first_seen": "2026-09-16T18:27:19Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00170",
+  "iban": "MA64000000000000000000000170",
+  "customer_id": "C0105",
+  "type": "courant",
+  "opened_at": "2026-09-01T19:26:19Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 69913.81,
+  "devices": [
+   {
+    "device_id": "DEV119",
+    "os": "Windows",
+    "first_seen": "2026-09-01T19:26:19Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.178.209.119",
+    "first_seen": "2026-09-01T19:26:19Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00171",
+  "iban": "MA64000000000000000000000171",
+  "customer_id": "C0106",
+  "type": "courant",
+  "opened_at": "2026-10-06T00:02:28Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 59844.91,
+  "devices": [
+   {
+    "device_id": "DEV120",
+    "os": "Windows",
+    "first_seen": "2026-10-10T00:02:28Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.169.14.159",
+    "first_seen": "2026-10-08T00:02:28Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00172",
+  "iban": "MA64000000000000000000000172",
+  "customer_id": "C0107",
+  "type": "epargne",
+  "opened_at": "2026-08-17T23:39:34Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 57781.57,
+  "devices": [
+   {
+    "device_id": "DEV121",
+    "os": "iOS",
+    "first_seen": "2026-08-21T23:39:34Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.68.149.218",
+    "first_seen": "2026-08-17T23:39:34Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00173",
+  "iban": "MA64000000000000000000000173",
+  "customer_id": "C0108",
+  "type": "courant",
+  "opened_at": "2026-08-15T05:10:24Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 25027.3,
+  "devices": [
+   {
+    "device_id": "DEV122",
+    "os": "macOS",
+    "first_seen": "2026-08-18T05:10:24Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.131.140.40",
+    "first_seen": "2026-08-18T05:10:24Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00174",
+  "iban": "MA64000000000000000000000174",
+  "customer_id": "C0109",
+  "type": "courant",
+  "opened_at": "2026-08-17T22:55:01Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 55275.42,
+  "devices": [
+   {
+    "device_id": "DEV123",
+    "os": "iOS",
+    "first_seen": "2026-08-22T22:55:01Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.75.100.148",
+    "first_seen": "2026-08-18T22:55:01Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00175",
+  "iban": "MA64000000000000000000000175",
+  "customer_id": "C0110",
+  "type": "epargne",
+  "opened_at": "2026-09-20T20:39:44Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 71376.02,
+  "devices": [
+   {
+    "device_id": "DEV124",
+    "os": "iOS",
+    "first_seen": "2026-09-23T20:39:44Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.170.136.155",
+    "first_seen": "2026-09-25T20:39:44Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00176",
+  "iban": "MA64000000000000000000000176",
+  "customer_id": "C0111",
+  "type": "courant",
+  "opened_at": "2026-09-19T11:23:33Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 47998.59,
+  "devices": [
+   {
+    "device_id": "DEV125",
+    "os": "Windows",
+    "first_seen": "2026-09-19T11:23:33Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.168.248.83",
+    "first_seen": "2026-09-23T11:23:33Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00177",
+  "iban": "MA64000000000000000000000177",
+  "customer_id": "C0112",
+  "type": "epargne",
+  "opened_at": "2026-08-26T22:24:11Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 58928.14,
+  "devices": [
+   {
+    "device_id": "DEV126",
+    "os": "Windows",
+    "first_seen": "2026-08-30T22:24:11Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.99.8.93",
+    "first_seen": "2026-08-26T22:24:11Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00178",
+  "iban": "MA64000000000000000000000178",
+  "customer_id": "C0113",
+  "type": "courant",
+  "opened_at": "2026-10-14T09:29:42Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 19082.17,
+  "devices": [
+   {
+    "device_id": "DEV127",
+    "os": "Windows",
+    "first_seen": "2026-10-17T09:29:42Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.185.220.161",
+    "first_seen": "2026-10-15T09:29:42Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00179",
+  "iban": "MA64000000000000000000000179",
+  "customer_id": "C0114",
+  "type": "pro",
+  "opened_at": "2026-08-25T00:52:57Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 43038.0,
+  "devices": [
+   {
+    "device_id": "DEV128",
+    "os": "macOS",
+    "first_seen": "2026-08-30T00:52:57Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.173.38.61",
+    "first_seen": "2026-08-28T00:52:57Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00180",
+  "iban": "MA64000000000000000000000180",
+  "customer_id": "C0115",
+  "type": "courant",
+  "opened_at": "2026-09-01T11:33:19Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 70169.06,
+  "devices": [
+   {
+    "device_id": "DEV129",
+    "os": "Windows",
+    "first_seen": "2026-09-05T11:33:19Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.138.100.237",
+    "first_seen": "2026-09-02T11:33:19Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00181",
+  "iban": "MA64000000000000000000000181",
+  "customer_id": "C0116",
+  "type": "courant",
+  "opened_at": "2026-09-24T18:54:37Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 18900.02,
+  "devices": [
+   {
+    "device_id": "DEV130",
+    "os": "Windows",
+    "first_seen": "2026-09-25T18:54:37Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.177.134.186",
+    "first_seen": "2026-09-29T18:54:37Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00182",
+  "iban": "MA64000000000000000000000182",
+  "customer_id": "C0117",
+  "type": "courant",
+  "opened_at": "2026-10-15T23:13:53Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 10781.75,
+  "devices": [
+   {
+    "device_id": "DEV131",
+    "os": "Windows",
+    "first_seen": "2026-10-20T23:13:53Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.173.213.69",
+    "first_seen": "2026-10-20T23:13:53Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00183",
+  "iban": "MA64000000000000000000000183",
+  "customer_id": "C0118",
+  "type": "pro",
+  "opened_at": "2026-09-08T02:14:07Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 63811.82,
+  "devices": [
+   {
+    "device_id": "DEV132",
+    "os": "iOS",
+    "first_seen": "2026-09-11T02:14:07Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.157.158.145",
+    "first_seen": "2026-09-09T02:14:07Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00184",
+  "iban": "MA64000000000000000000000184",
+  "customer_id": "C0119",
+  "type": "courant",
+  "opened_at": "2026-10-03T11:28:58Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 8833.12,
+  "devices": [
+   {
+    "device_id": "DEV133",
+    "os": "Windows",
+    "first_seen": "2026-10-05T11:28:58Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.114.232.209",
+    "first_seen": "2026-10-05T11:28:58Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00185",
+  "iban": "MA64000000000000000000000185",
+  "customer_id": "C0120",
+  "type": "courant",
+  "opened_at": "2026-10-10T07:39:28Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 64434.16,
+  "devices": [
+   {
+    "device_id": "DEV134",
+    "os": "Windows",
+    "first_seen": "2026-10-12T07:39:28Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.99.171.137",
+    "first_seen": "2026-10-11T07:39:28Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00186",
+  "iban": "MA64000000000000000000000186",
+  "customer_id": "C0121",
+  "type": "pro",
+  "opened_at": "2026-09-01T03:35:03Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 38054.38,
+  "devices": [
+   {
+    "device_id": "DEV135",
+    "os": "macOS",
+    "first_seen": "2026-09-05T03:35:03Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.160.132.13",
+    "first_seen": "2026-09-06T03:35:03Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00187",
+  "iban": "MA64000000000000000000000187",
+  "customer_id": "C0122",
+  "type": "epargne",
+  "opened_at": "2026-09-16T11:13:08Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 74015.62,
+  "devices": [
+   {
+    "device_id": "DEV136",
+    "os": "macOS",
+    "first_seen": "2026-09-21T11:13:08Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.105.206.237",
+    "first_seen": "2026-09-19T11:13:08Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00188",
+  "iban": "MA64000000000000000000000188",
+  "customer_id": "C0123",
+  "type": "courant",
+  "opened_at": "2026-09-30T11:57:59Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 29434.82,
+  "devices": [
+   {
+    "device_id": "DEV137",
+    "os": "macOS",
+    "first_seen": "2026-10-02T11:57:59Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.97.66.186",
+    "first_seen": "2026-10-02T11:57:59Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00189",
+  "iban": "MA64000000000000000000000189",
+  "customer_id": "C0124",
+  "type": "courant",
+  "opened_at": "2026-08-18T20:26:50Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 67987.09,
+  "devices": [
+   {
+    "device_id": "DEV138",
+    "os": "iOS",
+    "first_seen": "2026-08-20T20:26:50Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.179.36.128",
+    "first_seen": "2026-08-21T20:26:50Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00190",
+  "iban": "MA64000000000000000000000190",
+  "customer_id": "C0125",
+  "type": "epargne",
+  "opened_at": "2026-09-15T07:17:18Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 5451.33,
+  "devices": [
+   {
+    "device_id": "DEV139",
+    "os": "iOS",
+    "first_seen": "2026-09-18T07:17:18Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.67.145.5",
+    "first_seen": "2026-09-20T07:17:18Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00191",
+  "iban": "MA64000000000000000000000191",
+  "customer_id": "C0126",
+  "type": "epargne",
+  "opened_at": "2026-09-30T02:12:04Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 20358.62,
+  "devices": [
+   {
+    "device_id": "DEV140",
+    "os": "Android",
+    "first_seen": "2026-10-02T02:12:04Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.75.43.126",
+    "first_seen": "2026-09-30T02:12:04Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00192",
+  "iban": "MA64000000000000000000000192",
+  "customer_id": "C0127",
+  "type": "courant",
+  "opened_at": "2026-09-01T09:12:16Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 11366.8,
+  "devices": [
+   {
+    "device_id": "DEV141",
+    "os": "Windows",
+    "first_seen": "2026-09-05T09:12:16Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.70.42.45",
+    "first_seen": "2026-09-03T09:12:16Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00193",
+  "iban": "MA64000000000000000000000193",
+  "customer_id": "C0128",
+  "type": "pro",
+  "opened_at": "2026-09-10T09:39:35Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 47136.78,
+  "devices": [
+   {
+    "device_id": "DEV142",
+    "os": "Android",
+    "first_seen": "2026-09-14T09:39:35Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.161.174.84",
+    "first_seen": "2026-09-12T09:39:35Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00194",
+  "iban": "MA64000000000000000000000194",
+  "customer_id": "C0129",
+  "type": "courant",
+  "opened_at": "2026-10-16T03:46:05Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 31186.39,
+  "devices": [
+   {
+    "device_id": "DEV143",
+    "os": "Android",
+    "first_seen": "2026-10-19T03:46:05Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.120.219.96",
+    "first_seen": "2026-10-16T03:46:05Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00195",
+  "iban": "MA64000000000000000000000195",
+  "customer_id": "C0130",
+  "type": "courant",
+  "opened_at": "2026-10-02T03:18:39Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 27946.6,
+  "devices": [
+   {
+    "device_id": "DEV144",
+    "os": "iOS",
+    "first_seen": "2026-10-02T03:18:39Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.117.43.181",
+    "first_seen": "2026-10-05T03:18:39Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00196",
+  "iban": "MA64000000000000000000000196",
+  "customer_id": "C0131",
+  "type": "pro",
+  "opened_at": "2026-09-15T13:23:06Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 8124.98,
+  "devices": [
+   {
+    "device_id": "DEV145",
+    "os": "Windows",
+    "first_seen": "2026-09-15T13:23:06Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.97.155.193",
+    "first_seen": "2026-09-18T13:23:06Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00197",
+  "iban": "MA64000000000000000000000197",
+  "customer_id": "C0132",
+  "type": "pro",
+  "opened_at": "2026-10-06T08:52:02Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 18717.42,
+  "devices": [
+   {
+    "device_id": "DEV146",
+    "os": "Windows",
+    "first_seen": "2026-10-08T08:52:02Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.162.38.166",
+    "first_seen": "2026-10-08T08:52:02Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00198",
+  "iban": "MA64000000000000000000000198",
+  "customer_id": "C0133",
+  "type": "courant",
+  "opened_at": "2026-10-01T05:45:49Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 1360.66,
+  "devices": [
+   {
+    "device_id": "DEV147",
+    "os": "macOS",
+    "first_seen": "2026-10-04T05:45:49Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.95.181.238",
+    "first_seen": "2026-10-01T05:45:49Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00199",
+  "iban": "MA64000000000000000000000199",
+  "customer_id": "C0134",
+  "type": "pro",
+  "opened_at": "2026-09-03T05:13:23Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 63582.78,
+  "devices": [
+   {
+    "device_id": "DEV148",
+    "os": "Android",
+    "first_seen": "2026-09-08T05:13:23Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.104.178.201",
+    "first_seen": "2026-09-04T05:13:23Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00200",
+  "iban": "MA64000000000000000000000200",
+  "customer_id": "C0135",
+  "type": "pro",
+  "opened_at": "2026-09-29T21:39:30Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 52361.08,
+  "devices": [
+   {
+    "device_id": "DEV149",
+    "os": "Android",
+    "first_seen": "2026-10-04T21:39:30Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.135.156.193",
+    "first_seen": "2026-10-03T21:39:30Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00201",
+  "iban": "MA64000000000000000000000201",
+  "customer_id": "C0136",
+  "type": "epargne",
+  "opened_at": "2026-08-28T01:25:40Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 11787.62,
+  "devices": [
+   {
+    "device_id": "DEV150",
+    "os": "macOS",
+    "first_seen": "2026-08-31T01:25:40Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.78.46.119",
+    "first_seen": "2026-08-30T01:25:40Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00202",
+  "iban": "MA64000000000000000000000202",
+  "customer_id": "C0137",
+  "type": "courant",
+  "opened_at": "2026-08-28T06:28:21Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 66384.86,
+  "devices": [
+   {
+    "device_id": "DEV151",
+    "os": "iOS",
+    "first_seen": "2026-08-30T06:28:21Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.182.217.15",
+    "first_seen": "2026-09-01T06:28:21Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00203",
+  "iban": "MA64000000000000000000000203",
+  "customer_id": "C0138",
+  "type": "courant",
+  "opened_at": "2026-09-08T01:26:42Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 34756.1,
+  "devices": [
+   {
+    "device_id": "DEV152",
+    "os": "iOS",
+    "first_seen": "2026-09-09T01:26:42Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.138.245.59",
+    "first_seen": "2026-09-13T01:26:42Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00204",
+  "iban": "MA64000000000000000000000204",
+  "customer_id": "C0139",
+  "type": "courant",
+  "opened_at": "2026-09-11T08:54:15Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 33612.9,
+  "devices": [
+   {
+    "device_id": "DEV153",
+    "os": "macOS",
+    "first_seen": "2026-09-12T08:54:15Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.94.4.60",
+    "first_seen": "2026-09-13T08:54:15Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00205",
+  "iban": "MA64000000000000000000000205",
+  "customer_id": "C0140",
+  "type": "pro",
+  "opened_at": "2026-09-13T08:54:15Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 29521.47,
+  "devices": [
+   {
+    "device_id": "DEV153",
+    "os": "macOS",
+    "first_seen": "2026-09-15T08:54:15Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.94.4.60",
+    "first_seen": "2026-09-16T08:54:15Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00206",
+  "iban": "MA64000000000000000000000206",
+  "customer_id": "C0141",
+  "type": "courant",
+  "opened_at": "2026-09-13T08:54:15Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 65794.37,
+  "devices": [
+   {
+    "device_id": "DEV153",
+    "os": "macOS",
+    "first_seen": "2026-09-15T08:54:15Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.94.4.60",
+    "first_seen": "2026-09-13T08:54:15Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00207",
+  "iban": "MA64000000000000000000000207",
+  "customer_id": "C0142",
+  "type": "epargne",
+  "opened_at": "2026-09-14T08:54:15Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 3281.61,
+  "devices": [
+   {
+    "device_id": "DEV153",
+    "os": "macOS",
+    "first_seen": "2026-09-15T08:54:15Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.94.4.60",
+    "first_seen": "2026-09-17T08:54:15Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00208",
+  "iban": "MA64000000000000000000000208",
+  "customer_id": "C0143",
+  "type": "pro",
+  "opened_at": "2026-09-10T08:54:15Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 22509.4,
+  "devices": [
+   {
+    "device_id": "DEV153",
+    "os": "macOS",
+    "first_seen": "2026-09-10T08:54:15Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.94.4.60",
+    "first_seen": "2026-09-11T08:54:15Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00209",
+  "iban": "MA64000000000000000000000209",
+  "customer_id": "C0144",
+  "type": "pro",
+  "opened_at": "2026-09-13T08:54:15Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 26881.04,
+  "devices": [
+   {
+    "device_id": "DEV153",
+    "os": "macOS",
+    "first_seen": "2026-09-18T08:54:15Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.94.4.60",
+    "first_seen": "2026-09-18T08:54:15Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00210",
+  "iban": "MA64000000000000000000000210",
+  "customer_id": "C0145",
+  "type": "courant",
+  "opened_at": "2026-09-13T08:54:15Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 59888.62,
+  "devices": [
+   {
+    "device_id": "DEV153",
+    "os": "macOS",
+    "first_seen": "2026-09-13T08:54:15Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.94.4.60",
+    "first_seen": "2026-09-18T08:54:15Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00211",
+  "iban": "MA64000000000000000000000211",
+  "customer_id": "C0146",
+  "type": "pro",
+  "opened_at": "2026-10-21T20:34:20Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 41460.25,
+  "devices": [
+   {
+    "device_id": "DEV154",
+    "os": "iOS",
+    "first_seen": "2026-10-24T20:34:20Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.137.254.128",
+    "first_seen": "2026-10-21T20:34:20Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00212",
+  "iban": "MA64000000000000000000000212",
+  "customer_id": "C0147",
+  "type": "epargne",
+  "opened_at": "2026-10-18T20:34:20Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 55826.81,
+  "devices": [
+   {
+    "device_id": "DEV154",
+    "os": "iOS",
+    "first_seen": "2026-10-21T20:34:20Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.137.254.128",
+    "first_seen": "2026-10-20T20:34:20Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00213",
+  "iban": "MA64000000000000000000000213",
+  "customer_id": "C0148",
+  "type": "courant",
+  "opened_at": "2026-10-24T20:34:20Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 37372.09,
+  "devices": [
+   {
+    "device_id": "DEV154",
+    "os": "iOS",
+    "first_seen": "2026-10-28T20:34:20Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.137.254.128",
+    "first_seen": "2026-10-25T20:34:20Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00214",
+  "iban": "MA64000000000000000000000214",
+  "customer_id": "C0149",
+  "type": "pro",
+  "opened_at": "2026-10-18T20:34:20Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 14938.96,
+  "devices": [
+   {
+    "device_id": "DEV154",
+    "os": "iOS",
+    "first_seen": "2026-10-23T20:34:20Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.137.254.128",
+    "first_seen": "2026-10-19T20:34:20Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00215",
+  "iban": "MA64000000000000000000000215",
+  "customer_id": "C0150",
+  "type": "pro",
+  "opened_at": "2026-10-19T20:34:20Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 65263.21,
+  "devices": [
+   {
+    "device_id": "DEV154",
+    "os": "iOS",
+    "first_seen": "2026-10-19T20:34:20Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.137.254.128",
+    "first_seen": "2026-10-22T20:34:20Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00216",
+  "iban": "MA64000000000000000000000216",
+  "customer_id": "C0151",
+  "type": "courant",
+  "opened_at": "2026-10-20T20:34:20Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 5896.52,
+  "devices": [
+   {
+    "device_id": "DEV154",
+    "os": "iOS",
+    "first_seen": "2026-10-23T20:34:20Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.137.254.128",
+    "first_seen": "2026-10-20T20:34:20Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00217",
+  "iban": "MA64000000000000000000000217",
+  "customer_id": "C0152",
+  "type": "courant",
+  "opened_at": "2026-09-13T13:19:20Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 3690.99,
+  "devices": [
+   {
+    "device_id": "DEV155",
+    "os": "Android",
+    "first_seen": "2026-09-18T13:19:20Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.91.251.39",
+    "first_seen": "2026-09-14T13:19:20Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00218",
+  "iban": "MA64000000000000000000000218",
+  "customer_id": "C0153",
+  "type": "courant",
+  "opened_at": "2026-09-09T13:19:20Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 41241.94,
+  "devices": [
+   {
+    "device_id": "DEV155",
+    "os": "Android",
+    "first_seen": "2026-09-10T13:19:20Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.91.251.39",
+    "first_seen": "2026-09-09T13:19:20Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00219",
+  "iban": "MA64000000000000000000000219",
+  "customer_id": "C0154",
+  "type": "courant",
+  "opened_at": "2026-09-12T13:19:20Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 41181.37,
+  "devices": [
+   {
+    "device_id": "DEV155",
+    "os": "Android",
+    "first_seen": "2026-09-15T13:19:20Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.91.251.39",
+    "first_seen": "2026-09-14T13:19:20Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00220",
+  "iban": "MA64000000000000000000000220",
+  "customer_id": "C0155",
+  "type": "courant",
+  "opened_at": "2026-09-09T13:19:20Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 3143.36,
+  "devices": [
+   {
+    "device_id": "DEV155",
+    "os": "Android",
+    "first_seen": "2026-09-09T13:19:20Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.91.251.39",
+    "first_seen": "2026-09-12T13:19:20Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00221",
+  "iban": "MA64000000000000000000000221",
+  "customer_id": "C0156",
+  "type": "pro",
+  "opened_at": "2026-09-11T13:19:20Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 39132.1,
+  "devices": [
+   {
+    "device_id": "DEV155",
+    "os": "Android",
+    "first_seen": "2026-09-14T13:19:20Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.91.251.39",
+    "first_seen": "2026-09-12T13:19:20Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00222",
+  "iban": "MA64000000000000000000000222",
+  "customer_id": "C0157",
+  "type": "epargne",
+  "opened_at": "2026-09-13T13:19:20Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 10679.91,
+  "devices": [
+   {
+    "device_id": "DEV155",
+    "os": "Android",
+    "first_seen": "2026-09-17T13:19:20Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.91.251.39",
+    "first_seen": "2026-09-13T13:19:20Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00223",
+  "iban": "MA64000000000000000000000223",
+  "customer_id": "C0158",
+  "type": "courant",
+  "opened_at": "2026-09-11T13:19:20Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 54653.62,
+  "devices": [
+   {
+    "device_id": "DEV155",
+    "os": "Android",
+    "first_seen": "2026-09-11T13:19:20Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.91.251.39",
+    "first_seen": "2026-09-16T13:19:20Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00224",
+  "iban": "MA64000000000000000000000224",
+  "customer_id": "C0159",
+  "type": "courant",
+  "opened_at": "2026-09-08T13:19:20Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 56481.22,
+  "devices": [
+   {
+    "device_id": "DEV155",
+    "os": "Android",
+    "first_seen": "2026-09-12T13:19:20Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.91.251.39",
+    "first_seen": "2026-09-09T13:19:20Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00225",
+  "iban": "MA64000000000000000000000225",
+  "customer_id": "C0160",
+  "type": "pro",
+  "opened_at": "2026-10-03T04:42:05Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 42568.26,
+  "devices": [
+   {
+    "device_id": "DEV156",
+    "os": "Android",
+    "first_seen": "2026-10-03T04:42:05Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.156.162.175",
+    "first_seen": "2026-10-03T04:42:05Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00226",
+  "iban": "MA64000000000000000000000226",
+  "customer_id": "C0161",
+  "type": "epargne",
+  "opened_at": "2026-08-25T19:16:26Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 56066.57,
+  "devices": [
+   {
+    "device_id": "DEV157",
+    "os": "Windows",
+    "first_seen": "2026-08-27T19:16:26Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.141.169.78",
+    "first_seen": "2026-08-25T19:16:26Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00227",
+  "iban": "MA64000000000000000000000227",
+  "customer_id": "C0162",
+  "type": "pro",
+  "opened_at": "2026-09-07T06:49:08Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 48111.44,
+  "devices": [
+   {
+    "device_id": "DEV158",
+    "os": "macOS",
+    "first_seen": "2026-09-07T06:49:08Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.140.255.161",
+    "first_seen": "2026-09-07T06:49:08Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00228",
+  "iban": "MA64000000000000000000000228",
+  "customer_id": "C0163",
+  "type": "courant",
+  "opened_at": "2026-10-07T22:37:04Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 38965.37,
+  "devices": [
+   {
+    "device_id": "DEV159",
+    "os": "macOS",
+    "first_seen": "2026-10-09T22:37:04Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.141.39.82",
+    "first_seen": "2026-10-10T22:37:04Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00229",
+  "iban": "MA64000000000000000000000229",
+  "customer_id": "C0164",
+  "type": "courant",
+  "opened_at": "2026-09-11T13:01:20Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 24648.48,
+  "devices": [
+   {
+    "device_id": "DEV160",
+    "os": "iOS",
+    "first_seen": "2026-09-12T13:01:20Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.167.63.29",
+    "first_seen": "2026-09-12T13:01:20Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00230",
+  "iban": "MA64000000000000000000000230",
+  "customer_id": "C0165",
+  "type": "epargne",
+  "opened_at": "2026-09-09T23:02:47Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 25747.89,
+  "devices": [
+   {
+    "device_id": "DEV161",
+    "os": "macOS",
+    "first_seen": "2026-09-13T23:02:47Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.137.144.123",
+    "first_seen": "2026-09-12T23:02:47Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00231",
+  "iban": "MA64000000000000000000000231",
+  "customer_id": "C0166",
+  "type": "epargne",
+  "opened_at": "2026-08-26T13:13:10Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 52054.25,
+  "devices": [
+   {
+    "device_id": "DEV162",
+    "os": "macOS",
+    "first_seen": "2026-08-29T13:13:10Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.77.226.35",
+    "first_seen": "2026-08-31T13:13:10Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00232",
+  "iban": "MA64000000000000000000000232",
+  "customer_id": "C0167",
+  "type": "epargne",
+  "opened_at": "2026-08-30T09:08:11Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 43700.79,
+  "devices": [
+   {
+    "device_id": "DEV163",
+    "os": "Android",
+    "first_seen": "2026-08-31T09:08:11Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.154.17.23",
+    "first_seen": "2026-09-01T09:08:11Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00233",
+  "iban": "MA64000000000000000000000233",
+  "customer_id": "C0168",
+  "type": "courant",
+  "opened_at": "2026-09-25T04:10:39Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 57795.16,
+  "devices": [
+   {
+    "device_id": "DEV164",
+    "os": "macOS",
+    "first_seen": "2026-09-27T04:10:39Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.146.139.160",
+    "first_seen": "2026-09-27T04:10:39Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00234",
+  "iban": "MA64000000000000000000000234",
+  "customer_id": "C0169",
+  "type": "courant",
+  "opened_at": "2026-09-30T05:20:21Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 66832.43,
+  "devices": [
+   {
+    "device_id": "DEV165",
+    "os": "iOS",
+    "first_seen": "2026-10-02T05:20:21Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.80.177.101",
+    "first_seen": "2026-10-05T05:20:21Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00235",
+  "iban": "MA64000000000000000000000235",
+  "customer_id": "C0170",
+  "type": "pro",
+  "opened_at": "2026-08-18T21:03:13Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 18669.01,
+  "devices": [
+   {
+    "device_id": "DEV166",
+    "os": "macOS",
+    "first_seen": "2026-08-23T21:03:13Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.188.192.221",
+    "first_seen": "2026-08-18T21:03:13Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00236",
+  "iban": "MA64000000000000000000000236",
+  "customer_id": "C0171",
+  "type": "epargne",
+  "opened_at": "2026-10-18T07:31:56Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 6446.41,
+  "devices": [
+   {
+    "device_id": "DEV167",
+    "os": "macOS",
+    "first_seen": "2026-10-19T07:31:56Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.79.152.218",
+    "first_seen": "2026-10-20T07:31:56Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00237",
+  "iban": "MA64000000000000000000000237",
+  "customer_id": "C0172",
+  "type": "pro",
+  "opened_at": "2026-09-09T08:57:23Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 55732.44,
+  "devices": [
+   {
+    "device_id": "DEV168",
+    "os": "iOS",
+    "first_seen": "2026-09-13T08:57:23Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.150.53.15",
+    "first_seen": "2026-09-13T08:57:23Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00238",
+  "iban": "MA64000000000000000000000238",
+  "customer_id": "C0173",
+  "type": "courant",
+  "opened_at": "2026-10-19T14:25:56Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 66436.69,
+  "devices": [
+   {
+    "device_id": "DEV169",
+    "os": "Windows",
+    "first_seen": "2026-10-24T14:25:56Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.171.5.29",
+    "first_seen": "2026-10-19T14:25:56Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00239",
+  "iban": "MA64000000000000000000000239",
+  "customer_id": "C0174",
+  "type": "pro",
+  "opened_at": "2026-08-22T02:16:24Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 51921.58,
+  "devices": [
+   {
+    "device_id": "DEV170",
+    "os": "macOS",
+    "first_seen": "2026-08-22T02:16:24Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.169.63.124",
+    "first_seen": "2026-08-27T02:16:24Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00240",
+  "iban": "MA64000000000000000000000240",
+  "customer_id": "C0175",
+  "type": "courant",
+  "opened_at": "2026-08-28T16:14:44Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 32299.04,
+  "devices": [
+   {
+    "device_id": "DEV171",
+    "os": "Android",
+    "first_seen": "2026-08-30T16:14:44Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.132.250.35",
+    "first_seen": "2026-08-29T16:14:44Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00241",
+  "iban": "MA64000000000000000000000241",
+  "customer_id": "C0176",
+  "type": "courant",
+  "opened_at": "2026-09-21T11:27:20Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 54327.66,
+  "devices": [
+   {
+    "device_id": "DEV172",
+    "os": "Android",
+    "first_seen": "2026-09-21T11:27:20Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.97.112.74",
+    "first_seen": "2026-09-25T11:27:20Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00242",
+  "iban": "MA64000000000000000000000242",
+  "customer_id": "C0177",
+  "type": "pro",
+  "opened_at": "2026-10-05T06:01:36Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 4470.98,
+  "devices": [
+   {
+    "device_id": "DEV173",
+    "os": "Windows",
+    "first_seen": "2026-10-08T06:01:36Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.182.177.190",
+    "first_seen": "2026-10-05T06:01:36Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00243",
+  "iban": "MA64000000000000000000000243",
+  "customer_id": "C0178",
+  "type": "epargne",
+  "opened_at": "2026-09-10T09:37:08Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 52384.86,
+  "devices": [
+   {
+    "device_id": "DEV174",
+    "os": "Android",
+    "first_seen": "2026-09-15T09:37:08Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.143.33.73",
+    "first_seen": "2026-09-12T09:37:08Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00244",
+  "iban": "MA64000000000000000000000244",
+  "customer_id": "C0179",
+  "type": "epargne",
+  "opened_at": "2026-09-01T23:46:37Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 35963.21,
+  "devices": [
+   {
+    "device_id": "DEV175",
+    "os": "iOS",
+    "first_seen": "2026-09-05T23:46:37Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.70.40.5",
+    "first_seen": "2026-09-05T23:46:37Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00245",
+  "iban": "MA64000000000000000000000245",
+  "customer_id": "C0180",
+  "type": "courant",
+  "opened_at": "2026-08-17T04:58:23Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 47551.21,
+  "devices": [
+   {
+    "device_id": "DEV176",
+    "os": "Android",
+    "first_seen": "2026-08-18T04:58:23Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.140.117.217",
+    "first_seen": "2026-08-17T04:58:23Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00246",
+  "iban": "MA64000000000000000000000246",
+  "customer_id": "C0181",
+  "type": "pro",
+  "opened_at": "2026-10-18T13:10:22Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 30519.91,
+  "devices": [
+   {
+    "device_id": "DEV177",
+    "os": "macOS",
+    "first_seen": "2026-10-21T13:10:22Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.122.111.63",
+    "first_seen": "2026-10-22T13:10:22Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00247",
+  "iban": "MA64000000000000000000000247",
+  "customer_id": "C0182",
+  "type": "courant",
+  "opened_at": "2026-09-17T21:40:35Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 77755.31,
+  "devices": [
+   {
+    "device_id": "DEV178",
+    "os": "Windows",
+    "first_seen": "2026-09-19T21:40:35Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.103.98.127",
+    "first_seen": "2026-09-21T21:40:35Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00248",
+  "iban": "MA64000000000000000000000248",
+  "customer_id": "C0183",
+  "type": "courant",
+  "opened_at": "2026-08-30T11:33:00Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 66981.52,
+  "devices": [
+   {
+    "device_id": "DEV179",
+    "os": "iOS",
+    "first_seen": "2026-08-30T11:33:00Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.177.118.224",
+    "first_seen": "2026-08-31T11:33:00Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00249",
+  "iban": "MA64000000000000000000000249",
+  "customer_id": "C0184",
+  "type": "courant",
+  "opened_at": "2026-08-19T05:23:29Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 58073.95,
+  "devices": [
+   {
+    "device_id": "DEV180",
+    "os": "macOS",
+    "first_seen": "2026-08-20T05:23:29Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.84.183.45",
+    "first_seen": "2026-08-22T05:23:29Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00250",
+  "iban": "MA64000000000000000000000250",
+  "customer_id": "C0185",
+  "type": "courant",
+  "opened_at": "2026-09-10T22:29:58Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 39901.45,
+  "devices": [
+   {
+    "device_id": "DEV181",
+    "os": "Windows",
+    "first_seen": "2026-09-10T22:29:58Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.143.229.227",
+    "first_seen": "2026-09-12T22:29:58Z"
+   }
+  ]
+ },
+ {
+  "account_id": "ACC00251",
+  "iban": "MA64000000000000000000000251",
+  "customer_id": "C0186",
+  "type": "courant",
+  "opened_at": "2026-09-17T11:57:08Z",
+  "status": "active",
+  "currency": "MAD",
+  "balance": 11956.46,
+  "devices": [
+   {
+    "device_id": "DEV182",
+    "os": "Windows",
+    "first_seen": "2026-09-22T11:57:08Z"
+   }
+  ],
+  "ips": [
+   {
+    "ip": "105.179.126.134",
+    "first_seen": "2026-09-19T11:57:08Z"
+   }
+  ]
+ }
+]

@@ -1,0 +1,4730 @@
+[
+ {
+  "customer_id": "C0001",
+  "first_name": "Nadia",
+  "last_name": "Kettani",
+  "cin": "XD334130",
+  "date_of_birth": "1998-10-18T00:00:00Z",
+  "email": "nadia.kettani431@mail.ma",
+  "phone": "+212686848884",
+  "segment": "business",
+  "kyc": {
+   "level": "enhanced",
+   "verified_at": "2022-01-06T02:13:21Z",
+   "documents": [
+    "bulletin_paie",
+    "justificatif_domicile",
+    "passeport"
+   ]
+  },
+  "address": {
+   "address_id": "ADR001",
+   "street": "74 Bd Mohammed V",
+   "city": "Rabat",
+   "postal_code": "10000"
+  },
+  "created_at": "2022-01-06T02:13:21Z",
+  "company": {
+   "ice": "001043980181987",
+   "activity": "commerce"
+  }
+ },
+ {
+  "customer_id": "C0002",
+  "first_name": "Reda",
+  "last_name": "Naciri",
+  "cin": "XZ851215",
+  "date_of_birth": "1996-05-01T00:00:00Z",
+  "email": "reda.naciri869@mail.ma",
+  "phone": "+212659505484",
+  "segment": "retail",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2025-07-30T17:00:49Z",
+   "documents": [
+    "bulletin_paie",
+    "cin"
+   ]
+  },
+  "address": {
+   "address_id": "ADR002",
+   "street": "150 Rue Oued Fès",
+   "city": "Oujda",
+   "postal_code": "60000"
+  },
+  "created_at": "2025-07-30T17:00:49Z"
+ },
+ {
+  "customer_id": "C0003",
+  "first_name": "Imane",
+  "last_name": "Bennani",
+  "cin": "TY207559",
+  "date_of_birth": "1999-07-16T00:00:00Z",
+  "email": "imane.bennani146@mail.ma",
+  "phone": "+212674708126",
+  "segment": "business",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2022-11-29T13:47:14Z",
+   "documents": [
+    "bulletin_paie"
+   ]
+  },
+  "address": {
+   "address_id": "ADR003",
+   "street": "103 Rue Ibn Sina",
+   "city": "Tétouan",
+   "postal_code": "93000"
+  },
+  "created_at": "2022-11-29T13:47:14Z",
+  "company": {
+   "ice": "009257823252959",
+   "activity": "services"
+  }
+ },
+ {
+  "customer_id": "C0004",
+  "first_name": "Soukaina",
+  "last_name": "Haddad",
+  "cin": "GJ826293",
+  "date_of_birth": "1991-08-17T00:00:00Z",
+  "email": "soukaina.haddad786@mail.ma",
+  "phone": "+212676727300",
+  "segment": "retail",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2024-11-24T15:54:55Z",
+   "documents": [
+    "cin",
+    "passeport",
+    "justificatif_domicile"
+   ]
+  },
+  "address": {
+   "address_id": "ADR004",
+   "street": "26 Av. des Nations Unies",
+   "city": "Kénitra",
+   "postal_code": "14000"
+  },
+  "created_at": "2024-11-24T15:54:55Z"
+ },
+ {
+  "customer_id": "C0005",
+  "first_name": "Sara",
+  "last_name": "Idrissi",
+  "cin": "VU976981",
+  "date_of_birth": "1965-10-26T00:00:00Z",
+  "email": "sara.idrissi204@mail.ma",
+  "phone": "+212643264201",
+  "segment": "retail",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2024-10-28T05:18:21Z",
+   "documents": [
+    "cin",
+    "justificatif_domicile",
+    "passeport"
+   ]
+  },
+  "address": {
+   "address_id": "ADR005",
+   "street": "40 Av. Hassan II",
+   "city": "Agadir",
+   "postal_code": "80000"
+  },
+  "created_at": "2024-10-28T05:18:21Z"
+ },
+ {
+  "customer_id": "C0006",
+  "first_name": "Reda",
+  "last_name": "Idrissi",
+  "cin": "FE921494",
+  "date_of_birth": "1997-05-17T00:00:00Z",
+  "email": "reda.idrissi422@mail.ma",
+  "phone": "+212662399581",
+  "segment": "retail",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2025-04-18T02:45:16Z",
+   "documents": [
+    "passeport",
+    "bulletin_paie",
+    "cin"
+   ]
+  },
+  "address": {
+   "address_id": "ADR006",
+   "street": "100 Bd Mohammed V",
+   "city": "Rabat",
+   "postal_code": "10000"
+  },
+  "created_at": "2025-04-18T02:45:16Z"
+ },
+ {
+  "customer_id": "C0007",
+  "first_name": "Loubna",
+  "last_name": "Filali",
+  "cin": "EV644854",
+  "date_of_birth": "1973-07-20T00:00:00Z",
+  "email": "loubna.filali345@mail.ma",
+  "phone": "+212671581409",
+  "segment": "premium",
+  "kyc": {
+   "level": "enhanced",
+   "verified_at": "2024-12-20T14:56:09Z",
+   "documents": [
+    "cin"
+   ]
+  },
+  "address": {
+   "address_id": "ADR007",
+   "street": "103 Av. Hassan II",
+   "city": "Tétouan",
+   "postal_code": "93000"
+  },
+  "created_at": "2024-12-20T14:56:09Z"
+ },
+ {
+  "customer_id": "C0008",
+  "first_name": "Imane",
+  "last_name": "Berrada",
+  "cin": "FN386058",
+  "date_of_birth": "1987-09-14T00:00:00Z",
+  "email": "imane.berrada889@mail.ma",
+  "phone": "+212620557407",
+  "segment": "retail",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2025-05-25T19:19:38Z",
+   "documents": [
+    "passeport",
+    "bulletin_paie"
+   ]
+  },
+  "address": {
+   "address_id": "ADR008",
+   "street": "68 Av. des Nations Unies",
+   "city": "Marrakech",
+   "postal_code": "40000"
+  },
+  "created_at": "2025-05-25T19:19:38Z"
+ },
+ {
+  "customer_id": "C0009",
+  "first_name": "Salma",
+  "last_name": "Amrani",
+  "cin": "PU921364",
+  "date_of_birth": "2002-03-01T00:00:00Z",
+  "email": "salma.amrani361@mail.ma",
+  "phone": "+212631039853",
+  "segment": "retail",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2021-01-16T05:48:18Z",
+   "documents": [
+    "passeport",
+    "cin",
+    "bulletin_paie"
+   ]
+  },
+  "address": {
+   "address_id": "ADR009",
+   "street": "146 Av. Allal Ben Abdellah",
+   "city": "Tétouan",
+   "postal_code": "93000"
+  },
+  "created_at": "2021-01-16T05:48:18Z"
+ },
+ {
+  "customer_id": "C0010",
+  "first_name": "Fatima",
+  "last_name": "Tazi",
+  "cin": "JV978068",
+  "date_of_birth": "1964-05-11T00:00:00Z",
+  "email": "fatima.tazi166@mail.ma",
+  "phone": "+212645011808",
+  "segment": "retail",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2022-07-31T07:31:24Z",
+   "documents": [
+    "cin"
+   ]
+  },
+  "address": {
+   "address_id": "ADR010",
+   "street": "66 Rue Al Massira",
+   "city": "Oujda",
+   "postal_code": "60000"
+  },
+  "created_at": "2022-07-31T07:31:24Z"
+ },
+ {
+  "customer_id": "C0011",
+  "first_name": "Nadia",
+  "last_name": "Amrani",
+  "cin": "XZ745026",
+  "date_of_birth": "1962-07-11T00:00:00Z",
+  "email": "nadia.amrani623@mail.ma",
+  "phone": "+212638942204",
+  "segment": "retail",
+  "kyc": {
+   "level": "enhanced",
+   "verified_at": "2023-12-25T08:46:11Z",
+   "documents": [
+    "bulletin_paie",
+    "justificatif_domicile"
+   ]
+  },
+  "address": {
+   "address_id": "ADR011",
+   "street": "176 Bd Zerktouni",
+   "city": "Rabat",
+   "postal_code": "10000"
+  },
+  "created_at": "2023-12-25T08:46:11Z"
+ },
+ {
+  "customer_id": "C0012",
+  "first_name": "Nadia",
+  "last_name": "Rifai",
+  "cin": "UL307039",
+  "date_of_birth": "1995-01-24T00:00:00Z",
+  "email": "nadia.rifai116@mail.ma",
+  "phone": "+212631759933",
+  "segment": "business",
+  "kyc": {
+   "level": "enhanced",
+   "verified_at": "2024-07-18T10:40:11Z",
+   "documents": [
+    "cin"
+   ]
+  },
+  "address": {
+   "address_id": "ADR012",
+   "street": "166 Rue Ibn Sina",
+   "city": "Meknès",
+   "postal_code": "50000"
+  },
+  "created_at": "2024-07-18T10:40:11Z",
+  "company": {
+   "ice": "003207773472864",
+   "activity": "services"
+  }
+ },
+ {
+  "customer_id": "C0013",
+  "first_name": "Bilal",
+  "last_name": "Squalli",
+  "cin": "JE339343",
+  "date_of_birth": "1961-01-09T00:00:00Z",
+  "email": "bilal.squalli555@mail.ma",
+  "phone": "+212674269259",
+  "segment": "retail",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2025-08-09T20:32:46Z",
+   "documents": [
+    "justificatif_domicile",
+    "cin"
+   ]
+  },
+  "address": {
+   "address_id": "ADR013",
+   "street": "23 Rue des FAR",
+   "city": "Meknès",
+   "postal_code": "50000"
+  },
+  "created_at": "2025-08-09T20:32:46Z"
+ },
+ {
+  "customer_id": "C0014",
+  "first_name": "Imane",
+  "last_name": "Benjelloun",
+  "cin": "MH688870",
+  "date_of_birth": "1977-06-28T00:00:00Z",
+  "email": "imane.benjelloun206@mail.ma",
+  "phone": "+212660294942",
+  "segment": "premium",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2025-04-30T05:28:29Z",
+   "documents": [
+    "bulletin_paie",
+    "justificatif_domicile"
+   ]
+  },
+  "address": {
+   "address_id": "ADR014",
+   "street": "173 Bd Anfa",
+   "city": "Kénitra",
+   "postal_code": "14000"
+  },
+  "created_at": "2025-04-30T05:28:29Z"
+ },
+ {
+  "customer_id": "C0015",
+  "first_name": "Ayoub",
+  "last_name": "Mansouri",
+  "cin": "DA659326",
+  "date_of_birth": "1973-12-19T00:00:00Z",
+  "email": "ayoub.mansouri315@mail.ma",
+  "phone": "+212686857008",
+  "segment": "retail",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2024-03-04T05:31:30Z",
+   "documents": [
+    "bulletin_paie",
+    "justificatif_domicile"
+   ]
+  },
+  "address": {
+   "address_id": "ADR015",
+   "street": "165 Rue des FAR",
+   "city": "Tétouan",
+   "postal_code": "93000"
+  },
+  "created_at": "2024-03-04T05:31:30Z"
+ },
+ {
+  "customer_id": "C0016",
+  "first_name": "Anas",
+  "last_name": "El Fassi",
+  "cin": "GX109907",
+  "date_of_birth": "1998-11-16T00:00:00Z",
+  "email": "anas.elfassi962@mail.ma",
+  "phone": "+212666727512",
+  "segment": "business",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2023-06-07T06:17:53Z",
+   "documents": [
+    "passeport",
+    "justificatif_domicile",
+    "cin"
+   ]
+  },
+  "address": {
+   "address_id": "ADR016",
+   "street": "8 Bd Mohammed V",
+   "city": "Marrakech",
+   "postal_code": "40000"
+  },
+  "created_at": "2023-06-07T06:17:53Z",
+  "company": {
+   "ice": "006532689352626",
+   "activity": "BTP"
+  }
+ },
+ {
+  "customer_id": "C0017",
+  "first_name": "Salma",
+  "last_name": "Benjelloun",
+  "cin": "KX223259",
+  "date_of_birth": "1982-08-16T00:00:00Z",
+  "email": "salma.benjelloun124@mail.ma",
+  "phone": "+212684570424",
+  "segment": "retail",
+  "kyc": {
+   "level": "enhanced",
+   "verified_at": "2021-11-30T15:50:27Z",
+   "documents": [
+    "justificatif_domicile"
+   ]
+  },
+  "address": {
+   "address_id": "ADR017",
+   "street": "150 Bd Zerktouni",
+   "city": "Kénitra",
+   "postal_code": "14000"
+  },
+  "created_at": "2021-11-30T15:50:27Z"
+ },
+ {
+  "customer_id": "C0018",
+  "first_name": "Meryem",
+  "last_name": "Ouazzani",
+  "cin": "RH822637",
+  "date_of_birth": "1982-06-14T00:00:00Z",
+  "email": "meryem.ouazzani852@mail.ma",
+  "phone": "+212689170107",
+  "segment": "retail",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2025-03-13T07:13:49Z",
+   "documents": [
+    "passeport"
+   ]
+  },
+  "address": {
+   "address_id": "ADR018",
+   "street": "146 Rue des FAR",
+   "city": "Kénitra",
+   "postal_code": "14000"
+  },
+  "created_at": "2025-03-13T07:13:49Z"
+ },
+ {
+  "customer_id": "C0019",
+  "first_name": "Ayoub",
+  "last_name": "Mansouri",
+  "cin": "EU909943",
+  "date_of_birth": "1967-05-10T00:00:00Z",
+  "email": "ayoub.mansouri589@mail.ma",
+  "phone": "+212671480303",
+  "segment": "retail",
+  "kyc": {
+   "level": "enhanced",
+   "verified_at": "2022-03-28T14:59:54Z",
+   "documents": [
+    "bulletin_paie",
+    "cin"
+   ]
+  },
+  "address": {
+   "address_id": "ADR019",
+   "street": "85 Rue Al Massira",
+   "city": "Tétouan",
+   "postal_code": "93000"
+  },
+  "created_at": "2022-03-28T14:59:54Z"
+ },
+ {
+  "customer_id": "C0020",
+  "first_name": "Khadija",
+  "last_name": "El Fassi",
+  "cin": "XW534763",
+  "date_of_birth": "1990-08-11T00:00:00Z",
+  "email": "khadija.elfassi13@mail.ma",
+  "phone": "+212615032570",
+  "segment": "retail",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2025-10-03T12:12:15Z",
+   "documents": [
+    "cin",
+    "justificatif_domicile",
+    "passeport"
+   ]
+  },
+  "address": {
+   "address_id": "ADR020",
+   "street": "5 Av. Allal Ben Abdellah",
+   "city": "Agadir",
+   "postal_code": "80000"
+  },
+  "created_at": "2025-10-03T12:12:15Z"
+ },
+ {
+  "customer_id": "C0021",
+  "first_name": "Reda",
+  "last_name": "Idrissi",
+  "cin": "ZT814227",
+  "date_of_birth": "1997-09-05T00:00:00Z",
+  "email": "reda.idrissi111@mail.ma",
+  "phone": "+212613798947",
+  "segment": "retail",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2022-06-15T14:06:17Z",
+   "documents": [
+    "cin",
+    "bulletin_paie"
+   ]
+  },
+  "address": {
+   "address_id": "ADR021",
+   "street": "132 Av. Allal Ben Abdellah",
+   "city": "Tétouan",
+   "postal_code": "93000"
+  },
+  "created_at": "2022-06-15T14:06:17Z"
+ },
+ {
+  "customer_id": "C0022",
+  "first_name": "Zineb",
+  "last_name": "Chraibi",
+  "cin": "TN418837",
+  "date_of_birth": "1973-10-02T00:00:00Z",
+  "email": "zineb.chraibi835@mail.ma",
+  "phone": "+212665144515",
+  "segment": "retail",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2023-02-28T16:38:09Z",
+   "documents": [
+    "justificatif_domicile",
+    "passeport",
+    "cin"
+   ]
+  },
+  "address": {
+   "address_id": "ADR022",
+   "street": "134 Bd Anfa",
+   "city": "Tétouan",
+   "postal_code": "93000"
+  },
+  "created_at": "2023-02-28T16:38:09Z"
+ },
+ {
+  "customer_id": "C0023",
+  "first_name": "Zineb",
+  "last_name": "Lahlou",
+  "cin": "TT232629",
+  "date_of_birth": "1992-04-26T00:00:00Z",
+  "email": "zineb.lahlou882@mail.ma",
+  "phone": "+212646330439",
+  "segment": "retail",
+  "kyc": {
+   "level": "enhanced",
+   "verified_at": "2021-03-31T17:08:14Z",
+   "documents": [
+    "passeport",
+    "justificatif_domicile"
+   ]
+  },
+  "address": {
+   "address_id": "ADR023",
+   "street": "94 Rue Al Massira",
+   "city": "Agadir",
+   "postal_code": "80000"
+  },
+  "created_at": "2021-03-31T17:08:14Z"
+ },
+ {
+  "customer_id": "C0024",
+  "first_name": "Mehdi",
+  "last_name": "El Fassi",
+  "cin": "UZ473975",
+  "date_of_birth": "1968-08-06T00:00:00Z",
+  "email": "mehdi.elfassi192@mail.ma",
+  "phone": "+212617199812",
+  "segment": "retail",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2023-07-20T00:35:43Z",
+   "documents": [
+    "passeport",
+    "bulletin_paie",
+    "justificatif_domicile"
+   ]
+  },
+  "address": {
+   "address_id": "ADR024",
+   "street": "8 Rue Ibn Sina",
+   "city": "Tétouan",
+   "postal_code": "93000"
+  },
+  "created_at": "2023-07-20T00:35:43Z"
+ },
+ {
+  "customer_id": "C0025",
+  "first_name": "Youssef",
+  "last_name": "Tazi",
+  "cin": "ZZ952970",
+  "date_of_birth": "1976-06-25T00:00:00Z",
+  "email": "youssef.tazi29@mail.ma",
+  "phone": "+212631986261",
+  "segment": "retail",
+  "kyc": {
+   "level": "enhanced",
+   "verified_at": "2021-01-24T12:03:51Z",
+   "documents": [
+    "cin"
+   ]
+  },
+  "address": {
+   "address_id": "ADR025",
+   "street": "170 Rue Al Massira",
+   "city": "Oujda",
+   "postal_code": "60000"
+  },
+  "created_at": "2021-01-24T12:03:51Z"
+ },
+ {
+  "customer_id": "C0026",
+  "first_name": "Zineb",
+  "last_name": "Skalli",
+  "cin": "KX874277",
+  "date_of_birth": "1988-09-20T00:00:00Z",
+  "email": "zineb.skalli494@mail.ma",
+  "phone": "+212622316302",
+  "segment": "premium",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2024-08-07T18:24:11Z",
+   "documents": [
+    "passeport",
+    "cin",
+    "justificatif_domicile"
+   ]
+  },
+  "address": {
+   "address_id": "ADR026",
+   "street": "174 Bd Anfa",
+   "city": "Agadir",
+   "postal_code": "80000"
+  },
+  "created_at": "2024-08-07T18:24:11Z"
+ },
+ {
+  "customer_id": "C0027",
+  "first_name": "Soukaina",
+  "last_name": "Amrani",
+  "cin": "MS244648",
+  "date_of_birth": "1966-03-18T00:00:00Z",
+  "email": "soukaina.amrani228@mail.ma",
+  "phone": "+212658183454",
+  "segment": "premium",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2025-01-20T15:58:03Z",
+   "documents": [
+    "cin",
+    "justificatif_domicile"
+   ]
+  },
+  "address": {
+   "address_id": "ADR027",
+   "street": "84 Rue Ibn Sina",
+   "city": "Tétouan",
+   "postal_code": "93000"
+  },
+  "created_at": "2025-01-20T15:58:03Z"
+ },
+ {
+  "customer_id": "C0028",
+  "first_name": "Meryem",
+  "last_name": "Rifai",
+  "cin": "WS667051",
+  "date_of_birth": "1961-03-11T00:00:00Z",
+  "email": "meryem.rifai138@mail.ma",
+  "phone": "+212613567957",
+  "segment": "business",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2021-12-05T00:30:36Z",
+   "documents": [
+    "cin",
+    "bulletin_paie"
+   ]
+  },
+  "address": {
+   "address_id": "ADR028",
+   "street": "155 Rue Oued Fès",
+   "city": "Rabat",
+   "postal_code": "10000"
+  },
+  "created_at": "2021-12-05T00:30:36Z",
+  "company": {
+   "ice": "001318922574220",
+   "activity": "commerce"
+  }
+ },
+ {
+  "customer_id": "C0029",
+  "first_name": "Meryem",
+  "last_name": "Lahlou",
+  "cin": "LP143289",
+  "date_of_birth": "1991-04-20T00:00:00Z",
+  "email": "meryem.lahlou189@mail.ma",
+  "phone": "+212668857550",
+  "segment": "retail",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2023-01-24T12:25:09Z",
+   "documents": [
+    "bulletin_paie"
+   ]
+  },
+  "address": {
+   "address_id": "ADR029",
+   "street": "98 Av. des Nations Unies",
+   "city": "Meknès",
+   "postal_code": "50000"
+  },
+  "created_at": "2023-01-24T12:25:09Z"
+ },
+ {
+  "customer_id": "C0030",
+  "first_name": "Nadia",
+  "last_name": "Mansouri",
+  "cin": "VA470639",
+  "date_of_birth": "1998-09-06T00:00:00Z",
+  "email": "nadia.mansouri977@mail.ma",
+  "phone": "+212681185819",
+  "segment": "premium",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2025-06-08T18:38:15Z",
+   "documents": [
+    "justificatif_domicile",
+    "cin",
+    "bulletin_paie"
+   ]
+  },
+  "address": {
+   "address_id": "ADR030",
+   "street": "44 Av. des Nations Unies",
+   "city": "Tétouan",
+   "postal_code": "93000"
+  },
+  "created_at": "2025-06-08T18:38:15Z"
+ },
+ {
+  "customer_id": "C0031",
+  "first_name": "Khadija",
+  "last_name": "Berrada",
+  "cin": "MC367753",
+  "date_of_birth": "1970-01-07T00:00:00Z",
+  "email": "khadija.berrada724@mail.ma",
+  "phone": "+212694675808",
+  "segment": "retail",
+  "kyc": {
+   "level": "enhanced",
+   "verified_at": "2021-06-08T19:15:06Z",
+   "documents": [
+    "cin",
+    "passeport",
+    "bulletin_paie"
+   ]
+  },
+  "address": {
+   "address_id": "ADR031",
+   "street": "178 Av. des Nations Unies",
+   "city": "Agadir",
+   "postal_code": "80000"
+  },
+  "created_at": "2021-06-08T19:15:06Z"
+ },
+ {
+  "customer_id": "C0032",
+  "first_name": "Hamza",
+  "last_name": "Mansouri",
+  "cin": "ZU275737",
+  "date_of_birth": "1995-11-17T00:00:00Z",
+  "email": "hamza.mansouri598@mail.ma",
+  "phone": "+212682506624",
+  "segment": "retail",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2021-05-16T11:24:24Z",
+   "documents": [
+    "cin",
+    "justificatif_domicile"
+   ]
+  },
+  "address": {
+   "address_id": "ADR032",
+   "street": "59 Rue Oued Fès",
+   "city": "Agadir",
+   "postal_code": "80000"
+  },
+  "created_at": "2021-05-16T11:24:24Z"
+ },
+ {
+  "customer_id": "C0033",
+  "first_name": "Mehdi",
+  "last_name": "Lahlou",
+  "cin": "GT893061",
+  "date_of_birth": "1981-07-09T00:00:00Z",
+  "email": "mehdi.lahlou662@mail.ma",
+  "phone": "+212697990221",
+  "segment": "retail",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2022-07-09T11:43:01Z",
+   "documents": [
+    "cin",
+    "bulletin_paie"
+   ]
+  },
+  "address": {
+   "address_id": "ADR033",
+   "street": "20 Rue des FAR",
+   "city": "Agadir",
+   "postal_code": "80000"
+  },
+  "created_at": "2022-07-09T11:43:01Z"
+ },
+ {
+  "customer_id": "C0034",
+  "first_name": "Meryem",
+  "last_name": "Idrissi",
+  "cin": "SX538964",
+  "date_of_birth": "2002-10-11T00:00:00Z",
+  "email": "meryem.idrissi525@mail.ma",
+  "phone": "+212657776503",
+  "segment": "business",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2021-01-05T16:22:44Z",
+   "documents": [
+    "cin",
+    "justificatif_domicile",
+    "passeport"
+   ]
+  },
+  "address": {
+   "address_id": "ADR034",
+   "street": "78 Bd Anfa",
+   "city": "Fès",
+   "postal_code": "30000"
+  },
+  "created_at": "2021-01-05T16:22:44Z",
+  "company": {
+   "ice": "003032541705857",
+   "activity": "import-export"
+  }
+ },
+ {
+  "customer_id": "C0035",
+  "first_name": "Bilal",
+  "last_name": "Haddad",
+  "cin": "FW627026",
+  "date_of_birth": "2002-08-04T00:00:00Z",
+  "email": "bilal.haddad70@mail.ma",
+  "phone": "+212627069024",
+  "segment": "premium",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2023-01-24T21:33:49Z",
+   "documents": [
+    "justificatif_domicile",
+    "cin",
+    "passeport"
+   ]
+  },
+  "address": {
+   "address_id": "ADR035",
+   "street": "6 Av. des Nations Unies",
+   "city": "Tanger",
+   "postal_code": "90000"
+  },
+  "created_at": "2023-01-24T21:33:49Z"
+ },
+ {
+  "customer_id": "C0036",
+  "first_name": "Meryem",
+  "last_name": "Mansouri",
+  "cin": "RK363102",
+  "date_of_birth": "1988-12-20T00:00:00Z",
+  "email": "meryem.mansouri421@mail.ma",
+  "phone": "+212673015220",
+  "segment": "retail",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2021-08-01T01:34:52Z",
+   "documents": [
+    "passeport",
+    "cin"
+   ]
+  },
+  "address": {
+   "address_id": "ADR036",
+   "street": "141 Av. Hassan II",
+   "city": "Meknès",
+   "postal_code": "50000"
+  },
+  "created_at": "2021-08-01T01:34:52Z"
+ },
+ {
+  "customer_id": "C0037",
+  "first_name": "Hajar",
+  "last_name": "Filali",
+  "cin": "UU496400",
+  "date_of_birth": "1976-06-28T00:00:00Z",
+  "email": "hajar.filali945@mail.ma",
+  "phone": "+212670687035",
+  "segment": "retail",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2024-05-10T23:58:54Z",
+   "documents": [
+    "justificatif_domicile"
+   ]
+  },
+  "address": {
+   "address_id": "ADR037",
+   "street": "160 Av. Allal Ben Abdellah",
+   "city": "Casablanca",
+   "postal_code": "20000"
+  },
+  "created_at": "2024-05-10T23:58:54Z"
+ },
+ {
+  "customer_id": "C0038",
+  "first_name": "Ayoub",
+  "last_name": "Naciri",
+  "cin": "HZ760013",
+  "date_of_birth": "1994-09-10T00:00:00Z",
+  "email": "ayoub.naciri821@mail.ma",
+  "phone": "+212699232172",
+  "segment": "premium",
+  "kyc": {
+   "level": "enhanced",
+   "verified_at": "2023-11-15T09:19:52Z",
+   "documents": [
+    "justificatif_domicile",
+    "passeport",
+    "bulletin_paie"
+   ]
+  },
+  "address": {
+   "address_id": "ADR038",
+   "street": "57 Av. Hassan II",
+   "city": "Tétouan",
+   "postal_code": "93000"
+  },
+  "created_at": "2023-11-15T09:19:52Z"
+ },
+ {
+  "customer_id": "C0039",
+  "first_name": "Hamza",
+  "last_name": "Berrada",
+  "cin": "GM132583",
+  "date_of_birth": "1994-02-04T00:00:00Z",
+  "email": "hamza.berrada120@mail.ma",
+  "phone": "+212639171865",
+  "segment": "retail",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2024-05-07T20:45:26Z",
+   "documents": [
+    "bulletin_paie"
+   ]
+  },
+  "address": {
+   "address_id": "ADR039",
+   "street": "89 Rue Oued Fès",
+   "city": "Meknès",
+   "postal_code": "50000"
+  },
+  "created_at": "2024-05-07T20:45:26Z"
+ },
+ {
+  "customer_id": "C0040",
+  "first_name": "Hajar",
+  "last_name": "Squalli",
+  "cin": "LW289916",
+  "date_of_birth": "1967-02-12T00:00:00Z",
+  "email": "hajar.squalli243@mail.ma",
+  "phone": "+212630051879",
+  "segment": "premium",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2021-11-24T17:06:13Z",
+   "documents": [
+    "cin",
+    "justificatif_domicile"
+   ]
+  },
+  "address": {
+   "address_id": "ADR040",
+   "street": "34 Bd Mohammed V",
+   "city": "Oujda",
+   "postal_code": "60000"
+  },
+  "created_at": "2021-11-24T17:06:13Z"
+ },
+ {
+  "customer_id": "C0041",
+  "first_name": "Youssef",
+  "last_name": "Zniber",
+  "cin": "XC368161",
+  "date_of_birth": "1994-09-08T00:00:00Z",
+  "email": "youssef.zniber435@mail.ma",
+  "phone": "+212624626460",
+  "segment": "retail",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2021-11-03T03:53:52Z",
+   "documents": [
+    "cin"
+   ]
+  },
+  "address": {
+   "address_id": "ADR041",
+   "street": "155 Bd Anfa",
+   "city": "Marrakech",
+   "postal_code": "40000"
+  },
+  "created_at": "2021-11-03T03:53:52Z"
+ },
+ {
+  "customer_id": "C0042",
+  "first_name": "Loubna",
+  "last_name": "Filali",
+  "cin": "PW706484",
+  "date_of_birth": "1979-04-24T00:00:00Z",
+  "email": "loubna.filali845@mail.ma",
+  "phone": "+212691180163",
+  "segment": "retail",
+  "kyc": {
+   "level": "enhanced",
+   "verified_at": "2021-09-15T04:02:03Z",
+   "documents": [
+    "bulletin_paie"
+   ]
+  },
+  "address": {
+   "address_id": "ADR042",
+   "street": "9 Rue Oued Fès",
+   "city": "Tanger",
+   "postal_code": "90000"
+  },
+  "created_at": "2021-09-15T04:02:03Z"
+ },
+ {
+  "customer_id": "C0043",
+  "first_name": "Reda",
+  "last_name": "Tazi",
+  "cin": "HA307710",
+  "date_of_birth": "1998-10-11T00:00:00Z",
+  "email": "reda.tazi714@mail.ma",
+  "phone": "+212652711459",
+  "segment": "premium",
+  "kyc": {
+   "level": "enhanced",
+   "verified_at": "2023-04-05T19:31:35Z",
+   "documents": [
+    "cin",
+    "justificatif_domicile",
+    "passeport"
+   ]
+  },
+  "address": {
+   "address_id": "ADR043",
+   "street": "166 Rue Al Massira",
+   "city": "Oujda",
+   "postal_code": "60000"
+  },
+  "created_at": "2023-04-05T19:31:35Z"
+ },
+ {
+  "customer_id": "C0044",
+  "first_name": "Loubna",
+  "last_name": "Benjelloun",
+  "cin": "MN871214",
+  "date_of_birth": "1982-05-26T00:00:00Z",
+  "email": "loubna.benjelloun492@mail.ma",
+  "phone": "+212611344907",
+  "segment": "retail",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2023-10-05T23:51:53Z",
+   "documents": [
+    "bulletin_paie",
+    "cin"
+   ]
+  },
+  "address": {
+   "address_id": "ADR044",
+   "street": "6 Rue Ibn Sina",
+   "city": "Meknès",
+   "postal_code": "50000"
+  },
+  "created_at": "2023-10-05T23:51:53Z"
+ },
+ {
+  "customer_id": "C0045",
+  "first_name": "Youssef",
+  "last_name": "Skalli",
+  "cin": "WU578289",
+  "date_of_birth": "1966-11-20T00:00:00Z",
+  "email": "youssef.skalli550@mail.ma",
+  "phone": "+212679278600",
+  "segment": "business",
+  "kyc": {
+   "level": "enhanced",
+   "verified_at": "2022-07-03T12:08:29Z",
+   "documents": [
+    "cin",
+    "passeport",
+    "bulletin_paie"
+   ]
+  },
+  "address": {
+   "address_id": "ADR045",
+   "street": "27 Bd Mohammed V",
+   "city": "Rabat",
+   "postal_code": "10000"
+  },
+  "created_at": "2022-07-03T12:08:29Z",
+  "company": {
+   "ice": "005034771170759",
+   "activity": "commerce"
+  }
+ },
+ {
+  "customer_id": "C0046",
+  "first_name": "Khadija",
+  "last_name": "Squalli",
+  "cin": "NZ151196",
+  "date_of_birth": "1964-08-19T00:00:00Z",
+  "email": "khadija.squalli423@mail.ma",
+  "phone": "+212674154676",
+  "segment": "retail",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2022-04-10T16:37:47Z",
+   "documents": [
+    "passeport",
+    "cin",
+    "bulletin_paie"
+   ]
+  },
+  "address": {
+   "address_id": "ADR046",
+   "street": "33 Rue Al Massira",
+   "city": "Rabat",
+   "postal_code": "10000"
+  },
+  "created_at": "2022-04-10T16:37:47Z"
+ },
+ {
+  "customer_id": "C0047",
+  "first_name": "Meryem",
+  "last_name": "Idrissi",
+  "cin": "AM705033",
+  "date_of_birth": "2002-02-09T00:00:00Z",
+  "email": "meryem.idrissi566@mail.ma",
+  "phone": "+212639373764",
+  "segment": "premium",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2024-01-22T15:30:08Z",
+   "documents": [
+    "justificatif_domicile",
+    "cin"
+   ]
+  },
+  "address": {
+   "address_id": "ADR047",
+   "street": "138 Rue Oued Fès",
+   "city": "Tanger",
+   "postal_code": "90000"
+  },
+  "created_at": "2024-01-22T15:30:08Z"
+ },
+ {
+  "customer_id": "C0048",
+  "first_name": "Hajar",
+  "last_name": "Squalli",
+  "cin": "DN363589",
+  "date_of_birth": "1997-11-16T00:00:00Z",
+  "email": "hajar.squalli372@mail.ma",
+  "phone": "+212635643766",
+  "segment": "retail",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2022-04-11T00:07:22Z",
+   "documents": [
+    "justificatif_domicile"
+   ]
+  },
+  "address": {
+   "address_id": "ADR048",
+   "street": "17 Bd Anfa",
+   "city": "Kénitra",
+   "postal_code": "14000"
+  },
+  "created_at": "2022-04-11T00:07:22Z"
+ },
+ {
+  "customer_id": "C0049",
+  "first_name": "Khadija",
+  "last_name": "Amrani",
+  "cin": "ZD317923",
+  "date_of_birth": "1979-02-09T00:00:00Z",
+  "email": "khadija.amrani991@mail.ma",
+  "phone": "+212665616660",
+  "segment": "retail",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2022-04-17T18:38:55Z",
+   "documents": [
+    "justificatif_domicile",
+    "passeport"
+   ]
+  },
+  "address": {
+   "address_id": "ADR049",
+   "street": "34 Av. Hassan II",
+   "city": "Tanger",
+   "postal_code": "90000"
+  },
+  "created_at": "2022-04-17T18:38:55Z"
+ },
+ {
+  "customer_id": "C0050",
+  "first_name": "Fatima",
+  "last_name": "Ouazzani",
+  "cin": "ST978982",
+  "date_of_birth": "1986-11-11T00:00:00Z",
+  "email": "fatima.ouazzani554@mail.ma",
+  "phone": "+212692618075",
+  "segment": "retail",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2021-03-28T03:32:23Z",
+   "documents": [
+    "justificatif_domicile"
+   ]
+  },
+  "address": {
+   "address_id": "ADR050",
+   "street": "127 Av. des Nations Unies",
+   "city": "Meknès",
+   "postal_code": "50000"
+  },
+  "created_at": "2021-03-28T03:32:23Z"
+ },
+ {
+  "customer_id": "C0051",
+  "first_name": "Bilal",
+  "last_name": "Bennani",
+  "cin": "BS252788",
+  "date_of_birth": "2002-08-13T00:00:00Z",
+  "email": "bilal.bennani124@mail.ma",
+  "phone": "+212696630662",
+  "segment": "retail",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2024-12-17T22:34:29Z",
+   "documents": [
+    "justificatif_domicile"
+   ]
+  },
+  "address": {
+   "address_id": "ADR051",
+   "street": "63 Rue Al Massira",
+   "city": "Rabat",
+   "postal_code": "10000"
+  },
+  "created_at": "2024-12-17T22:34:29Z"
+ },
+ {
+  "customer_id": "C0052",
+  "first_name": "Anas",
+  "last_name": "Berrada",
+  "cin": "XE954105",
+  "date_of_birth": "1972-12-20T00:00:00Z",
+  "email": "anas.berrada309@mail.ma",
+  "phone": "+212634073545",
+  "segment": "retail",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2025-01-14T14:32:29Z",
+   "documents": [
+    "justificatif_domicile",
+    "passeport"
+   ]
+  },
+  "address": {
+   "address_id": "ADR052",
+   "street": "143 Rue Al Massira",
+   "city": "Oujda",
+   "postal_code": "60000"
+  },
+  "created_at": "2025-01-14T14:32:29Z"
+ },
+ {
+  "customer_id": "C0053",
+  "first_name": "Mehdi",
+  "last_name": "Idrissi",
+  "cin": "HH423772",
+  "date_of_birth": "1999-07-15T00:00:00Z",
+  "email": "mehdi.idrissi862@mail.ma",
+  "phone": "+212671024246",
+  "segment": "retail",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2023-04-13T14:32:30Z",
+   "documents": [
+    "justificatif_domicile",
+    "bulletin_paie"
+   ]
+  },
+  "address": {
+   "address_id": "ADR053",
+   "street": "162 Av. Hassan II",
+   "city": "Rabat",
+   "postal_code": "10000"
+  },
+  "created_at": "2023-04-13T14:32:30Z"
+ },
+ {
+  "customer_id": "C0054",
+  "first_name": "Bilal",
+  "last_name": "Mansouri",
+  "cin": "BT235797",
+  "date_of_birth": "1975-06-26T00:00:00Z",
+  "email": "bilal.mansouri591@mail.ma",
+  "phone": "+212652625260",
+  "segment": "retail",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2022-01-07T18:55:43Z",
+   "documents": [
+    "justificatif_domicile",
+    "cin"
+   ]
+  },
+  "address": {
+   "address_id": "ADR054",
+   "street": "44 Bd Anfa",
+   "city": "Tanger",
+   "postal_code": "90000"
+  },
+  "created_at": "2022-01-07T18:55:43Z"
+ },
+ {
+  "customer_id": "C0055",
+  "first_name": "Meryem",
+  "last_name": "Squalli",
+  "cin": "UA172888",
+  "date_of_birth": "1963-01-23T00:00:00Z",
+  "email": "meryem.squalli44@mail.ma",
+  "phone": "+212694059886",
+  "segment": "retail",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2024-02-25T08:02:03Z",
+   "documents": [
+    "passeport",
+    "cin",
+    "justificatif_domicile"
+   ]
+  },
+  "address": {
+   "address_id": "ADR055",
+   "street": "14 Av. Hassan II",
+   "city": "Kénitra",
+   "postal_code": "14000"
+  },
+  "created_at": "2024-02-25T08:02:03Z"
+ },
+ {
+  "customer_id": "C0056",
+  "first_name": "Soukaina",
+  "last_name": "Haddad",
+  "cin": "TZ906211",
+  "date_of_birth": "1966-07-23T00:00:00Z",
+  "email": "soukaina.haddad410@mail.ma",
+  "phone": "+212620417339",
+  "segment": "retail",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2025-06-20T21:57:47Z",
+   "documents": [
+    "bulletin_paie",
+    "cin"
+   ]
+  },
+  "address": {
+   "address_id": "ADR056",
+   "street": "22 Bd Mohammed V",
+   "city": "Agadir",
+   "postal_code": "80000"
+  },
+  "created_at": "2025-06-20T21:57:47Z"
+ },
+ {
+  "customer_id": "C0057",
+  "first_name": "Hajar",
+  "last_name": "Amrani",
+  "cin": "PS203370",
+  "date_of_birth": "1981-06-06T00:00:00Z",
+  "email": "hajar.amrani834@mail.ma",
+  "phone": "+212689400188",
+  "segment": "business",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2024-04-26T20:05:37Z",
+   "documents": [
+    "cin"
+   ]
+  },
+  "address": {
+   "address_id": "ADR057",
+   "street": "131 Bd Mohammed V",
+   "city": "Casablanca",
+   "postal_code": "20000"
+  },
+  "created_at": "2024-04-26T20:05:37Z",
+  "company": {
+   "ice": "008362167935651",
+   "activity": "import-export"
+  }
+ },
+ {
+  "customer_id": "C0058",
+  "first_name": "Hajar",
+  "last_name": "Filali",
+  "cin": "CG306196",
+  "date_of_birth": "1991-01-27T00:00:00Z",
+  "email": "hajar.filali132@mail.ma",
+  "phone": "+212675320642",
+  "segment": "premium",
+  "kyc": {
+   "level": "enhanced",
+   "verified_at": "2022-06-11T18:46:43Z",
+   "documents": [
+    "bulletin_paie"
+   ]
+  },
+  "address": {
+   "address_id": "ADR058",
+   "street": "95 Rue Oued Fès",
+   "city": "Rabat",
+   "postal_code": "10000"
+  },
+  "created_at": "2022-06-11T18:46:43Z"
+ },
+ {
+  "customer_id": "C0059",
+  "first_name": "Meryem",
+  "last_name": "Lahlou",
+  "cin": "DN622549",
+  "date_of_birth": "1986-09-05T00:00:00Z",
+  "email": "meryem.lahlou926@mail.ma",
+  "phone": "+212652488727",
+  "segment": "premium",
+  "kyc": {
+   "level": "enhanced",
+   "verified_at": "2024-08-07T10:35:28Z",
+   "documents": [
+    "passeport",
+    "bulletin_paie"
+   ]
+  },
+  "address": {
+   "address_id": "ADR059",
+   "street": "24 Rue des FAR",
+   "city": "Tétouan",
+   "postal_code": "93000"
+  },
+  "created_at": "2024-08-07T10:35:28Z"
+ },
+ {
+  "customer_id": "C0060",
+  "first_name": "Imane",
+  "last_name": "Kettani",
+  "cin": "VA791192",
+  "date_of_birth": "1999-03-01T00:00:00Z",
+  "email": "imane.kettani541@mail.ma",
+  "phone": "+212628001941",
+  "segment": "premium",
+  "kyc": {
+   "level": "enhanced",
+   "verified_at": "2024-05-13T23:36:50Z",
+   "documents": [
+    "justificatif_domicile",
+    "cin",
+    "bulletin_paie"
+   ]
+  },
+  "address": {
+   "address_id": "ADR060",
+   "street": "76 Rue des FAR",
+   "city": "Casablanca",
+   "postal_code": "20000"
+  },
+  "created_at": "2024-05-13T23:36:50Z"
+ },
+ {
+  "customer_id": "C0061",
+  "first_name": "Zineb",
+  "last_name": "Squalli",
+  "cin": "DH342248",
+  "date_of_birth": "2000-03-11T00:00:00Z",
+  "email": "zineb.squalli887@mail.ma",
+  "phone": "+212633894407",
+  "segment": "retail",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2022-01-10T07:34:12Z",
+   "documents": [
+    "justificatif_domicile",
+    "bulletin_paie",
+    "passeport"
+   ]
+  },
+  "address": {
+   "address_id": "ADR061",
+   "street": "166 Av. des Nations Unies",
+   "city": "Fès",
+   "postal_code": "30000"
+  },
+  "created_at": "2022-01-10T07:34:12Z"
+ },
+ {
+  "customer_id": "C0062",
+  "first_name": "Mehdi",
+  "last_name": "Tazi",
+  "cin": "MN163833",
+  "date_of_birth": "1989-01-01T00:00:00Z",
+  "email": "mehdi.tazi171@mail.ma",
+  "phone": "+212627194559",
+  "segment": "retail",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2021-12-06T06:17:08Z",
+   "documents": [
+    "bulletin_paie",
+    "justificatif_domicile",
+    "passeport"
+   ]
+  },
+  "address": {
+   "address_id": "ADR062",
+   "street": "86 Av. Allal Ben Abdellah",
+   "city": "Meknès",
+   "postal_code": "50000"
+  },
+  "created_at": "2021-12-06T06:17:08Z"
+ },
+ {
+  "customer_id": "C0063",
+  "first_name": "Karim",
+  "last_name": "Chraibi",
+  "cin": "SC859822",
+  "date_of_birth": "1990-02-21T00:00:00Z",
+  "email": "karim.chraibi127@mail.ma",
+  "phone": "+212632689444",
+  "segment": "premium",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2021-06-14T01:12:08Z",
+   "documents": [
+    "passeport"
+   ]
+  },
+  "address": {
+   "address_id": "ADR063",
+   "street": "19 Rue Al Massira",
+   "city": "Agadir",
+   "postal_code": "80000"
+  },
+  "created_at": "2021-06-14T01:12:08Z"
+ },
+ {
+  "customer_id": "C0064",
+  "first_name": "Hajar",
+  "last_name": "Alaoui",
+  "cin": "MA264092",
+  "date_of_birth": "1966-06-27T00:00:00Z",
+  "email": "hajar.alaoui163@mail.ma",
+  "phone": "+212610249447",
+  "segment": "retail",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2021-05-10T20:02:08Z",
+   "documents": [
+    "cin",
+    "bulletin_paie",
+    "passeport"
+   ]
+  },
+  "address": {
+   "address_id": "ADR064",
+   "street": "36 Bd Anfa",
+   "city": "Tétouan",
+   "postal_code": "93000"
+  },
+  "created_at": "2021-05-10T20:02:08Z"
+ },
+ {
+  "customer_id": "C0065",
+  "first_name": "Amine",
+  "last_name": "Skalli",
+  "cin": "DE293752",
+  "date_of_birth": "1971-04-23T00:00:00Z",
+  "email": "amine.skalli830@mail.ma",
+  "phone": "+212680079168",
+  "segment": "premium",
+  "kyc": {
+   "level": "enhanced",
+   "verified_at": "2021-07-24T11:13:16Z",
+   "documents": [
+    "bulletin_paie",
+    "cin",
+    "passeport"
+   ]
+  },
+  "address": {
+   "address_id": "ADR065",
+   "street": "119 Av. des Nations Unies",
+   "city": "Tétouan",
+   "postal_code": "93000"
+  },
+  "created_at": "2021-07-24T11:13:16Z"
+ },
+ {
+  "customer_id": "C0066",
+  "first_name": "Nadia",
+  "last_name": "Naciri",
+  "cin": "JE893053",
+  "date_of_birth": "1988-07-09T00:00:00Z",
+  "email": "nadia.naciri855@mail.ma",
+  "phone": "+212619454289",
+  "segment": "retail",
+  "kyc": {
+   "level": "enhanced",
+   "verified_at": "2025-06-03T08:59:09Z",
+   "documents": [
+    "passeport",
+    "justificatif_domicile",
+    "bulletin_paie"
+   ]
+  },
+  "address": {
+   "address_id": "ADR066",
+   "street": "66 Av. des Nations Unies",
+   "city": "Tanger",
+   "postal_code": "90000"
+  },
+  "created_at": "2025-06-03T08:59:09Z"
+ },
+ {
+  "customer_id": "C0067",
+  "first_name": "Anas",
+  "last_name": "Amrani",
+  "cin": "PB454172",
+  "date_of_birth": "1987-05-23T00:00:00Z",
+  "email": "anas.amrani226@mail.ma",
+  "phone": "+212640638780",
+  "segment": "retail",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2024-05-09T08:56:59Z",
+   "documents": [
+    "bulletin_paie",
+    "justificatif_domicile",
+    "cin"
+   ]
+  },
+  "address": {
+   "address_id": "ADR067",
+   "street": "140 Av. des Nations Unies",
+   "city": "Oujda",
+   "postal_code": "60000"
+  },
+  "created_at": "2024-05-09T08:56:59Z"
+ },
+ {
+  "customer_id": "C0068",
+  "first_name": "Nadia",
+  "last_name": "Zniber",
+  "cin": "EP507880",
+  "date_of_birth": "2003-01-16T00:00:00Z",
+  "email": "nadia.zniber348@mail.ma",
+  "phone": "+212662170162",
+  "segment": "retail",
+  "kyc": {
+   "level": "enhanced",
+   "verified_at": "2021-03-24T16:43:49Z",
+   "documents": [
+    "bulletin_paie",
+    "passeport",
+    "cin"
+   ]
+  },
+  "address": {
+   "address_id": "ADR068",
+   "street": "78 Rue Oued Fès",
+   "city": "Oujda",
+   "postal_code": "60000"
+  },
+  "created_at": "2021-03-24T16:43:49Z"
+ },
+ {
+  "customer_id": "C0069",
+  "first_name": "Zineb",
+  "last_name": "Zniber",
+  "cin": "HZ746472",
+  "date_of_birth": "1991-02-04T00:00:00Z",
+  "email": "zineb.zniber7@mail.ma",
+  "phone": "+212613483487",
+  "segment": "retail",
+  "kyc": {
+   "level": "enhanced",
+   "verified_at": "2025-07-14T03:39:16Z",
+   "documents": [
+    "bulletin_paie",
+    "passeport",
+    "cin"
+   ]
+  },
+  "address": {
+   "address_id": "ADR069",
+   "street": "46 Rue Oued Fès",
+   "city": "Casablanca",
+   "postal_code": "20000"
+  },
+  "created_at": "2025-07-14T03:39:16Z"
+ },
+ {
+  "customer_id": "C0070",
+  "first_name": "Youssef",
+  "last_name": "Benjelloun",
+  "cin": "EJ996258",
+  "date_of_birth": "1977-04-03T00:00:00Z",
+  "email": "youssef.benjelloun868@mail.ma",
+  "phone": "+212672680196",
+  "segment": "premium",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2022-03-22T15:09:08Z",
+   "documents": [
+    "bulletin_paie",
+    "passeport"
+   ]
+  },
+  "address": {
+   "address_id": "ADR070",
+   "street": "54 Rue des FAR",
+   "city": "Tanger",
+   "postal_code": "90000"
+  },
+  "created_at": "2022-03-22T15:09:08Z"
+ },
+ {
+  "customer_id": "C0071",
+  "first_name": "Zineb",
+  "last_name": "Filali",
+  "cin": "NR239762",
+  "date_of_birth": "2001-06-28T00:00:00Z",
+  "email": "zineb.filali177@mail.ma",
+  "phone": "+212618470355",
+  "segment": "business",
+  "kyc": {
+   "level": "enhanced",
+   "verified_at": "2023-07-20T09:21:46Z",
+   "documents": [
+    "cin",
+    "bulletin_paie",
+    "justificatif_domicile"
+   ]
+  },
+  "address": {
+   "address_id": "ADR071",
+   "street": "102 Rue Oued Fès",
+   "city": "Oujda",
+   "postal_code": "60000"
+  },
+  "created_at": "2023-07-20T09:21:46Z",
+  "company": {
+   "ice": "002280623129694",
+   "activity": "BTP"
+  }
+ },
+ {
+  "customer_id": "C0072",
+  "first_name": "Loubna",
+  "last_name": "Mansouri",
+  "cin": "SC489458",
+  "date_of_birth": "2002-01-22T00:00:00Z",
+  "email": "loubna.mansouri131@mail.ma",
+  "phone": "+212695670429",
+  "segment": "premium",
+  "kyc": {
+   "level": "enhanced",
+   "verified_at": "2022-06-19T00:56:43Z",
+   "documents": [
+    "justificatif_domicile",
+    "cin",
+    "bulletin_paie"
+   ]
+  },
+  "address": {
+   "address_id": "ADR072",
+   "street": "126 Rue Ibn Sina",
+   "city": "Casablanca",
+   "postal_code": "20000"
+  },
+  "created_at": "2022-06-19T00:56:43Z"
+ },
+ {
+  "customer_id": "C0073",
+  "first_name": "Karim",
+  "last_name": "Mansouri",
+  "cin": "CC407043",
+  "date_of_birth": "1983-10-25T00:00:00Z",
+  "email": "karim.mansouri294@mail.ma",
+  "phone": "+212665137085",
+  "segment": "retail",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2021-04-18T09:49:39Z",
+   "documents": [
+    "bulletin_paie",
+    "passeport",
+    "justificatif_domicile"
+   ]
+  },
+  "address": {
+   "address_id": "ADR073",
+   "street": "12 Av. Hassan II",
+   "city": "Agadir",
+   "postal_code": "80000"
+  },
+  "created_at": "2021-04-18T09:49:39Z"
+ },
+ {
+  "customer_id": "C0074",
+  "first_name": "Karim",
+  "last_name": "Bennani",
+  "cin": "YA681146",
+  "date_of_birth": "1972-08-17T00:00:00Z",
+  "email": "karim.bennani747@mail.ma",
+  "phone": "+212619618499",
+  "segment": "retail",
+  "kyc": {
+   "level": "enhanced",
+   "verified_at": "2024-03-04T11:39:01Z",
+   "documents": [
+    "bulletin_paie",
+    "cin"
+   ]
+  },
+  "address": {
+   "address_id": "ADR074",
+   "street": "19 Av. Hassan II",
+   "city": "Casablanca",
+   "postal_code": "20000"
+  },
+  "created_at": "2024-03-04T11:39:01Z"
+ },
+ {
+  "customer_id": "C0075",
+  "first_name": "Salma",
+  "last_name": "Bennani",
+  "cin": "MK699314",
+  "date_of_birth": "1962-11-20T00:00:00Z",
+  "email": "salma.bennani825@mail.ma",
+  "phone": "+212632044720",
+  "segment": "retail",
+  "kyc": {
+   "level": "enhanced",
+   "verified_at": "2022-02-21T02:43:08Z",
+   "documents": [
+    "cin"
+   ]
+  },
+  "address": {
+   "address_id": "ADR075",
+   "street": "150 Bd Anfa",
+   "city": "Tanger",
+   "postal_code": "90000"
+  },
+  "created_at": "2022-02-21T02:43:08Z"
+ },
+ {
+  "customer_id": "C0076",
+  "first_name": "Nadia",
+  "last_name": "Naciri",
+  "cin": "RK378419",
+  "date_of_birth": "1992-01-11T00:00:00Z",
+  "email": "nadia.naciri597@mail.ma",
+  "phone": "+212645847653",
+  "segment": "retail",
+  "kyc": {
+   "level": "enhanced",
+   "verified_at": "2025-06-18T16:51:37Z",
+   "documents": [
+    "cin",
+    "justificatif_domicile",
+    "passeport"
+   ]
+  },
+  "address": {
+   "address_id": "ADR076",
+   "street": "94 Rue Oued Fès",
+   "city": "Agadir",
+   "postal_code": "80000"
+  },
+  "created_at": "2025-06-18T16:51:37Z"
+ },
+ {
+  "customer_id": "C0077",
+  "first_name": "Soukaina",
+  "last_name": "Zniber",
+  "cin": "JA776328",
+  "date_of_birth": "1982-07-03T00:00:00Z",
+  "email": "soukaina.zniber222@mail.ma",
+  "phone": "+212659825089",
+  "segment": "premium",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2021-08-24T16:47:49Z",
+   "documents": [
+    "cin",
+    "passeport"
+   ]
+  },
+  "address": {
+   "address_id": "ADR077",
+   "street": "180 Rue Ibn Sina",
+   "city": "Meknès",
+   "postal_code": "50000"
+  },
+  "created_at": "2021-08-24T16:47:49Z"
+ },
+ {
+  "customer_id": "C0078",
+  "first_name": "Sara",
+  "last_name": "Haddad",
+  "cin": "RR504624",
+  "date_of_birth": "1972-11-26T00:00:00Z",
+  "email": "sara.haddad569@mail.ma",
+  "phone": "+212679686935",
+  "segment": "retail",
+  "kyc": {
+   "level": "enhanced",
+   "verified_at": "2022-11-20T23:07:36Z",
+   "documents": [
+    "cin",
+    "justificatif_domicile"
+   ]
+  },
+  "address": {
+   "address_id": "ADR078",
+   "street": "79 Rue Ibn Sina",
+   "city": "Casablanca",
+   "postal_code": "20000"
+  },
+  "created_at": "2022-11-20T23:07:36Z"
+ },
+ {
+  "customer_id": "C0079",
+  "first_name": "Karim",
+  "last_name": "Lahlou",
+  "cin": "JG960211",
+  "date_of_birth": "1997-11-28T00:00:00Z",
+  "email": "karim.lahlou841@mail.ma",
+  "phone": "+212658482694",
+  "segment": "retail",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2023-09-03T15:10:25Z",
+   "documents": [
+    "bulletin_paie",
+    "cin",
+    "justificatif_domicile"
+   ]
+  },
+  "address": {
+   "address_id": "ADR079",
+   "street": "90 Rue Al Massira",
+   "city": "Kénitra",
+   "postal_code": "14000"
+  },
+  "created_at": "2023-09-03T15:10:25Z"
+ },
+ {
+  "customer_id": "C0080",
+  "first_name": "Khadija",
+  "last_name": "Squalli",
+  "cin": "YL961809",
+  "date_of_birth": "1995-01-26T00:00:00Z",
+  "email": "khadija.squalli161@mail.ma",
+  "phone": "+212659285884",
+  "segment": "retail",
+  "kyc": {
+   "level": "enhanced",
+   "verified_at": "2025-04-03T14:12:25Z",
+   "documents": [
+    "bulletin_paie",
+    "justificatif_domicile"
+   ]
+  },
+  "address": {
+   "address_id": "ADR080",
+   "street": "125 Rue Al Massira",
+   "city": "Rabat",
+   "postal_code": "10000"
+  },
+  "created_at": "2025-04-03T14:12:25Z"
+ },
+ {
+  "customer_id": "C0081",
+  "first_name": "Anas",
+  "last_name": "Skalli",
+  "cin": "KX654937",
+  "date_of_birth": "1972-12-22T00:00:00Z",
+  "email": "anas.skalli718@mail.ma",
+  "phone": "+212695947166",
+  "segment": "business",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2021-02-05T16:11:44Z",
+   "documents": [
+    "cin",
+    "justificatif_domicile"
+   ]
+  },
+  "address": {
+   "address_id": "ADR081",
+   "street": "18 Rue Al Massira",
+   "city": "Fès",
+   "postal_code": "30000"
+  },
+  "created_at": "2021-02-05T16:11:44Z",
+  "company": {
+   "ice": "009836869150874",
+   "activity": "services"
+  }
+ },
+ {
+  "customer_id": "C0082",
+  "first_name": "Sara",
+  "last_name": "Idrissi",
+  "cin": "RF973971",
+  "date_of_birth": "1968-10-02T00:00:00Z",
+  "email": "sara.idrissi210@mail.ma",
+  "phone": "+212653843949",
+  "segment": "retail",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2022-03-08T13:11:15Z",
+   "documents": [
+    "cin",
+    "passeport"
+   ]
+  },
+  "address": {
+   "address_id": "ADR082",
+   "street": "11 Av. des Nations Unies",
+   "city": "Tétouan",
+   "postal_code": "93000"
+  },
+  "created_at": "2022-03-08T13:11:15Z"
+ },
+ {
+  "customer_id": "C0083",
+  "first_name": "Hajar",
+  "last_name": "El Fassi",
+  "cin": "SJ429619",
+  "date_of_birth": "1967-12-09T00:00:00Z",
+  "email": "hajar.elfassi217@mail.ma",
+  "phone": "+212652885434",
+  "segment": "retail",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2025-07-08T06:22:54Z",
+   "documents": [
+    "justificatif_domicile"
+   ]
+  },
+  "address": {
+   "address_id": "ADR083",
+   "street": "54 Av. des Nations Unies",
+   "city": "Meknès",
+   "postal_code": "50000"
+  },
+  "created_at": "2025-07-08T06:22:54Z"
+ },
+ {
+  "customer_id": "C0084",
+  "first_name": "Ayoub",
+  "last_name": "Haddad",
+  "cin": "HF863720",
+  "date_of_birth": "1988-05-09T00:00:00Z",
+  "email": "ayoub.haddad896@mail.ma",
+  "phone": "+212611832654",
+  "segment": "retail",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2022-02-27T05:34:38Z",
+   "documents": [
+    "cin"
+   ]
+  },
+  "address": {
+   "address_id": "ADR084",
+   "street": "107 Rue Ibn Sina",
+   "city": "Meknès",
+   "postal_code": "50000"
+  },
+  "created_at": "2022-02-27T05:34:38Z"
+ },
+ {
+  "customer_id": "C0085",
+  "first_name": "Salma",
+  "last_name": "Kettani",
+  "cin": "GT206166",
+  "date_of_birth": "2000-05-23T00:00:00Z",
+  "email": "salma.kettani632@mail.ma",
+  "phone": "+212654820406",
+  "segment": "business",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2025-11-26T22:50:43Z",
+   "documents": [
+    "justificatif_domicile",
+    "cin"
+   ]
+  },
+  "address": {
+   "address_id": "ADR085",
+   "street": "167 Av. des Nations Unies",
+   "city": "Marrakech",
+   "postal_code": "40000"
+  },
+  "created_at": "2025-11-26T22:50:43Z",
+  "company": {
+   "ice": "007723929270872",
+   "activity": "import-export"
+  }
+ },
+ {
+  "customer_id": "C0086",
+  "first_name": "Salma",
+  "last_name": "Benjelloun",
+  "cin": "WL667454",
+  "date_of_birth": "1975-06-24T00:00:00Z",
+  "email": "salma.benjelloun627@mail.ma",
+  "phone": "+212617962243",
+  "segment": "retail",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2021-08-04T12:01:09Z",
+   "documents": [
+    "cin",
+    "bulletin_paie"
+   ]
+  },
+  "address": {
+   "address_id": "ADR086",
+   "street": "38 Rue Oued Fès",
+   "city": "Agadir",
+   "postal_code": "80000"
+  },
+  "created_at": "2021-08-04T12:01:09Z"
+ },
+ {
+  "customer_id": "C0087",
+  "first_name": "Youssef",
+  "last_name": "Alaoui",
+  "cin": "XB575126",
+  "date_of_birth": "1964-05-27T00:00:00Z",
+  "email": "youssef.alaoui395@mail.ma",
+  "phone": "+212653848371",
+  "segment": "business",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2022-11-23T06:30:36Z",
+   "documents": [
+    "bulletin_paie",
+    "cin"
+   ]
+  },
+  "address": {
+   "address_id": "ADR087",
+   "street": "134 Rue Oued Fès",
+   "city": "Tanger",
+   "postal_code": "90000"
+  },
+  "created_at": "2022-11-23T06:30:36Z",
+  "company": {
+   "ice": "003983722409176",
+   "activity": "BTP"
+  }
+ },
+ {
+  "customer_id": "C0088",
+  "first_name": "Sara",
+  "last_name": "Ouazzani",
+  "cin": "VZ920995",
+  "date_of_birth": "1960-12-14T00:00:00Z",
+  "email": "sara.ouazzani118@mail.ma",
+  "phone": "+212692821948",
+  "segment": "premium",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2022-10-12T03:07:38Z",
+   "documents": [
+    "bulletin_paie"
+   ]
+  },
+  "address": {
+   "address_id": "ADR088",
+   "street": "84 Av. Allal Ben Abdellah",
+   "city": "Agadir",
+   "postal_code": "80000"
+  },
+  "created_at": "2022-10-12T03:07:38Z"
+ },
+ {
+  "customer_id": "C0089",
+  "first_name": "Walid",
+  "last_name": "Berrada",
+  "cin": "UC586486",
+  "date_of_birth": "1962-12-07T00:00:00Z",
+  "email": "walid.berrada729@mail.ma",
+  "phone": "+212664607130",
+  "segment": "retail",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2022-08-14T23:53:27Z",
+   "documents": [
+    "passeport",
+    "justificatif_domicile",
+    "bulletin_paie"
+   ]
+  },
+  "address": {
+   "address_id": "ADR089",
+   "street": "3 Av. Allal Ben Abdellah",
+   "city": "Fès",
+   "postal_code": "30000"
+  },
+  "created_at": "2022-08-14T23:53:27Z"
+ },
+ {
+  "customer_id": "C0090",
+  "first_name": "Hajar",
+  "last_name": "Haddad",
+  "cin": "EL350035",
+  "date_of_birth": "1997-09-26T00:00:00Z",
+  "email": "hajar.haddad961@mail.ma",
+  "phone": "+212634783685",
+  "segment": "retail",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2025-09-19T20:57:21Z",
+   "documents": [
+    "justificatif_domicile",
+    "bulletin_paie"
+   ]
+  },
+  "address": {
+   "address_id": "ADR090",
+   "street": "117 Av. Hassan II",
+   "city": "Fès",
+   "postal_code": "30000"
+  },
+  "created_at": "2025-09-19T20:57:21Z"
+ },
+ {
+  "customer_id": "C0091",
+  "first_name": "Amine",
+  "last_name": "El Fassi",
+  "cin": "JL266649",
+  "date_of_birth": "1991-05-08T00:00:00Z",
+  "email": "amine.elfassi432@mail.ma",
+  "phone": "+212695244701",
+  "segment": "retail",
+  "kyc": {
+   "level": "enhanced",
+   "verified_at": "2024-12-22T05:21:01Z",
+   "documents": [
+    "justificatif_domicile"
+   ]
+  },
+  "address": {
+   "address_id": "ADR091",
+   "street": "31 Av. Hassan II",
+   "city": "Fès",
+   "postal_code": "30000"
+  },
+  "created_at": "2024-12-22T05:21:01Z"
+ },
+ {
+  "customer_id": "C0092",
+  "first_name": "Nadia",
+  "last_name": "Tazi",
+  "cin": "EC515352",
+  "date_of_birth": "2001-06-16T00:00:00Z",
+  "email": "nadia.tazi409@mail.ma",
+  "phone": "+212670011892",
+  "segment": "business",
+  "kyc": {
+   "level": "enhanced",
+   "verified_at": "2022-06-07T05:48:10Z",
+   "documents": [
+    "passeport",
+    "bulletin_paie"
+   ]
+  },
+  "address": {
+   "address_id": "ADR092",
+   "street": "131 Bd Zerktouni",
+   "city": "Tétouan",
+   "postal_code": "93000"
+  },
+  "created_at": "2022-06-07T05:48:10Z",
+  "company": {
+   "ice": "007395296761098",
+   "activity": "commerce"
+  }
+ },
+ {
+  "customer_id": "C0093",
+  "first_name": "Salma",
+  "last_name": "Amrani",
+  "cin": "AN149358",
+  "date_of_birth": "1967-07-20T00:00:00Z",
+  "email": "salma.amrani388@mail.ma",
+  "phone": "+212674818660",
+  "segment": "retail",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2022-11-27T06:58:06Z",
+   "documents": [
+    "justificatif_domicile",
+    "passeport"
+   ]
+  },
+  "address": {
+   "address_id": "ADR093",
+   "street": "116 Rue Oued Fès",
+   "city": "Meknès",
+   "postal_code": "50000"
+  },
+  "created_at": "2022-11-27T06:58:06Z"
+ },
+ {
+  "customer_id": "C0094",
+  "first_name": "Nadia",
+  "last_name": "Rifai",
+  "cin": "ZN145352",
+  "date_of_birth": "1971-07-22T00:00:00Z",
+  "email": "nadia.rifai562@mail.ma",
+  "phone": "+212643212796",
+  "segment": "retail",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2024-04-23T14:28:05Z",
+   "documents": [
+    "justificatif_domicile",
+    "bulletin_paie"
+   ]
+  },
+  "address": {
+   "address_id": "ADR094",
+   "street": "72 Bd Mohammed V",
+   "city": "Kénitra",
+   "postal_code": "14000"
+  },
+  "created_at": "2024-04-23T14:28:05Z"
+ },
+ {
+  "customer_id": "C0095",
+  "first_name": "Sara",
+  "last_name": "Naciri",
+  "cin": "DU196524",
+  "date_of_birth": "1967-09-27T00:00:00Z",
+  "email": "sara.naciri847@mail.ma",
+  "phone": "+212641536285",
+  "segment": "retail",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2022-08-11T13:33:48Z",
+   "documents": [
+    "bulletin_paie"
+   ]
+  },
+  "address": {
+   "address_id": "ADR095",
+   "street": "48 Av. Hassan II",
+   "city": "Tétouan",
+   "postal_code": "93000"
+  },
+  "created_at": "2022-08-11T13:33:48Z"
+ },
+ {
+  "customer_id": "C0096",
+  "first_name": "Khadija",
+  "last_name": "Chraibi",
+  "cin": "XC576379",
+  "date_of_birth": "1974-07-25T00:00:00Z",
+  "email": "khadija.chraibi492@mail.ma",
+  "phone": "+212657138767",
+  "segment": "business",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2023-06-12T19:04:26Z",
+   "documents": [
+    "bulletin_paie"
+   ]
+  },
+  "address": {
+   "address_id": "ADR096",
+   "street": "162 Bd Zerktouni",
+   "city": "Agadir",
+   "postal_code": "80000"
+  },
+  "created_at": "2023-06-12T19:04:26Z",
+  "company": {
+   "ice": "003798967026379",
+   "activity": "services"
+  }
+ },
+ {
+  "customer_id": "C0097",
+  "first_name": "Mehdi",
+  "last_name": "Amrani",
+  "cin": "GP568437",
+  "date_of_birth": "2002-07-13T00:00:00Z",
+  "email": "mehdi.amrani923@mail.ma",
+  "phone": "+212667292337",
+  "segment": "retail",
+  "kyc": {
+   "level": "enhanced",
+   "verified_at": "2024-04-25T13:55:32Z",
+   "documents": [
+    "cin",
+    "passeport"
+   ]
+  },
+  "address": {
+   "address_id": "ADR097",
+   "street": "169 Av. des Nations Unies",
+   "city": "Meknès",
+   "postal_code": "50000"
+  },
+  "created_at": "2024-04-25T13:55:32Z"
+ },
+ {
+  "customer_id": "C0098",
+  "first_name": "Reda",
+  "last_name": "Filali",
+  "cin": "FE418675",
+  "date_of_birth": "1982-12-21T00:00:00Z",
+  "email": "reda.filali640@mail.ma",
+  "phone": "+212611407611",
+  "segment": "retail",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2024-12-25T10:14:00Z",
+   "documents": [
+    "bulletin_paie",
+    "cin"
+   ]
+  },
+  "address": {
+   "address_id": "ADR098",
+   "street": "80 Rue Oued Fès",
+   "city": "Tétouan",
+   "postal_code": "93000"
+  },
+  "created_at": "2024-12-25T10:14:00Z"
+ },
+ {
+  "customer_id": "C0099",
+  "first_name": "Omar",
+  "last_name": "Rifai",
+  "cin": "SP356724",
+  "date_of_birth": "1994-07-11T00:00:00Z",
+  "email": "omar.rifai221@mail.ma",
+  "phone": "+212656734011",
+  "segment": "retail",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2022-06-04T04:03:03Z",
+   "documents": [
+    "cin",
+    "passeport",
+    "justificatif_domicile"
+   ]
+  },
+  "address": {
+   "address_id": "ADR099",
+   "street": "136 Av. des Nations Unies",
+   "city": "Casablanca",
+   "postal_code": "20000"
+  },
+  "created_at": "2022-06-04T04:03:03Z"
+ },
+ {
+  "customer_id": "C0100",
+  "first_name": "Hamza",
+  "last_name": "Rifai",
+  "cin": "FY241105",
+  "date_of_birth": "1984-12-06T00:00:00Z",
+  "email": "hamza.rifai295@mail.ma",
+  "phone": "+212686084991",
+  "segment": "retail",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2025-11-22T10:25:34Z",
+   "documents": [
+    "bulletin_paie"
+   ]
+  },
+  "address": {
+   "address_id": "ADR100",
+   "street": "116 Rue Oued Fès",
+   "city": "Casablanca",
+   "postal_code": "20000"
+  },
+  "created_at": "2025-11-22T10:25:34Z"
+ },
+ {
+  "customer_id": "C0101",
+  "first_name": "Fatima",
+  "last_name": "Amrani",
+  "cin": "MR422161",
+  "date_of_birth": "1992-09-16T00:00:00Z",
+  "email": "fatima.amrani556@mail.ma",
+  "phone": "+212621069035",
+  "segment": "business",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2026-10-01T16:08:22Z",
+   "documents": [
+    "cin",
+    "bulletin_paie",
+    "justificatif_domicile"
+   ]
+  },
+  "address": {
+   "address_id": "ADR101",
+   "street": "9 Bd Anfa",
+   "city": "Marrakech",
+   "postal_code": "40000"
+  },
+  "created_at": "2026-10-01T16:08:22Z",
+  "company": {
+   "ice": "003362421792805",
+   "activity": "BTP"
+  }
+ },
+ {
+  "customer_id": "C0102",
+  "first_name": "Amine",
+  "last_name": "Haddad",
+  "cin": "FU844190",
+  "date_of_birth": "1991-11-26T00:00:00Z",
+  "email": "amine.haddad177@mail.ma",
+  "phone": "+212614889937",
+  "segment": "premium",
+  "kyc": {
+   "level": "enhanced",
+   "verified_at": "2026-08-27T06:35:36Z",
+   "documents": [
+    "justificatif_domicile",
+    "cin"
+   ]
+  },
+  "address": {
+   "address_id": "ADR102",
+   "street": "18 Rue Al Massira",
+   "city": "Fès",
+   "postal_code": "30000"
+  },
+  "created_at": "2026-08-27T06:35:36Z"
+ },
+ {
+  "customer_id": "C0103",
+  "first_name": "Salma",
+  "last_name": "Berrada",
+  "cin": "XB828875",
+  "date_of_birth": "1984-07-14T00:00:00Z",
+  "email": "salma.berrada118@mail.ma",
+  "phone": "+212629785416",
+  "segment": "retail",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2026-08-18T02:22:56Z",
+   "documents": [
+    "justificatif_domicile",
+    "passeport",
+    "cin"
+   ]
+  },
+  "address": {
+   "address_id": "ADR103",
+   "street": "141 Rue des FAR",
+   "city": "Marrakech",
+   "postal_code": "40000"
+  },
+  "created_at": "2026-08-18T02:22:56Z"
+ },
+ {
+  "customer_id": "C0104",
+  "first_name": "Karim",
+  "last_name": "Idrissi",
+  "cin": "PM833190",
+  "date_of_birth": "1968-05-19T00:00:00Z",
+  "email": "karim.idrissi92@mail.ma",
+  "phone": "+212637164976",
+  "segment": "retail",
+  "kyc": {
+   "level": "enhanced",
+   "verified_at": "2026-09-27T07:07:44Z",
+   "documents": [
+    "cin",
+    "bulletin_paie",
+    "passeport"
+   ]
+  },
+  "address": {
+   "address_id": "ADR104",
+   "street": "169 Rue des FAR",
+   "city": "Oujda",
+   "postal_code": "60000"
+  },
+  "created_at": "2026-09-27T07:07:44Z"
+ },
+ {
+  "customer_id": "C0105",
+  "first_name": "Walid",
+  "last_name": "Ouazzani",
+  "cin": "DX206758",
+  "date_of_birth": "1965-02-14T00:00:00Z",
+  "email": "walid.ouazzani522@mail.ma",
+  "phone": "+212675275654",
+  "segment": "retail",
+  "kyc": {
+   "level": "enhanced",
+   "verified_at": "2026-08-20T02:53:59Z",
+   "documents": [
+    "justificatif_domicile"
+   ]
+  },
+  "address": {
+   "address_id": "ADR105",
+   "street": "9 Bd Mohammed V",
+   "city": "Tanger",
+   "postal_code": "90000"
+  },
+  "created_at": "2026-08-20T02:53:59Z"
+ },
+ {
+  "customer_id": "C0106",
+  "first_name": "Bilal",
+  "last_name": "Tazi",
+  "cin": "DN677135",
+  "date_of_birth": "1976-05-12T00:00:00Z",
+  "email": "bilal.tazi357@mail.ma",
+  "phone": "+212684160325",
+  "segment": "business",
+  "kyc": {
+   "level": "enhanced",
+   "verified_at": "2026-09-01T22:40:12Z",
+   "documents": [
+    "justificatif_domicile",
+    "bulletin_paie",
+    "cin"
+   ]
+  },
+  "address": {
+   "address_id": "ADR106",
+   "street": "134 Av. Allal Ben Abdellah",
+   "city": "Casablanca",
+   "postal_code": "20000"
+  },
+  "created_at": "2026-09-01T22:40:12Z",
+  "company": {
+   "ice": "006813769733907",
+   "activity": "import-export"
+  }
+ },
+ {
+  "customer_id": "C0107",
+  "first_name": "Fatima",
+  "last_name": "Rifai",
+  "cin": "WC993982",
+  "date_of_birth": "2000-02-19T00:00:00Z",
+  "email": "fatima.rifai4@mail.ma",
+  "phone": "+212675645042",
+  "segment": "retail",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2026-09-05T09:32:46Z",
+   "documents": [
+    "justificatif_domicile"
+   ]
+  },
+  "address": {
+   "address_id": "ADR107",
+   "street": "140 Rue Ibn Sina",
+   "city": "Kénitra",
+   "postal_code": "14000"
+  },
+  "created_at": "2026-09-05T09:32:46Z"
+ },
+ {
+  "customer_id": "C0108",
+  "first_name": "Sara",
+  "last_name": "Skalli",
+  "cin": "HL884000",
+  "date_of_birth": "1962-02-19T00:00:00Z",
+  "email": "sara.skalli107@mail.ma",
+  "phone": "+212688541382",
+  "segment": "retail",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2026-10-04T20:22:30Z",
+   "documents": [
+    "passeport",
+    "cin"
+   ]
+  },
+  "address": {
+   "address_id": "ADR108",
+   "street": "64 Rue Ibn Sina",
+   "city": "Casablanca",
+   "postal_code": "20000"
+  },
+  "created_at": "2026-10-04T20:22:30Z"
+ },
+ {
+  "customer_id": "C0109",
+  "first_name": "Omar",
+  "last_name": "Amrani",
+  "cin": "KL969010",
+  "date_of_birth": "1997-10-10T00:00:00Z",
+  "email": "omar.amrani578@mail.ma",
+  "phone": "+212617547558",
+  "segment": "retail",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2026-09-30T12:28:28Z",
+   "documents": [
+    "passeport",
+    "justificatif_domicile"
+   ]
+  },
+  "address": {
+   "address_id": "ADR109",
+   "street": "168 Bd Mohammed V",
+   "city": "Fès",
+   "postal_code": "30000"
+  },
+  "created_at": "2026-09-30T12:28:28Z"
+ },
+ {
+  "customer_id": "C0110",
+  "first_name": "Khadija",
+  "last_name": "Mansouri",
+  "cin": "UD647878",
+  "date_of_birth": "1987-10-11T00:00:00Z",
+  "email": "khadija.mansouri648@mail.ma",
+  "phone": "+212637702357",
+  "segment": "retail",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2026-09-25T11:39:01Z",
+   "documents": [
+    "bulletin_paie"
+   ]
+  },
+  "address": {
+   "address_id": "ADR110",
+   "street": "31 Av. Allal Ben Abdellah",
+   "city": "Oujda",
+   "postal_code": "60000"
+  },
+  "created_at": "2026-09-25T11:39:01Z"
+ },
+ {
+  "customer_id": "C0111",
+  "first_name": "Hamza",
+  "last_name": "Rifai",
+  "cin": "XD581446",
+  "date_of_birth": "1996-05-14T00:00:00Z",
+  "email": "hamza.rifai302@mail.ma",
+  "phone": "+212642641583",
+  "segment": "retail",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2026-10-19T05:43:48Z",
+   "documents": [
+    "cin"
+   ]
+  },
+  "address": {
+   "address_id": "ADR111",
+   "street": "120 Rue des FAR",
+   "city": "Kénitra",
+   "postal_code": "14000"
+  },
+  "created_at": "2026-10-19T05:43:48Z"
+ },
+ {
+  "customer_id": "C0112",
+  "first_name": "Youssef",
+  "last_name": "Chraibi",
+  "cin": "JV329730",
+  "date_of_birth": "1981-03-20T00:00:00Z",
+  "email": "youssef.chraibi918@mail.ma",
+  "phone": "+212670024531",
+  "segment": "retail",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2026-09-08T01:11:04Z",
+   "documents": [
+    "bulletin_paie"
+   ]
+  },
+  "address": {
+   "address_id": "ADR112",
+   "street": "114 Av. Allal Ben Abdellah",
+   "city": "Kénitra",
+   "postal_code": "14000"
+  },
+  "created_at": "2026-09-08T01:11:04Z"
+ },
+ {
+  "customer_id": "C0113",
+  "first_name": "Loubna",
+  "last_name": "Benjelloun",
+  "cin": "ZC136899",
+  "date_of_birth": "1972-12-09T00:00:00Z",
+  "email": "loubna.benjelloun746@mail.ma",
+  "phone": "+212614778236",
+  "segment": "retail",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2026-09-16T23:54:56Z",
+   "documents": [
+    "cin",
+    "bulletin_paie"
+   ]
+  },
+  "address": {
+   "address_id": "ADR113",
+   "street": "142 Av. Hassan II",
+   "city": "Marrakech",
+   "postal_code": "40000"
+  },
+  "created_at": "2026-09-16T23:54:56Z"
+ },
+ {
+  "customer_id": "C0114",
+  "first_name": "Anas",
+  "last_name": "Benjelloun",
+  "cin": "YG910027",
+  "date_of_birth": "1976-10-14T00:00:00Z",
+  "email": "anas.benjelloun888@mail.ma",
+  "phone": "+212614957961",
+  "segment": "retail",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2026-09-16T15:46:39Z",
+   "documents": [
+    "bulletin_paie"
+   ]
+  },
+  "address": {
+   "address_id": "ADR114",
+   "street": "180 Bd Anfa",
+   "city": "Marrakech",
+   "postal_code": "40000"
+  },
+  "created_at": "2026-09-16T15:46:39Z"
+ },
+ {
+  "customer_id": "C0115",
+  "first_name": "Youssef",
+  "last_name": "Mansouri",
+  "cin": "WD673403",
+  "date_of_birth": "1992-05-16T00:00:00Z",
+  "email": "youssef.mansouri542@mail.ma",
+  "phone": "+212659905295",
+  "segment": "retail",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2026-08-22T10:22:09Z",
+   "documents": [
+    "passeport",
+    "justificatif_domicile",
+    "cin"
+   ]
+  },
+  "address": {
+   "address_id": "ADR115",
+   "street": "86 Av. Allal Ben Abdellah",
+   "city": "Tétouan",
+   "postal_code": "93000"
+  },
+  "created_at": "2026-08-22T10:22:09Z"
+ },
+ {
+  "customer_id": "C0116",
+  "first_name": "Youssef",
+  "last_name": "Filali",
+  "cin": "YC565294",
+  "date_of_birth": "1997-01-23T00:00:00Z",
+  "email": "youssef.filali143@mail.ma",
+  "phone": "+212671052063",
+  "segment": "retail",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2026-08-25T01:24:41Z",
+   "documents": [
+    "passeport",
+    "cin"
+   ]
+  },
+  "address": {
+   "address_id": "ADR116",
+   "street": "42 Bd Mohammed V",
+   "city": "Oujda",
+   "postal_code": "60000"
+  },
+  "created_at": "2026-08-25T01:24:41Z"
+ },
+ {
+  "customer_id": "C0117",
+  "first_name": "Loubna",
+  "last_name": "Rifai",
+  "cin": "WL840872",
+  "date_of_birth": "1996-07-11T00:00:00Z",
+  "email": "loubna.rifai263@mail.ma",
+  "phone": "+212696023213",
+  "segment": "retail",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2026-10-13T16:09:48Z",
+   "documents": [
+    "cin"
+   ]
+  },
+  "address": {
+   "address_id": "ADR117",
+   "street": "84 Rue Ibn Sina",
+   "city": "Agadir",
+   "postal_code": "80000"
+  },
+  "created_at": "2026-10-13T16:09:48Z"
+ },
+ {
+  "customer_id": "C0118",
+  "first_name": "Meryem",
+  "last_name": "Tazi",
+  "cin": "FL648985",
+  "date_of_birth": "1996-07-24T00:00:00Z",
+  "email": "meryem.tazi391@mail.ma",
+  "phone": "+212650245213",
+  "segment": "retail",
+  "kyc": {
+   "level": "enhanced",
+   "verified_at": "2026-10-08T02:30:07Z",
+   "documents": [
+    "justificatif_domicile",
+    "cin",
+    "passeport"
+   ]
+  },
+  "address": {
+   "address_id": "ADR118",
+   "street": "53 Bd Zerktouni",
+   "city": "Rabat",
+   "postal_code": "10000"
+  },
+  "created_at": "2026-10-08T02:30:07Z"
+ },
+ {
+  "customer_id": "C0119",
+  "first_name": "Ayoub",
+  "last_name": "Alaoui",
+  "cin": "LS892095",
+  "date_of_birth": "1978-05-10T00:00:00Z",
+  "email": "ayoub.alaoui956@mail.ma",
+  "phone": "+212699711410",
+  "segment": "retail",
+  "kyc": {
+   "level": "enhanced",
+   "verified_at": "2026-08-16T02:55:26Z",
+   "documents": [
+    "cin",
+    "passeport"
+   ]
+  },
+  "address": {
+   "address_id": "ADR119",
+   "street": "150 Rue Al Massira",
+   "city": "Rabat",
+   "postal_code": "10000"
+  },
+  "created_at": "2026-08-16T02:55:26Z"
+ },
+ {
+  "customer_id": "C0120",
+  "first_name": "Omar",
+  "last_name": "Mansouri",
+  "cin": "AE456917",
+  "date_of_birth": "1979-05-03T00:00:00Z",
+  "email": "omar.mansouri644@mail.ma",
+  "phone": "+212635072152",
+  "segment": "retail",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2026-09-07T23:57:52Z",
+   "documents": [
+    "bulletin_paie"
+   ]
+  },
+  "address": {
+   "address_id": "ADR120",
+   "street": "4 Bd Zerktouni",
+   "city": "Tanger",
+   "postal_code": "90000"
+  },
+  "created_at": "2026-09-07T23:57:52Z"
+ },
+ {
+  "customer_id": "C0121",
+  "first_name": "Khadija",
+  "last_name": "Zniber",
+  "cin": "WX115331",
+  "date_of_birth": "1964-12-04T00:00:00Z",
+  "email": "khadija.zniber137@mail.ma",
+  "phone": "+212652275156",
+  "segment": "retail",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2026-08-18T19:34:52Z",
+   "documents": [
+    "justificatif_domicile",
+    "passeport",
+    "bulletin_paie"
+   ]
+  },
+  "address": {
+   "address_id": "ADR121",
+   "street": "174 Rue Ibn Sina",
+   "city": "Meknès",
+   "postal_code": "50000"
+  },
+  "created_at": "2026-08-18T19:34:52Z"
+ },
+ {
+  "customer_id": "C0122",
+  "first_name": "Ayoub",
+  "last_name": "Mansouri",
+  "cin": "XP643399",
+  "date_of_birth": "1983-10-14T00:00:00Z",
+  "email": "ayoub.mansouri599@mail.ma",
+  "phone": "+212613547383",
+  "segment": "business",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2026-09-24T09:39:56Z",
+   "documents": [
+    "bulletin_paie"
+   ]
+  },
+  "address": {
+   "address_id": "ADR122",
+   "street": "92 Rue Ibn Sina",
+   "city": "Casablanca",
+   "postal_code": "20000"
+  },
+  "created_at": "2026-09-24T09:39:56Z",
+  "company": {
+   "ice": "002620669122465",
+   "activity": "commerce"
+  }
+ },
+ {
+  "customer_id": "C0123",
+  "first_name": "Hamza",
+  "last_name": "Idrissi",
+  "cin": "SF986480",
+  "date_of_birth": "1976-04-28T00:00:00Z",
+  "email": "hamza.idrissi676@mail.ma",
+  "phone": "+212632889696",
+  "segment": "retail",
+  "kyc": {
+   "level": "enhanced",
+   "verified_at": "2026-08-31T20:39:34Z",
+   "documents": [
+    "bulletin_paie",
+    "justificatif_domicile",
+    "passeport"
+   ]
+  },
+  "address": {
+   "address_id": "ADR123",
+   "street": "10 Av. Allal Ben Abdellah",
+   "city": "Kénitra",
+   "postal_code": "14000"
+  },
+  "created_at": "2026-08-31T20:39:34Z"
+ },
+ {
+  "customer_id": "C0124",
+  "first_name": "Sara",
+  "last_name": "Squalli",
+  "cin": "WZ454583",
+  "date_of_birth": "1960-08-08T00:00:00Z",
+  "email": "sara.squalli635@mail.ma",
+  "phone": "+212633408886",
+  "segment": "retail",
+  "kyc": {
+   "level": "enhanced",
+   "verified_at": "2026-09-10T16:19:21Z",
+   "documents": [
+    "passeport"
+   ]
+  },
+  "address": {
+   "address_id": "ADR124",
+   "street": "32 Bd Mohammed V",
+   "city": "Meknès",
+   "postal_code": "50000"
+  },
+  "created_at": "2026-09-10T16:19:21Z"
+ },
+ {
+  "customer_id": "C0125",
+  "first_name": "Fatima",
+  "last_name": "Haddad",
+  "cin": "VP795726",
+  "date_of_birth": "1986-09-07T00:00:00Z",
+  "email": "fatima.haddad122@mail.ma",
+  "phone": "+212645866971",
+  "segment": "premium",
+  "kyc": {
+   "level": "enhanced",
+   "verified_at": "2026-09-09T13:41:38Z",
+   "documents": [
+    "justificatif_domicile",
+    "cin",
+    "bulletin_paie"
+   ]
+  },
+  "address": {
+   "address_id": "ADR125",
+   "street": "173 Rue des FAR",
+   "city": "Tanger",
+   "postal_code": "90000"
+  },
+  "created_at": "2026-09-09T13:41:38Z"
+ },
+ {
+  "customer_id": "C0126",
+  "first_name": "Anas",
+  "last_name": "Filali",
+  "cin": "KP319777",
+  "date_of_birth": "1965-03-03T00:00:00Z",
+  "email": "anas.filali813@mail.ma",
+  "phone": "+212629694888",
+  "segment": "retail",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2026-09-05T23:30:15Z",
+   "documents": [
+    "bulletin_paie",
+    "justificatif_domicile",
+    "cin"
+   ]
+  },
+  "address": {
+   "address_id": "ADR126",
+   "street": "45 Av. des Nations Unies",
+   "city": "Oujda",
+   "postal_code": "60000"
+  },
+  "created_at": "2026-09-05T23:30:15Z"
+ },
+ {
+  "customer_id": "C0127",
+  "first_name": "Nadia",
+  "last_name": "Chraibi",
+  "cin": "GZ656654",
+  "date_of_birth": "1969-04-21T00:00:00Z",
+  "email": "nadia.chraibi757@mail.ma",
+  "phone": "+212631651250",
+  "segment": "premium",
+  "kyc": {
+   "level": "enhanced",
+   "verified_at": "2026-09-22T10:30:31Z",
+   "documents": [
+    "bulletin_paie"
+   ]
+  },
+  "address": {
+   "address_id": "ADR127",
+   "street": "77 Rue Oued Fès",
+   "city": "Kénitra",
+   "postal_code": "14000"
+  },
+  "created_at": "2026-09-22T10:30:31Z"
+ },
+ {
+  "customer_id": "C0128",
+  "first_name": "Ayoub",
+  "last_name": "Bennani",
+  "cin": "YG119223",
+  "date_of_birth": "1976-07-25T00:00:00Z",
+  "email": "ayoub.bennani666@mail.ma",
+  "phone": "+212653405860",
+  "segment": "retail",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2026-10-11T00:47:48Z",
+   "documents": [
+    "cin"
+   ]
+  },
+  "address": {
+   "address_id": "ADR128",
+   "street": "88 Bd Anfa",
+   "city": "Fès",
+   "postal_code": "30000"
+  },
+  "created_at": "2026-10-11T00:47:48Z"
+ },
+ {
+  "customer_id": "C0129",
+  "first_name": "Khadija",
+  "last_name": "Lahlou",
+  "cin": "XH730346",
+  "date_of_birth": "1997-01-17T00:00:00Z",
+  "email": "khadija.lahlou825@mail.ma",
+  "phone": "+212651619483",
+  "segment": "retail",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2026-09-18T14:57:41Z",
+   "documents": [
+    "justificatif_domicile",
+    "passeport"
+   ]
+  },
+  "address": {
+   "address_id": "ADR129",
+   "street": "55 Rue des FAR",
+   "city": "Rabat",
+   "postal_code": "10000"
+  },
+  "created_at": "2026-09-18T14:57:41Z"
+ },
+ {
+  "customer_id": "C0130",
+  "first_name": "Soukaina",
+  "last_name": "Kettani",
+  "cin": "PC602819",
+  "date_of_birth": "1995-05-02T00:00:00Z",
+  "email": "soukaina.kettani813@mail.ma",
+  "phone": "+212645669541",
+  "segment": "retail",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2026-09-12T17:24:27Z",
+   "documents": [
+    "justificatif_domicile",
+    "passeport",
+    "cin"
+   ]
+  },
+  "address": {
+   "address_id": "ADR130",
+   "street": "95 Rue Ibn Sina",
+   "city": "Oujda",
+   "postal_code": "60000"
+  },
+  "created_at": "2026-09-12T17:24:27Z"
+ },
+ {
+  "customer_id": "C0131",
+  "first_name": "Zineb",
+  "last_name": "Ouazzani",
+  "cin": "DL155193",
+  "date_of_birth": "2001-07-01T00:00:00Z",
+  "email": "zineb.ouazzani173@mail.ma",
+  "phone": "+212621511905",
+  "segment": "retail",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2026-08-24T05:14:11Z",
+   "documents": [
+    "cin"
+   ]
+  },
+  "address": {
+   "address_id": "ADR131",
+   "street": "28 Rue Ibn Sina",
+   "city": "Rabat",
+   "postal_code": "10000"
+  },
+  "created_at": "2026-08-24T05:14:11Z"
+ },
+ {
+  "customer_id": "C0132",
+  "first_name": "Bilal",
+  "last_name": "Zniber",
+  "cin": "RN905479",
+  "date_of_birth": "1974-05-09T00:00:00Z",
+  "email": "bilal.zniber519@mail.ma",
+  "phone": "+212685109034",
+  "segment": "retail",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2026-09-22T04:44:50Z",
+   "documents": [
+    "passeport"
+   ]
+  },
+  "address": {
+   "address_id": "ADR132",
+   "street": "146 Av. Allal Ben Abdellah",
+   "city": "Fès",
+   "postal_code": "30000"
+  },
+  "created_at": "2026-09-22T04:44:50Z"
+ },
+ {
+  "customer_id": "C0133",
+  "first_name": "Karim",
+  "last_name": "Mansouri",
+  "cin": "GG282763",
+  "date_of_birth": "1997-05-24T00:00:00Z",
+  "email": "karim.mansouri228@mail.ma",
+  "phone": "+212613693009",
+  "segment": "retail",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2026-09-11T16:17:32Z",
+   "documents": [
+    "justificatif_domicile"
+   ]
+  },
+  "address": {
+   "address_id": "ADR133",
+   "street": "79 Bd Mohammed V",
+   "city": "Meknès",
+   "postal_code": "50000"
+  },
+  "created_at": "2026-09-11T16:17:32Z"
+ },
+ {
+  "customer_id": "C0134",
+  "first_name": "Salma",
+  "last_name": "Chraibi",
+  "cin": "FS101961",
+  "date_of_birth": "1972-01-23T00:00:00Z",
+  "email": "salma.chraibi944@mail.ma",
+  "phone": "+212651513443",
+  "segment": "retail",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2026-08-17T17:37:35Z",
+   "documents": [
+    "bulletin_paie"
+   ]
+  },
+  "address": {
+   "address_id": "ADR134",
+   "street": "155 Rue Ibn Sina",
+   "city": "Oujda",
+   "postal_code": "60000"
+  },
+  "created_at": "2026-08-17T17:37:35Z"
+ },
+ {
+  "customer_id": "C0135",
+  "first_name": "Nadia",
+  "last_name": "Naciri",
+  "cin": "KP797726",
+  "date_of_birth": "1983-03-11T00:00:00Z",
+  "email": "nadia.naciri984@mail.ma",
+  "phone": "+212677648858",
+  "segment": "retail",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2026-10-19T16:45:20Z",
+   "documents": [
+    "justificatif_domicile"
+   ]
+  },
+  "address": {
+   "address_id": "ADR135",
+   "street": "112 Av. Allal Ben Abdellah",
+   "city": "Fès",
+   "postal_code": "30000"
+  },
+  "created_at": "2026-10-19T16:45:20Z"
+ },
+ {
+  "customer_id": "C0136",
+  "first_name": "Mehdi",
+  "last_name": "Mansouri",
+  "cin": "LT964190",
+  "date_of_birth": "1993-12-03T00:00:00Z",
+  "email": "mehdi.mansouri738@mail.ma",
+  "phone": "+212685050288",
+  "segment": "retail",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2026-09-08T12:12:52Z",
+   "documents": [
+    "cin",
+    "justificatif_domicile",
+    "passeport"
+   ]
+  },
+  "address": {
+   "address_id": "ADR136",
+   "street": "174 Av. des Nations Unies",
+   "city": "Fès",
+   "postal_code": "30000"
+  },
+  "created_at": "2026-09-08T12:12:52Z"
+ },
+ {
+  "customer_id": "C0137",
+  "first_name": "Amine",
+  "last_name": "Chraibi",
+  "cin": "JM488366",
+  "date_of_birth": "2001-07-06T00:00:00Z",
+  "email": "amine.chraibi6@mail.ma",
+  "phone": "+212672088610",
+  "segment": "retail",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2026-10-11T15:39:50Z",
+   "documents": [
+    "bulletin_paie"
+   ]
+  },
+  "address": {
+   "address_id": "ADR137",
+   "street": "82 Bd Anfa",
+   "city": "Tanger",
+   "postal_code": "90000"
+  },
+  "created_at": "2026-10-11T15:39:50Z"
+ },
+ {
+  "customer_id": "C0138",
+  "first_name": "Ayoub",
+  "last_name": "Ouazzani",
+  "cin": "LG363962",
+  "date_of_birth": "1994-11-05T00:00:00Z",
+  "email": "ayoub.ouazzani525@mail.ma",
+  "phone": "+212667127640",
+  "segment": "retail",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2026-09-03T07:26:13Z",
+   "documents": [
+    "bulletin_paie",
+    "passeport",
+    "cin"
+   ]
+  },
+  "address": {
+   "address_id": "ADR138",
+   "street": "146 Rue Ibn Sina",
+   "city": "Tétouan",
+   "postal_code": "93000"
+  },
+  "created_at": "2026-09-03T07:26:13Z"
+ },
+ {
+  "customer_id": "C0139",
+  "first_name": "Hajar",
+  "last_name": "Squalli",
+  "cin": "MV624850",
+  "date_of_birth": "1965-04-10T00:00:00Z",
+  "email": "hajar.squalli80@mail.ma",
+  "phone": "+212676024941",
+  "segment": "retail",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2026-09-11T08:54:15Z",
+   "documents": [
+    "cin"
+   ]
+  },
+  "address": {
+   "address_id": "ADR139",
+   "street": "76 Rue Oued Fès",
+   "city": "Kénitra",
+   "postal_code": "14000"
+  },
+  "created_at": "2026-09-11T08:54:15Z"
+ },
+ {
+  "customer_id": "C0140",
+  "first_name": "Amine",
+  "last_name": "El Fassi",
+  "cin": "NA298707",
+  "date_of_birth": "1963-09-22T00:00:00Z",
+  "email": "amine.elfassi752@mail.ma",
+  "phone": "+212657318781",
+  "segment": "retail",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2026-09-13T08:54:15Z",
+   "documents": [
+    "passeport",
+    "cin"
+   ]
+  },
+  "address": {
+   "address_id": "ADR139",
+   "street": "76 Rue Oued Fès",
+   "city": "Kénitra",
+   "postal_code": "14000"
+  },
+  "created_at": "2026-09-13T08:54:15Z"
+ },
+ {
+  "customer_id": "C0141",
+  "first_name": "Loubna",
+  "last_name": "Haddad",
+  "cin": "UL787466",
+  "date_of_birth": "2000-03-09T00:00:00Z",
+  "email": "loubna.haddad758@mail.ma",
+  "phone": "+212621574595",
+  "segment": "retail",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2026-09-13T08:54:15Z",
+   "documents": [
+    "justificatif_domicile"
+   ]
+  },
+  "address": {
+   "address_id": "ADR139",
+   "street": "76 Rue Oued Fès",
+   "city": "Kénitra",
+   "postal_code": "14000"
+  },
+  "created_at": "2026-09-13T08:54:15Z"
+ },
+ {
+  "customer_id": "C0142",
+  "first_name": "Zineb",
+  "last_name": "Kettani",
+  "cin": "KE422972",
+  "date_of_birth": "1966-06-25T00:00:00Z",
+  "email": "zineb.kettani280@mail.ma",
+  "phone": "+212667685361",
+  "segment": "business",
+  "kyc": {
+   "level": "enhanced",
+   "verified_at": "2026-09-14T08:54:15Z",
+   "documents": [
+    "bulletin_paie"
+   ]
+  },
+  "address": {
+   "address_id": "ADR139",
+   "street": "76 Rue Oued Fès",
+   "city": "Kénitra",
+   "postal_code": "14000"
+  },
+  "created_at": "2026-09-14T08:54:15Z",
+  "company": {
+   "ice": "007473284064877",
+   "activity": "services"
+  }
+ },
+ {
+  "customer_id": "C0143",
+  "first_name": "Hamza",
+  "last_name": "Mansouri",
+  "cin": "AE416983",
+  "date_of_birth": "1962-10-25T00:00:00Z",
+  "email": "hamza.mansouri787@mail.ma",
+  "phone": "+212649260226",
+  "segment": "retail",
+  "kyc": {
+   "level": "enhanced",
+   "verified_at": "2026-09-10T08:54:15Z",
+   "documents": [
+    "cin",
+    "justificatif_domicile"
+   ]
+  },
+  "address": {
+   "address_id": "ADR139",
+   "street": "76 Rue Oued Fès",
+   "city": "Kénitra",
+   "postal_code": "14000"
+  },
+  "created_at": "2026-09-10T08:54:15Z"
+ },
+ {
+  "customer_id": "C0144",
+  "first_name": "Hamza",
+  "last_name": "Naciri",
+  "cin": "AX431115",
+  "date_of_birth": "1960-02-16T00:00:00Z",
+  "email": "hamza.naciri641@mail.ma",
+  "phone": "+212619997467",
+  "segment": "retail",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2026-09-13T08:54:15Z",
+   "documents": [
+    "bulletin_paie"
+   ]
+  },
+  "address": {
+   "address_id": "ADR139",
+   "street": "76 Rue Oued Fès",
+   "city": "Kénitra",
+   "postal_code": "14000"
+  },
+  "created_at": "2026-09-13T08:54:15Z"
+ },
+ {
+  "customer_id": "C0145",
+  "first_name": "Youssef",
+  "last_name": "Idrissi",
+  "cin": "VK272200",
+  "date_of_birth": "1981-06-05T00:00:00Z",
+  "email": "youssef.idrissi679@mail.ma",
+  "phone": "+212698775733",
+  "segment": "retail",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2026-09-13T08:54:15Z",
+   "documents": [
+    "justificatif_domicile",
+    "cin",
+    "passeport"
+   ]
+  },
+  "address": {
+   "address_id": "ADR139",
+   "street": "76 Rue Oued Fès",
+   "city": "Kénitra",
+   "postal_code": "14000"
+  },
+  "created_at": "2026-09-13T08:54:15Z"
+ },
+ {
+  "customer_id": "C0146",
+  "first_name": "Loubna",
+  "last_name": "Amrani",
+  "cin": "NM848187",
+  "date_of_birth": "1983-05-15T00:00:00Z",
+  "email": "loubna.amrani719@mail.ma",
+  "phone": "+212633036839",
+  "segment": "retail",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2026-10-21T20:34:20Z",
+   "documents": [
+    "justificatif_domicile",
+    "passeport",
+    "bulletin_paie"
+   ]
+  },
+  "address": {
+   "address_id": "ADR140",
+   "street": "22 Rue Oued Fès",
+   "city": "Marrakech",
+   "postal_code": "40000"
+  },
+  "created_at": "2026-10-21T20:34:20Z"
+ },
+ {
+  "customer_id": "C0147",
+  "first_name": "Imane",
+  "last_name": "Skalli",
+  "cin": "EV717716",
+  "date_of_birth": "1972-12-24T00:00:00Z",
+  "email": "imane.skalli204@mail.ma",
+  "phone": "+212652923395",
+  "segment": "premium",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2026-10-18T20:34:20Z",
+   "documents": [
+    "bulletin_paie",
+    "passeport"
+   ]
+  },
+  "address": {
+   "address_id": "ADR141",
+   "street": "115 Rue Ibn Sina",
+   "city": "Tétouan",
+   "postal_code": "93000"
+  },
+  "created_at": "2026-10-18T20:34:20Z"
+ },
+ {
+  "customer_id": "C0148",
+  "first_name": "Fatima",
+  "last_name": "Alaoui",
+  "cin": "TM303761",
+  "date_of_birth": "1997-08-13T00:00:00Z",
+  "email": "fatima.alaoui624@mail.ma",
+  "phone": "+212691495294",
+  "segment": "retail",
+  "kyc": {
+   "level": "enhanced",
+   "verified_at": "2026-10-24T20:34:20Z",
+   "documents": [
+    "cin"
+   ]
+  },
+  "address": {
+   "address_id": "ADR142",
+   "street": "22 Bd Mohammed V",
+   "city": "Meknès",
+   "postal_code": "50000"
+  },
+  "created_at": "2026-10-24T20:34:20Z"
+ },
+ {
+  "customer_id": "C0149",
+  "first_name": "Fatima",
+  "last_name": "Ouazzani",
+  "cin": "DG142100",
+  "date_of_birth": "1983-08-04T00:00:00Z",
+  "email": "fatima.ouazzani484@mail.ma",
+  "phone": "+212681642623",
+  "segment": "retail",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2026-10-18T20:34:20Z",
+   "documents": [
+    "bulletin_paie",
+    "cin"
+   ]
+  },
+  "address": {
+   "address_id": "ADR143",
+   "street": "14 Rue Al Massira",
+   "city": "Casablanca",
+   "postal_code": "20000"
+  },
+  "created_at": "2026-10-18T20:34:20Z"
+ },
+ {
+  "customer_id": "C0150",
+  "first_name": "Reda",
+  "last_name": "Ouazzani",
+  "cin": "FY574618",
+  "date_of_birth": "1970-01-07T00:00:00Z",
+  "email": "reda.ouazzani28@mail.ma",
+  "phone": "+212627646462",
+  "segment": "retail",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2026-10-19T20:34:20Z",
+   "documents": [
+    "justificatif_domicile"
+   ]
+  },
+  "address": {
+   "address_id": "ADR144",
+   "street": "13 Rue Oued Fès",
+   "city": "Kénitra",
+   "postal_code": "14000"
+  },
+  "created_at": "2026-10-19T20:34:20Z"
+ },
+ {
+  "customer_id": "C0151",
+  "first_name": "Sara",
+  "last_name": "Amrani",
+  "cin": "SF640275",
+  "date_of_birth": "1968-09-26T00:00:00Z",
+  "email": "sara.amrani327@mail.ma",
+  "phone": "+212670701402",
+  "segment": "retail",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2026-10-20T20:34:20Z",
+   "documents": [
+    "bulletin_paie"
+   ]
+  },
+  "address": {
+   "address_id": "ADR145",
+   "street": "61 Bd Mohammed V",
+   "city": "Fès",
+   "postal_code": "30000"
+  },
+  "created_at": "2026-10-20T20:34:20Z"
+ },
+ {
+  "customer_id": "C0152",
+  "first_name": "Meryem",
+  "last_name": "Chraibi",
+  "cin": "PS348612",
+  "date_of_birth": "1988-12-17T00:00:00Z",
+  "email": "meryem.chraibi656@mail.ma",
+  "phone": "+212652025376",
+  "segment": "retail",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2026-09-13T13:19:20Z",
+   "documents": [
+    "justificatif_domicile"
+   ]
+  },
+  "address": {
+   "address_id": "ADR146",
+   "street": "123 Av. des Nations Unies",
+   "city": "Marrakech",
+   "postal_code": "40000"
+  },
+  "created_at": "2026-09-13T13:19:20Z"
+ },
+ {
+  "customer_id": "C0153",
+  "first_name": "Karim",
+  "last_name": "Mansouri",
+  "cin": "AG809850",
+  "date_of_birth": "1981-02-16T00:00:00Z",
+  "email": "karim.mansouri687@mail.ma",
+  "phone": "+212616959639",
+  "segment": "retail",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2026-09-09T13:19:20Z",
+   "documents": [
+    "justificatif_domicile"
+   ]
+  },
+  "address": {
+   "address_id": "ADR147",
+   "street": "100 Rue Oued Fès",
+   "city": "Agadir",
+   "postal_code": "80000"
+  },
+  "created_at": "2026-09-09T13:19:20Z"
+ },
+ {
+  "customer_id": "C0154",
+  "first_name": "Sara",
+  "last_name": "Idrissi",
+  "cin": "CZ792643",
+  "date_of_birth": "1969-06-02T00:00:00Z",
+  "email": "sara.idrissi879@mail.ma",
+  "phone": "+212610937298",
+  "segment": "retail",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2026-09-12T13:19:20Z",
+   "documents": [
+    "justificatif_domicile",
+    "cin",
+    "bulletin_paie"
+   ]
+  },
+  "address": {
+   "address_id": "ADR148",
+   "street": "33 Rue Oued Fès",
+   "city": "Tétouan",
+   "postal_code": "93000"
+  },
+  "created_at": "2026-09-12T13:19:20Z"
+ },
+ {
+  "customer_id": "C0155",
+  "first_name": "Omar",
+  "last_name": "Tazi",
+  "cin": "EN349746",
+  "date_of_birth": "1980-03-24T00:00:00Z",
+  "email": "omar.tazi931@mail.ma",
+  "phone": "+212642332623",
+  "segment": "business",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2026-09-09T13:19:20Z",
+   "documents": [
+    "cin",
+    "passeport",
+    "justificatif_domicile"
+   ]
+  },
+  "address": {
+   "address_id": "ADR149",
+   "street": "128 Rue Ibn Sina",
+   "city": "Fès",
+   "postal_code": "30000"
+  },
+  "created_at": "2026-09-09T13:19:20Z",
+  "company": {
+   "ice": "002026244292761",
+   "activity": "import-export"
+  }
+ },
+ {
+  "customer_id": "C0156",
+  "first_name": "Karim",
+  "last_name": "Amrani",
+  "cin": "FZ486158",
+  "date_of_birth": "1996-01-14T00:00:00Z",
+  "email": "karim.amrani99@mail.ma",
+  "phone": "+212676637119",
+  "segment": "retail",
+  "kyc": {
+   "level": "enhanced",
+   "verified_at": "2026-09-11T13:19:20Z",
+   "documents": [
+    "justificatif_domicile",
+    "bulletin_paie"
+   ]
+  },
+  "address": {
+   "address_id": "ADR150",
+   "street": "23 Bd Zerktouni",
+   "city": "Rabat",
+   "postal_code": "10000"
+  },
+  "created_at": "2026-09-11T13:19:20Z"
+ },
+ {
+  "customer_id": "C0157",
+  "first_name": "Omar",
+  "last_name": "Tazi",
+  "cin": "MY203113",
+  "date_of_birth": "1969-12-13T00:00:00Z",
+  "email": "omar.tazi160@mail.ma",
+  "phone": "+212691576315",
+  "segment": "premium",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2026-09-13T13:19:20Z",
+   "documents": [
+    "justificatif_domicile",
+    "cin"
+   ]
+  },
+  "address": {
+   "address_id": "ADR151",
+   "street": "139 Av. des Nations Unies",
+   "city": "Fès",
+   "postal_code": "30000"
+  },
+  "created_at": "2026-09-13T13:19:20Z"
+ },
+ {
+  "customer_id": "C0158",
+  "first_name": "Zineb",
+  "last_name": "Haddad",
+  "cin": "EU635974",
+  "date_of_birth": "1976-03-02T00:00:00Z",
+  "email": "zineb.haddad405@mail.ma",
+  "phone": "+212632694997",
+  "segment": "premium",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2026-09-11T13:19:20Z",
+   "documents": [
+    "passeport",
+    "bulletin_paie"
+   ]
+  },
+  "address": {
+   "address_id": "ADR152",
+   "street": "69 Av. des Nations Unies",
+   "city": "Agadir",
+   "postal_code": "80000"
+  },
+  "created_at": "2026-09-11T13:19:20Z"
+ },
+ {
+  "customer_id": "C0159",
+  "first_name": "Mehdi",
+  "last_name": "Skalli",
+  "cin": "HN107828",
+  "date_of_birth": "1988-12-07T00:00:00Z",
+  "email": "mehdi.skalli862@mail.ma",
+  "phone": "+212656826939",
+  "segment": "premium",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2026-09-08T13:19:20Z",
+   "documents": [
+    "cin"
+   ]
+  },
+  "address": {
+   "address_id": "ADR153",
+   "street": "3 Rue Oued Fès",
+   "city": "Marrakech",
+   "postal_code": "40000"
+  },
+  "created_at": "2026-09-08T13:19:20Z"
+ },
+ {
+  "customer_id": "C0160",
+  "first_name": "Meryem",
+  "last_name": "Amrani",
+  "cin": "NV488904",
+  "date_of_birth": "1999-04-26T00:00:00Z",
+  "email": "meryem.amrani812@mail.ma",
+  "phone": "+212655984082",
+  "segment": "premium",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2026-10-17T11:47:33Z",
+   "documents": [
+    "passeport",
+    "bulletin_paie",
+    "cin"
+   ]
+  },
+  "address": {
+   "address_id": "ADR154",
+   "street": "172 Bd Mohammed V",
+   "city": "Oujda",
+   "postal_code": "60000"
+  },
+  "created_at": "2026-10-17T11:47:33Z"
+ },
+ {
+  "customer_id": "C0161",
+  "first_name": "Soukaina",
+  "last_name": "Skalli",
+  "cin": "BM283729",
+  "date_of_birth": "1969-06-05T00:00:00Z",
+  "email": "soukaina.skalli478@mail.ma",
+  "phone": "+212694991370",
+  "segment": "premium",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2026-09-16T01:22:40Z",
+   "documents": [
+    "cin",
+    "bulletin_paie"
+   ]
+  },
+  "address": {
+   "address_id": "ADR155",
+   "street": "175 Rue Ibn Sina",
+   "city": "Oujda",
+   "postal_code": "60000"
+  },
+  "created_at": "2026-09-16T01:22:40Z"
+ },
+ {
+  "customer_id": "C0162",
+  "first_name": "Khadija",
+  "last_name": "Rifai",
+  "cin": "BH301620",
+  "date_of_birth": "1961-12-25T00:00:00Z",
+  "email": "khadija.rifai647@mail.ma",
+  "phone": "+212636154492",
+  "segment": "business",
+  "kyc": {
+   "level": "enhanced",
+   "verified_at": "2026-09-16T15:55:20Z",
+   "documents": [
+    "passeport"
+   ]
+  },
+  "address": {
+   "address_id": "ADR156",
+   "street": "115 Bd Zerktouni",
+   "city": "Meknès",
+   "postal_code": "50000"
+  },
+  "created_at": "2026-09-16T15:55:20Z",
+  "company": {
+   "ice": "008675864134578",
+   "activity": "import-export"
+  }
+ },
+ {
+  "customer_id": "C0163",
+  "first_name": "Hajar",
+  "last_name": "Skalli",
+  "cin": "SB971975",
+  "date_of_birth": "1987-06-13T00:00:00Z",
+  "email": "hajar.skalli651@mail.ma",
+  "phone": "+212644560988",
+  "segment": "retail",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2026-08-28T05:56:34Z",
+   "documents": [
+    "justificatif_domicile",
+    "bulletin_paie",
+    "cin"
+   ]
+  },
+  "address": {
+   "address_id": "ADR157",
+   "street": "165 Rue Oued Fès",
+   "city": "Agadir",
+   "postal_code": "80000"
+  },
+  "created_at": "2026-08-28T05:56:34Z"
+ },
+ {
+  "customer_id": "C0164",
+  "first_name": "Ayoub",
+  "last_name": "Berrada",
+  "cin": "EJ825470",
+  "date_of_birth": "1990-05-01T00:00:00Z",
+  "email": "ayoub.berrada481@mail.ma",
+  "phone": "+212624592300",
+  "segment": "premium",
+  "kyc": {
+   "level": "enhanced",
+   "verified_at": "2026-09-28T00:59:24Z",
+   "documents": [
+    "cin"
+   ]
+  },
+  "address": {
+   "address_id": "ADR158",
+   "street": "48 Av. Hassan II",
+   "city": "Rabat",
+   "postal_code": "10000"
+  },
+  "created_at": "2026-09-28T00:59:24Z"
+ },
+ {
+  "customer_id": "C0165",
+  "first_name": "Fatima",
+  "last_name": "Zniber",
+  "cin": "NZ420404",
+  "date_of_birth": "1979-08-22T00:00:00Z",
+  "email": "fatima.zniber747@mail.ma",
+  "phone": "+212620959935",
+  "segment": "retail",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2026-10-19T23:46:34Z",
+   "documents": [
+    "passeport"
+   ]
+  },
+  "address": {
+   "address_id": "ADR159",
+   "street": "166 Rue des FAR",
+   "city": "Fès",
+   "postal_code": "30000"
+  },
+  "created_at": "2026-10-19T23:46:34Z"
+ },
+ {
+  "customer_id": "C0166",
+  "first_name": "Fatima",
+  "last_name": "Rifai",
+  "cin": "FW858499",
+  "date_of_birth": "1989-03-04T00:00:00Z",
+  "email": "fatima.rifai531@mail.ma",
+  "phone": "+212699449837",
+  "segment": "retail",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2026-08-20T21:17:16Z",
+   "documents": [
+    "bulletin_paie"
+   ]
+  },
+  "address": {
+   "address_id": "ADR160",
+   "street": "95 Av. Hassan II",
+   "city": "Rabat",
+   "postal_code": "10000"
+  },
+  "created_at": "2026-08-20T21:17:16Z"
+ },
+ {
+  "customer_id": "C0167",
+  "first_name": "Reda",
+  "last_name": "Bennani",
+  "cin": "RX850571",
+  "date_of_birth": "1997-03-04T00:00:00Z",
+  "email": "reda.bennani827@mail.ma",
+  "phone": "+212696856173",
+  "segment": "premium",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2026-09-19T06:33:14Z",
+   "documents": [
+    "justificatif_domicile"
+   ]
+  },
+  "address": {
+   "address_id": "ADR161",
+   "street": "18 Av. Allal Ben Abdellah",
+   "city": "Meknès",
+   "postal_code": "50000"
+  },
+  "created_at": "2026-09-19T06:33:14Z"
+ },
+ {
+  "customer_id": "C0168",
+  "first_name": "Soukaina",
+  "last_name": "Ouazzani",
+  "cin": "YA634067",
+  "date_of_birth": "1981-07-06T00:00:00Z",
+  "email": "soukaina.ouazzani616@mail.ma",
+  "phone": "+212693755190",
+  "segment": "retail",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2026-10-07T09:37:45Z",
+   "documents": [
+    "bulletin_paie",
+    "justificatif_domicile",
+    "cin"
+   ]
+  },
+  "address": {
+   "address_id": "ADR162",
+   "street": "30 Bd Mohammed V",
+   "city": "Marrakech",
+   "postal_code": "40000"
+  },
+  "created_at": "2026-10-07T09:37:45Z"
+ },
+ {
+  "customer_id": "C0169",
+  "first_name": "Karim",
+  "last_name": "Chraibi",
+  "cin": "MU677787",
+  "date_of_birth": "1973-06-04T00:00:00Z",
+  "email": "karim.chraibi657@mail.ma",
+  "phone": "+212614459160",
+  "segment": "retail",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2026-09-29T05:52:15Z",
+   "documents": [
+    "justificatif_domicile",
+    "passeport"
+   ]
+  },
+  "address": {
+   "address_id": "ADR163",
+   "street": "44 Av. Allal Ben Abdellah",
+   "city": "Tanger",
+   "postal_code": "90000"
+  },
+  "created_at": "2026-09-29T05:52:15Z"
+ },
+ {
+  "customer_id": "C0170",
+  "first_name": "Salma",
+  "last_name": "Filali",
+  "cin": "FS218764",
+  "date_of_birth": "1989-11-09T00:00:00Z",
+  "email": "salma.filali964@mail.ma",
+  "phone": "+212637665615",
+  "segment": "retail",
+  "kyc": {
+   "level": "enhanced",
+   "verified_at": "2026-08-29T13:54:50Z",
+   "documents": [
+    "bulletin_paie",
+    "cin"
+   ]
+  },
+  "address": {
+   "address_id": "ADR164",
+   "street": "89 Av. des Nations Unies",
+   "city": "Tanger",
+   "postal_code": "90000"
+  },
+  "created_at": "2026-08-29T13:54:50Z"
+ },
+ {
+  "customer_id": "C0171",
+  "first_name": "Fatima",
+  "last_name": "Tazi",
+  "cin": "EP645921",
+  "date_of_birth": "1984-01-12T00:00:00Z",
+  "email": "fatima.tazi144@mail.ma",
+  "phone": "+212684048835",
+  "segment": "retail",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2026-08-27T06:34:58Z",
+   "documents": [
+    "passeport"
+   ]
+  },
+  "address": {
+   "address_id": "ADR165",
+   "street": "173 Av. Allal Ben Abdellah",
+   "city": "Tanger",
+   "postal_code": "90000"
+  },
+  "created_at": "2026-08-27T06:34:58Z"
+ },
+ {
+  "customer_id": "C0172",
+  "first_name": "Khadija",
+  "last_name": "Bennani",
+  "cin": "JG947999",
+  "date_of_birth": "1969-10-07T00:00:00Z",
+  "email": "khadija.bennani936@mail.ma",
+  "phone": "+212647497161",
+  "segment": "retail",
+  "kyc": {
+   "level": "enhanced",
+   "verified_at": "2026-09-16T00:13:48Z",
+   "documents": [
+    "passeport",
+    "bulletin_paie",
+    "justificatif_domicile"
+   ]
+  },
+  "address": {
+   "address_id": "ADR166",
+   "street": "44 Rue des FAR",
+   "city": "Rabat",
+   "postal_code": "10000"
+  },
+  "created_at": "2026-09-16T00:13:48Z"
+ },
+ {
+  "customer_id": "C0173",
+  "first_name": "Sara",
+  "last_name": "Skalli",
+  "cin": "NM573946",
+  "date_of_birth": "1961-01-07T00:00:00Z",
+  "email": "sara.skalli802@mail.ma",
+  "phone": "+212645868891",
+  "segment": "retail",
+  "kyc": {
+   "level": "enhanced",
+   "verified_at": "2026-10-05T01:56:26Z",
+   "documents": [
+    "bulletin_paie",
+    "justificatif_domicile",
+    "cin"
+   ]
+  },
+  "address": {
+   "address_id": "ADR167",
+   "street": "122 Rue des FAR",
+   "city": "Casablanca",
+   "postal_code": "20000"
+  },
+  "created_at": "2026-10-05T01:56:26Z"
+ },
+ {
+  "customer_id": "C0174",
+  "first_name": "Amine",
+  "last_name": "Idrissi",
+  "cin": "HF210310",
+  "date_of_birth": "1973-10-10T00:00:00Z",
+  "email": "amine.idrissi272@mail.ma",
+  "phone": "+212632488476",
+  "segment": "retail",
+  "kyc": {
+   "level": "enhanced",
+   "verified_at": "2026-09-24T11:39:20Z",
+   "documents": [
+    "bulletin_paie"
+   ]
+  },
+  "address": {
+   "address_id": "ADR168",
+   "street": "69 Av. Hassan II",
+   "city": "Agadir",
+   "postal_code": "80000"
+  },
+  "created_at": "2026-09-24T11:39:20Z"
+ },
+ {
+  "customer_id": "C0175",
+  "first_name": "Sara",
+  "last_name": "Bennani",
+  "cin": "XR405714",
+  "date_of_birth": "1982-10-28T00:00:00Z",
+  "email": "sara.bennani855@mail.ma",
+  "phone": "+212652877122",
+  "segment": "retail",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2026-09-26T13:40:57Z",
+   "documents": [
+    "cin",
+    "bulletin_paie"
+   ]
+  },
+  "address": {
+   "address_id": "ADR169",
+   "street": "21 Rue Oued Fès",
+   "city": "Tétouan",
+   "postal_code": "93000"
+  },
+  "created_at": "2026-09-26T13:40:57Z"
+ },
+ {
+  "customer_id": "C0176",
+  "first_name": "Khadija",
+  "last_name": "Idrissi",
+  "cin": "YV794031",
+  "date_of_birth": "1973-07-12T00:00:00Z",
+  "email": "khadija.idrissi378@mail.ma",
+  "phone": "+212666689591",
+  "segment": "premium",
+  "kyc": {
+   "level": "enhanced",
+   "verified_at": "2026-10-18T20:16:21Z",
+   "documents": [
+    "passeport",
+    "bulletin_paie"
+   ]
+  },
+  "address": {
+   "address_id": "ADR170",
+   "street": "137 Bd Anfa",
+   "city": "Agadir",
+   "postal_code": "80000"
+  },
+  "created_at": "2026-10-18T20:16:21Z"
+ },
+ {
+  "customer_id": "C0177",
+  "first_name": "Hajar",
+  "last_name": "Zniber",
+  "cin": "ZS116210",
+  "date_of_birth": "1962-12-19T00:00:00Z",
+  "email": "hajar.zniber127@mail.ma",
+  "phone": "+212669804041",
+  "segment": "retail",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2026-09-21T07:02:09Z",
+   "documents": [
+    "bulletin_paie",
+    "cin",
+    "passeport"
+   ]
+  },
+  "address": {
+   "address_id": "ADR171",
+   "street": "25 Av. des Nations Unies",
+   "city": "Tétouan",
+   "postal_code": "93000"
+  },
+  "created_at": "2026-09-21T07:02:09Z"
+ },
+ {
+  "customer_id": "C0178",
+  "first_name": "Amine",
+  "last_name": "Benjelloun",
+  "cin": "PM222679",
+  "date_of_birth": "1967-09-11T00:00:00Z",
+  "email": "amine.benjelloun521@mail.ma",
+  "phone": "+212614613075",
+  "segment": "retail",
+  "kyc": {
+   "level": "enhanced",
+   "verified_at": "2026-08-26T09:30:52Z",
+   "documents": [
+    "justificatif_domicile",
+    "cin"
+   ]
+  },
+  "address": {
+   "address_id": "ADR172",
+   "street": "140 Bd Zerktouni",
+   "city": "Tanger",
+   "postal_code": "90000"
+  },
+  "created_at": "2026-08-26T09:30:52Z"
+ },
+ {
+  "customer_id": "C0179",
+  "first_name": "Sara",
+  "last_name": "Berrada",
+  "cin": "AT549777",
+  "date_of_birth": "1969-01-05T00:00:00Z",
+  "email": "sara.berrada930@mail.ma",
+  "phone": "+212642350322",
+  "segment": "retail",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2026-10-08T11:50:39Z",
+   "documents": [
+    "justificatif_domicile"
+   ]
+  },
+  "address": {
+   "address_id": "ADR173",
+   "street": "107 Bd Anfa",
+   "city": "Marrakech",
+   "postal_code": "40000"
+  },
+  "created_at": "2026-10-08T11:50:39Z"
+ },
+ {
+  "customer_id": "C0180",
+  "first_name": "Bilal",
+  "last_name": "Kettani",
+  "cin": "FT596334",
+  "date_of_birth": "1990-02-16T00:00:00Z",
+  "email": "bilal.kettani989@mail.ma",
+  "phone": "+212669603169",
+  "segment": "retail",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2026-10-17T05:34:59Z",
+   "documents": [
+    "cin"
+   ]
+  },
+  "address": {
+   "address_id": "ADR174",
+   "street": "89 Av. Allal Ben Abdellah",
+   "city": "Casablanca",
+   "postal_code": "20000"
+  },
+  "created_at": "2026-10-17T05:34:59Z"
+ },
+ {
+  "customer_id": "C0181",
+  "first_name": "Sara",
+  "last_name": "Amrani",
+  "cin": "GP971459",
+  "date_of_birth": "1963-02-27T00:00:00Z",
+  "email": "sara.amrani730@mail.ma",
+  "phone": "+212638907392",
+  "segment": "retail",
+  "kyc": {
+   "level": "enhanced",
+   "verified_at": "2026-09-13T14:21:41Z",
+   "documents": [
+    "passeport",
+    "bulletin_paie",
+    "cin"
+   ]
+  },
+  "address": {
+   "address_id": "ADR175",
+   "street": "95 Bd Anfa",
+   "city": "Meknès",
+   "postal_code": "50000"
+  },
+  "created_at": "2026-09-13T14:21:41Z"
+ },
+ {
+  "customer_id": "C0182",
+  "first_name": "Karim",
+  "last_name": "Amrani",
+  "cin": "YA366722",
+  "date_of_birth": "1994-07-11T00:00:00Z",
+  "email": "karim.amrani131@mail.ma",
+  "phone": "+212622018917",
+  "segment": "premium",
+  "kyc": {
+   "level": "basic",
+   "verified_at": "2026-09-29T09:36:27Z",
+   "documents": [
+    "justificatif_domicile",
+    "cin"
+   ]
+  },
+  "address": {
+   "address_id": "ADR176",
+   "street": "108 Rue des FAR",
+   "city": "Casablanca",
+   "postal_code": "20000"
+  },
+  "created_at": "2026-09-29T09:36:27Z"
+ },
+ {
+  "customer_id": "C0183",
+  "first_name": "Ayoub",
+  "last_name": "El Fassi",
+  "cin": "WP752656",
+  "date_of_birth": "1968-09-13T00:00:00Z",
+  "email": "ayoub.elfassi778@mail.ma",
+  "phone": "+212635435211",
+  "segment": "retail",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2026-09-18T11:51:10Z",
+   "documents": [
+    "bulletin_paie"
+   ]
+  },
+  "address": {
+   "address_id": "ADR177",
+   "street": "38 Av. Allal Ben Abdellah",
+   "city": "Casablanca",
+   "postal_code": "20000"
+  },
+  "created_at": "2026-09-18T11:51:10Z"
+ },
+ {
+  "customer_id": "C0184",
+  "first_name": "Hamza",
+  "last_name": "Bennani",
+  "cin": "RG942230",
+  "date_of_birth": "1987-02-08T00:00:00Z",
+  "email": "hamza.bennani847@mail.ma",
+  "phone": "+212654779019",
+  "segment": "retail",
+  "kyc": {
+   "level": "enhanced",
+   "verified_at": "2026-08-28T05:31:19Z",
+   "documents": [
+    "passeport",
+    "justificatif_domicile",
+    "cin"
+   ]
+  },
+  "address": {
+   "address_id": "ADR178",
+   "street": "55 Rue Ibn Sina",
+   "city": "Kénitra",
+   "postal_code": "14000"
+  },
+  "created_at": "2026-08-28T05:31:19Z"
+ },
+ {
+  "customer_id": "C0185",
+  "first_name": "Salma",
+  "last_name": "Mansouri",
+  "cin": "BH852036",
+  "date_of_birth": "1966-01-17T00:00:00Z",
+  "email": "salma.mansouri236@mail.ma",
+  "phone": "+212629198760",
+  "segment": "premium",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2026-08-19T23:46:34Z",
+   "documents": [
+    "justificatif_domicile",
+    "passeport",
+    "bulletin_paie"
+   ]
+  },
+  "address": {
+   "address_id": "ADR179",
+   "street": "97 Rue Al Massira",
+   "city": "Agadir",
+   "postal_code": "80000"
+  },
+  "created_at": "2026-08-19T23:46:34Z"
+ },
+ {
+  "customer_id": "C0186",
+  "first_name": "Youssef",
+  "last_name": "Kettani",
+  "cin": "HH518194",
+  "date_of_birth": "1988-04-04T00:00:00Z",
+  "email": "youssef.kettani38@mail.ma",
+  "phone": "+212664240691",
+  "segment": "retail",
+  "kyc": {
+   "level": "standard",
+   "verified_at": "2026-08-20T11:38:37Z",
+   "documents": [
+    "bulletin_paie",
+    "passeport",
+    "cin"
+   ]
+  },
+  "address": {
+   "address_id": "ADR180",
+   "street": "5 Rue Oued Fès",
+   "city": "Marrakech",
+   "postal_code": "40000"
+  },
+  "created_at": "2026-08-20T11:38:37Z"
+ }
+]

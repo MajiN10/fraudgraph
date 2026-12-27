@@ -1,0 +1,437 @@
+{
+ "seed": 2026,
+ "accounts": {
+  "ACC00166": [
+   "CYCLE"
+  ],
+  "ACC00167": [
+   "CYCLE"
+  ],
+  "ACC00168": [
+   "CYCLE"
+  ],
+  "ACC00169": [
+   "CYCLE"
+  ],
+  "ACC00170": [
+   "CYCLE"
+  ],
+  "ACC00171": [
+   "CYCLE"
+  ],
+  "ACC00172": [
+   "CYCLE"
+  ],
+  "ACC00173": [
+   "CYCLE"
+  ],
+  "ACC00174": [
+   "CYCLE"
+  ],
+  "ACC00175": [
+   "CYCLE"
+  ],
+  "ACC00176": [
+   "CYCLE"
+  ],
+  "ACC00177": [
+   "CYCLE"
+  ],
+  "ACC00178": [
+   "CYCLE"
+  ],
+  "ACC00179": [
+   "CYCLE"
+  ],
+  "ACC00180": [
+   "CYCLE"
+  ],
+  "ACC00181": [
+   "CYCLE"
+  ],
+  "ACC00182": [
+   "CYCLE"
+  ],
+  "ACC00183": [
+   "CYCLE"
+  ],
+  "ACC00184": [
+   "MULE"
+  ],
+  "ACC00185": [
+   "MULE"
+  ],
+  "ACC00186": [
+   "MULE"
+  ],
+  "ACC00187": [
+   "MULE"
+  ],
+  "ACC00188": [
+   "MULE"
+  ],
+  "ACC00189": [
+   "MULE"
+  ],
+  "ACC00190": [
+   "MULE"
+  ],
+  "ACC00191": [
+   "MULE"
+  ],
+  "ACC00192": [
+   "MULE"
+  ],
+  "ACC00193": [
+   "MULE"
+  ],
+  "ACC00194": [
+   "MULE"
+  ],
+  "ACC00195": [
+   "MULE"
+  ],
+  "ACC00196": [
+   "MULE"
+  ],
+  "ACC00197": [
+   "MULE"
+  ],
+  "ACC00198": [
+   "MULE"
+  ],
+  "ACC00199": [
+   "MULE"
+  ],
+  "ACC00200": [
+   "MULE"
+  ],
+  "ACC00201": [
+   "MULE"
+  ],
+  "ACC00202": [
+   "MULE"
+  ],
+  "ACC00203": [
+   "MULE"
+  ],
+  "ACC00204": [
+   "SHARED_ID"
+  ],
+  "ACC00205": [
+   "SHARED_ID"
+  ],
+  "ACC00206": [
+   "SHARED_ID"
+  ],
+  "ACC00207": [
+   "SHARED_ID"
+  ],
+  "ACC00208": [
+   "SHARED_ID"
+  ],
+  "ACC00209": [
+   "SHARED_ID"
+  ],
+  "ACC00210": [
+   "SHARED_ID"
+  ],
+  "ACC00211": [
+   "SHARED_ID"
+  ],
+  "ACC00212": [
+   "SHARED_ID"
+  ],
+  "ACC00213": [
+   "SHARED_ID"
+  ],
+  "ACC00214": [
+   "SHARED_ID"
+  ],
+  "ACC00215": [
+   "SHARED_ID"
+  ],
+  "ACC00216": [
+   "SHARED_ID"
+  ],
+  "ACC00217": [
+   "SHARED_ID"
+  ],
+  "ACC00218": [
+   "SHARED_ID"
+  ],
+  "ACC00219": [
+   "SHARED_ID"
+  ],
+  "ACC00220": [
+   "SHARED_ID"
+  ],
+  "ACC00221": [
+   "SHARED_ID"
+  ],
+  "ACC00222": [
+   "SHARED_ID"
+  ],
+  "ACC00223": [
+   "SHARED_ID"
+  ],
+  "ACC00224": [
+   "SHARED_ID"
+  ],
+  "ACC00225": [
+   "STRUCT"
+  ],
+  "ACC00226": [
+   "STRUCT"
+  ],
+  "ACC00227": [
+   "STRUCT"
+  ],
+  "ACC00228": [
+   "STRUCT"
+  ],
+  "ACC00229": [
+   "STRUCT"
+  ],
+  "ACC00230": [
+   "STRUCT"
+  ],
+  "ACC00231": [
+   "STRUCT"
+  ],
+  "ACC00232": [
+   "STRUCT"
+  ],
+  "ACC00233": [
+   "STRUCT"
+  ],
+  "ACC00234": [
+   "STRUCT"
+  ],
+  "ACC00235": [
+   "STRUCT"
+  ],
+  "ACC00236": [
+   "STRUCT"
+  ],
+  "ACC00237": [
+   "STRUCT"
+  ],
+  "ACC00238": [
+   "STRUCT"
+  ],
+  "ACC00239": [
+   "STRUCT"
+  ],
+  "ACC00240": [
+   "STRUCT"
+  ],
+  "ACC00241": [
+   "STRUCT"
+  ],
+  "ACC00242": [
+   "STRUCT"
+  ],
+  "ACC00243": [
+   "STRUCT"
+  ],
+  "ACC00244": [
+   "STRUCT"
+  ],
+  "ACC00245": [
+   "STRUCT"
+  ],
+  "ACC00246": [
+   "STRUCT"
+  ],
+  "ACC00247": [
+   "STRUCT"
+  ],
+  "ACC00248": [
+   "STRUCT"
+  ],
+  "ACC00249": [
+   "STRUCT"
+  ],
+  "ACC00250": [
+   "STRUCT"
+  ],
+  "ACC00251": [
+   "STRUCT"
+  ]
+ },
+ "structures": [
+  {
+   "type": "CYCLE",
+   "accounts": [
+    "ACC00166",
+    "ACC00167",
+    "ACC00168",
+    "ACC00169"
+   ]
+  },
+  {
+   "type": "CYCLE",
+   "accounts": [
+    "ACC00170",
+    "ACC00171",
+    "ACC00172",
+    "ACC00173"
+   ]
+  },
+  {
+   "type": "CYCLE",
+   "accounts": [
+    "ACC00174",
+    "ACC00175",
+    "ACC00176",
+    "ACC00177",
+    "ACC00178"
+   ]
+  },
+  {
+   "type": "CYCLE",
+   "accounts": [
+    "ACC00179",
+    "ACC00180",
+    "ACC00181",
+    "ACC00182",
+    "ACC00183"
+   ]
+  },
+  {
+   "type": "MULE",
+   "accounts": [
+    "ACC00184",
+    "ACC00185",
+    "ACC00186",
+    "ACC00187"
+   ],
+   "source": "ACC00023"
+  },
+  {
+   "type": "MULE",
+   "accounts": [
+    "ACC00188",
+    "ACC00189",
+    "ACC00190",
+    "ACC00191"
+   ],
+   "source": "ACC00061"
+  },
+  {
+   "type": "MULE",
+   "accounts": [
+    "ACC00192",
+    "ACC00193",
+    "ACC00194",
+    "ACC00195",
+    "ACC00196"
+   ],
+   "source": "ACC00082"
+  },
+  {
+   "type": "MULE",
+   "accounts": [
+    "ACC00197",
+    "ACC00198",
+    "ACC00199"
+   ],
+   "source": "ACC00123"
+  },
+  {
+   "type": "MULE",
+   "accounts": [
+    "ACC00200",
+    "ACC00201",
+    "ACC00202",
+    "ACC00203"
+   ],
+   "source": "ACC00062"
+  },
+  {
+   "type": "SHARED_ID",
+   "accounts": [
+    "ACC00204",
+    "ACC00205",
+    "ACC00206",
+    "ACC00207",
+    "ACC00208",
+    "ACC00209",
+    "ACC00210"
+   ],
+   "device": "DEV153",
+   "ip": "105.94.4.60"
+  },
+  {
+   "type": "SHARED_ID",
+   "accounts": [
+    "ACC00211",
+    "ACC00212",
+    "ACC00213",
+    "ACC00214",
+    "ACC00215",
+    "ACC00216"
+   ],
+   "device": "DEV154",
+   "ip": "105.137.254.128"
+  },
+  {
+   "type": "SHARED_ID",
+   "accounts": [
+    "ACC00217",
+    "ACC00218",
+    "ACC00219",
+    "ACC00220",
+    "ACC00221",
+    "ACC00222",
+    "ACC00223",
+    "ACC00224"
+   ],
+   "device": "DEV155",
+   "ip": "105.91.251.39"
+  },
+  {
+   "type": "STRUCT",
+   "accounts": [
+    "ACC00225",
+    "ACC00226",
+    "ACC00227",
+    "ACC00228",
+    "ACC00229",
+    "ACC00230",
+    "ACC00231",
+    "ACC00232",
+    "ACC00233"
+   ]
+  },
+  {
+   "type": "STRUCT",
+   "accounts": [
+    "ACC00234",
+    "ACC00235",
+    "ACC00236",
+    "ACC00237",
+    "ACC00238",
+    "ACC00239",
+    "ACC00240",
+    "ACC00241",
+    "ACC00242"
+   ]
+  },
+  {
+   "type": "STRUCT",
+   "accounts": [
+    "ACC00243",
+    "ACC00244",
+    "ACC00245",
+    "ACC00246",
+    "ACC00247",
+    "ACC00248",
+    "ACC00249",
+    "ACC00250",
+    "ACC00251"
+   ]
+  }
+ ]
+}

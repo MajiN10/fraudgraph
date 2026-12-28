@@ -9,7 +9,7 @@ Règle d'or : un fichier reste à l'écran 30 secondes au maximum, et chaque pas
 2. Compteurs de départ : 1 500 transactions, 251 comptes, 186 clients, 82 alertes. (Sinon : remise à zéro du script précédent.)
 3. **Crée à l'avance (hors caméra) les 3 clients Demo** : Demo Un (CIN DM000001, Fès), Demo Deux (DM000002, Fès), Demo Trois (DM000003, Oujda). Leurs identifiants seront C0187, C0188, C0189. Les comptes, eux, seront créés en direct. Pense à ce que le compteur « Clients » affiche alors 189.
 4. VS Code : police agrandie (Ctrl + « + » trois fois), 6 onglets ouverts dans cet ordre, chacun **déjà positionné sur le bon passage** :
-   `mongo_schemas.py` (ligne 9) · `scripts/03_sync_neo4j.py` (ligne 55) · `cypher/queries.cypher` (ligne 12) · `scoring.py` (ligne 40) · `crud.py` (ligne 191) · terminal.
+   `mongo_schemas.py` (ligne 9) · `scripts/03_sync_neo4j.py` (ligne 55) · `cypher/queries.cypher` (ligne 10) · `scoring.py` (ligne 40) · `crud.py` (ligne 191) · terminal.
 5. Navigateur : onglet Streamlit (`localhost:8501`) et onglet Neo4j Browser (`localhost:7474`) ouverts.
 6. Dans un fichier texte à part, les commandes prêtes à copier : voir la fin de ce document.
 
@@ -23,7 +23,7 @@ Règle d'or : un fichier reste à l'écran 30 secondes au maximum, et chaque pas
 **A2 · `scripts/03_sync_neo4j.py`, ligne 55 environ : un `MERGE` (25 s)**
 « Voici la synchronisation vers Neo4j. Chaque nœud est créé avec `MERGE` : s'il existe déjà, il est retrouvé, sinon il est créé. On peut donc relancer ce script sans créer de doublons. MongoDB reste la source de vérité, Neo4j est reconstruisible. »
 
-**A3 · `cypher/queries.cypher`, ligne 12 : la requête Q1, les cycles (35 s)**
+**A3 · `cypher/queries.cypher`, ligne 10 : la requête Q1, les cycles (35 s)**
 « Voici la détection d'un cycle de virements : un chemin de trois à cinq virements qui revient à son point de départ. Chaque virement est au moins égal à 85 % du précédent, et la boucle se fait en moins de sept jours. Cette requête serait lourde en SQL, avec des auto-jointures récursives ; ici c'est un seul motif de graphe. »
 
 **A4 · `scoring.py`, ligne 40 : le score expliqué (30 s)**
